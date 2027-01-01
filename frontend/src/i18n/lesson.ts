@@ -1,0 +1,33 @@
+export const lessonText = {
+  title:'План на сегодня', updated:'Следующий урок', minutes:'мин', school:'Уделить внимание школьным задачам',
+  guidance:'Время — ориентир. Можно сделать перерыв или пропустить задание.',
+  start:'Начать урок', pause:'Пауза', resume:'Продолжить', paused:'Урок на паузе',
+  skip:'Пропустить', next:'Дальше', finish:'Завершить урок', submit:'Проверить',
+  ready:'Урок завершён', summary:'Что получилось', independent:'Самостоятельно', assisted:'С поддержкой',
+  attempted:'Попыток', skipped:'Пропущено', reflection:'Какой приём ты сможешь использовать в другой задаче?',
+  alternative:'Другой способ', example:'Пример', note:'Обрати внимание', goal:'Цель', review:'Повторение',
+  errors:'Не удалось обновить урок.', refresh:'Обновить', loading:'Составляем план…',
+  correct:'Верно!', compare:'Сравни с решением', answer:'Ответ', feedback:'Как тебе этот шаг?',
+  choices:{easy:'Слишком легко',hard:'Слишком трудно',boring:'Неинтересно'},
+  phase:{warm:'Разминка',concept:'Новая идея',guided:'С поддержкой',independent:'Самостоятельно',challenge:'Задача на рассуждение',reflect:'Подведём итоги'},
+  reason:{ready:'Можно начать',review:'Пора повторить',support:'Разберём вместе',apply:'Применим приём',
+    explore:'Попробуем новый способ',stretch:'Чуть сложнее',switch:'Сменим тему',replacement:'Другая задача',
+    prerequisite:'Закрепим основу',reflect:'Вспомним главное',paper:'Домашняя работа к повторению'},
+}
+export const lessons={ru:lessonText,
+ en:{title:'Today’s plan',updated:'Next lesson',minutes:'min',school:'Prioritize school practice',guidance:'This is a time estimate. Pause or skip a task whenever you like.',
+ start:'Start lesson',pause:'Pause',resume:'Continue',paused:'Lesson paused',skip:'Skip',next:'Next',finish:'Finish lesson',submit:'Check answer',
+ ready:'Lesson complete',summary:'Your results',independent:'Independent',assisted:'With support',attempted:'Attempted',skipped:'Skipped',
+ reflection:'Which strategy could you try in another problem?',alternative:'Another approach',example:'Example',note:'Watch for',goal:'Goal',review:'Review',
+ errors:'Couldn’t update the lesson.',refresh:'Refresh',loading:'Planning your lesson…',correct:'Correct!',compare:'Compare your work',answer:'Answer',feedback:'How was this step?',
+ choices:{easy:'Too easy',hard:'Too difficult',boring:'Not interesting'},phase:{warm:'Warm-up',concept:'New idea',guided:'Guided practice',independent:'On your own',challenge:'Reasoning challenge',reflect:'Reflection'},
+ reason:{ready:'Ready to start',review:'Review due',support:'Together',apply:'Apply the idea',explore:'Explore',stretch:'More challenge',switch:'Change topic',replacement:'Another task',prerequisite:'Build the basics',reflect:'Look back',paper:'Review from homework'}},
+ de:{title:'Dein Tagesplan',updated:'Nächste Lektion',minutes:'Min.',school:'Schulaufgaben bevorzugen',guidance:'Die Zeit ist eine Orientierung. Pausen und Überspringen sind jederzeit möglich.',
+ start:'Lektion starten',pause:'Pause',resume:'Weiter',paused:'Lektion pausiert',skip:'Überspringen',next:'Weiter',finish:'Lektion beenden',submit:'Prüfen',
+ ready:'Lektion beendet',summary:'Deine Ergebnisse',independent:'Selbstständig',assisted:'Mit Hilfe',attempted:'Versuche',skipped:'Übersprungen',
+ reflection:'Welche Strategie kannst du bei einer anderen Aufgabe nutzen?',alternative:'Anderer Weg',example:'Beispiel',note:'Achtung',goal:'Ziel',review:'Wiederholung',
+ errors:'Lektion konnte nicht aktualisiert werden.',refresh:'Aktualisieren',loading:'Deine Lektion wird geplant…',correct:'Richtig!',compare:'Vergleiche die Lösung',answer:'Antwort',feedback:'Wie war dieser Schritt?',
+ choices:{easy:'Zu leicht',hard:'Zu schwierig',boring:'Uninteressant'},phase:{warm:'Aufwärmen',concept:'Neue Idee',guided:'Mit Anleitung',independent:'Selbstständig',challenge:'Denkaufgabe',reflect:'Rückblick'},
+ reason:{ready:'Bereit',review:'Wiederholen',support:'Gemeinsam',apply:'Anwenden',explore:'Entdecken',stretch:'Anspruchsvoller',switch:'Themenwechsel',replacement:'Andere Aufgabe',prerequisite:'Grundlagen',reflect:'Zurückblicken',paper:'Nachbereitung der Hausaufgaben'}}
+} satisfies Record<'ru'|'en'|'de',typeof lessonText>
+

@@ -1,0 +1,5 @@
+export const conversationText={
+ en:{profile:'Voice profile',fast:'Fast · Windows',quality:'High quality · Chatterbox',off:'Text only',voices:'Installed Windows voices',missing:'Text only in',listening:'Listening',transcribing:'Transcribing…',thinking:'Thinking…',speaking:'Speaking',interrupted:'Interrupted',unavailable:'Audio unavailable · continue with text',idle:''},
+ ru:{profile:'Режим озвучки',fast:'Быстрый · Windows',quality:'Высокое качество · Chatterbox',off:'Только текст',voices:'Голоса Windows',missing:'Только текст для',listening:'Слушаю',transcribing:'Распознаю…',thinking:'Обдумываю…',speaking:'Говорю',interrupted:'Остановлено',unavailable:'Звук недоступен · продолжим текстом',idle:''},
+ de:{profile:'Sprachprofil',fast:'Schnell · Windows',quality:'Hohe Qualität · Chatterbox',off:'Nur Text',voices:'Installierte Windows-Stimmen',missing:'Nur Text für',listening:'Ich höre zu',transcribing:'Wird erkannt…',thinking:'Ich denke nach…',speaking:'Ich spreche',interrupted:'Unterbrochen',unavailable:'Ton nicht verfügbar · weiter mit Text',idle:''}
+}

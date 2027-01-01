@@ -1,0 +1,20 @@
+export const tips:Record<string,[string,string]>={
+ count:['Move one counter for each number you say.','Verschiebe pro Zahl einen Spielstein.'],
+ plus:['Join the two groups on a ten-frame.','Vereine beide Gruppen im Zehnerfeld.'],
+ minus:['Cover some counters and rebuild the whole.','Verdecke einige Steine und stelle das Ganze wieder her.'],
+ bridge:['Split the move at ten.','Teile den Schritt bei zehn.'],
+ priority:['Mark products and quotients in the same color.','Markiere Produkte und Quotienten in derselben Farbe.'],
+ brackets:['Replace the innermost group with a single value.','Ersetze die innerste Klammer durch eine Zahl.'],
+ decsum:['Align decimal points and fill empty places with zeros.','Richte die Kommas aus und ergänze Nullen.'],
+ ratioform:['Compare two groups of colored beads.','Vergleiche zwei Gruppen verschiedenfarbiger Perlen.'],
+ proportion:['Check if doubling one quantity also doubles the other.','Prüfe, ob sich beide Größen gemeinsam verdoppeln.'],
+ share:['Find one percent, then scale up.','Berechne ein Prozent und vervielfache es.'],
+ variable:['Use the same value wherever the same letter occurs.','Setze für denselben Buchstaben immer denselben Wert ein.'],
+ shape:['Rotate the shapes and count the sides.','Drehe die Figuren und zähle ihre Seiten.'],
+ motion:['Mark equal time intervals along the route.','Markiere gleiche Zeitabschnitte entlang der Strecke.'],
+ sort:['Try sorting the same cards by color and then by shape.','Sortiere die Karten erst nach Farbe, dann nach Form.'],
+ truth:['Test the claim with every card.','Prüfe die Aussage an jeder Karte.'],
+ square:['Find where the file meets the rank.','Suche den Schnittpunkt von Linie und Reihe.'],
+ rook:['Trace straight lines up to the first obstacle.','Ziehe gerade Linien bis zum ersten Hindernis.'],
+ prompt:['Mark the given information and the question in different colors.','Markiere Angaben und Frage in verschiedenen Farben.']
+}

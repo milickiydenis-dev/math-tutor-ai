@@ -1,0 +1,357 @@
+{
+  "tracks": {
+    "math": "Mathematics",
+    "analysis": "Logic and analysis",
+    "strategy": "Strategy and chess puzzles",
+    "spatial": "Spatial reasoning",
+    "school": "School and exams"
+  },
+  "strategies": {
+    "diagram": "Diagram",
+    "verify": "Check by reversing",
+    "estimate": "Estimate",
+    "reverse": "Work backwards",
+    "deduce": "Deduction",
+    "cases": "List cases",
+    "visualize": "Visualize",
+    "split": "Break into parts",
+    "patterning": "Find a pattern"
+  },
+  "domains": {
+    "number": "Numbers and place value",
+    "sum": "Addition and subtraction",
+    "product": "Multiplication and division",
+    "order": "Order of operations",
+    "fraction": "Fractions and decimals",
+    "signed": "Negative numbers",
+    "ratio": "Ratios and proportions",
+    "percent": "Percentages",
+    "algebra": "Algebra and equations",
+    "geometry": "Geometry and measurement",
+    "word": "Word problems",
+    "logic": "Reasoning and logic",
+    "deduction": "Deduction and proof",
+    "planning": "Planning and optimization",
+    "board": "Chessboard puzzles",
+    "visual": "Spatial transformations",
+    "exam": "School and exam tasks"
+  },
+  "competencies": {
+    "count": [
+      "Counting to 20",
+      "Count objects and name the numbers on either side of a number"
+    ],
+    "compare": [
+      "Comparing numbers",
+      "Order numbers up to 20 and choose the correct comparison sign"
+    ],
+    "tens": [
+      "Tens and ones",
+      "Split a two-digit number into tens and ones"
+    ],
+    "place": [
+      "Large numbers",
+      "Write and compare numbers up to one million, including zeros between digits"
+    ],
+    "round": [
+      "Rounding",
+      "Round to the nearest ten, hundred or thousand"
+    ],
+    "plus": [
+      "Adding up to 10",
+      "Combine two groups with a total of ten or less"
+    ],
+    "minus": [
+      "Subtracting within 10",
+      "Find what remains and check by adding"
+    ],
+    "bridge": [
+      "Crossing ten",
+      "Add and subtract within 20 by making ten first"
+    ],
+    "add": [
+      "Column addition",
+      "Add multi-digit numbers with regrouping"
+    ],
+    "subtract": [
+      "Column subtraction",
+      "Subtract across a zero digit by regrouping"
+    ],
+    "groups": [
+      "Equal groups",
+      "Write repeated addition as multiplication"
+    ],
+    "table": [
+      "Times tables",
+      "Multiply numbers from 0 to 10"
+    ],
+    "divide": [
+      "Sharing equally",
+      "Find the size or number of equal groups and check by multiplying"
+    ],
+    "remainder": [
+      "Remainders",
+      "Find whole groups and a remainder smaller than the divisor"
+    ],
+    "multiply": [
+      "Long multiplication",
+      "Multiply a multi-digit number by a two-digit number"
+    ],
+    "longdiv": [
+      "Long division",
+      "Divide large numbers with a zero in the quotient"
+    ],
+    "left": [
+      "Equal priority",
+      "Work through addition and subtraction from left to right"
+    ],
+    "priority": [
+      "Operation priority",
+      "Use all four operations in the correct order"
+    ],
+    "brackets": [
+      "Parentheses",
+      "Evaluate expressions with nested parentheses"
+    ],
+    "parts": [
+      "Parts of a whole",
+      "Identify halves, thirds and quarters"
+    ],
+    "fractional": [
+      "Fractions",
+      "Write a fraction and mark it on a number line"
+    ],
+    "equiv": [
+      "Equivalent fractions",
+      "Scale or simplify a fraction without changing its value"
+    ],
+    "common": [
+      "Common denominators",
+      "Compare fractions by giving them a common denominator"
+    ],
+    "fracsum": [
+      "Adding and subtracting fractions",
+      "Add and subtract fractions with different denominators"
+    ],
+    "fracmul": [
+      "Multiplying fractions",
+      "Find a fraction of a fraction and simplify the product"
+    ],
+    "fracdiv": [
+      "Dividing fractions",
+      "Divide by a nonzero fraction"
+    ],
+    "decimal": [
+      "Decimal notation",
+      "Write tenths and hundredths and compare decimals"
+    ],
+    "decsum": [
+      "Decimal addition and subtraction",
+      "Add and subtract numbers with different numbers of decimal places"
+    ],
+    "decmul": [
+      "Decimal multiplication and division",
+      "Multiply decimals and divide by a nonzero decimal"
+    ],
+    "line": [
+      "Numbers on either side of zero",
+      "Locate and compare integers on a number line"
+    ],
+    "absolute": [
+      "Absolute value and opposites",
+      "Find the distance from zero and the opposite number"
+    ],
+    "signedsum": [
+      "Adding and subtracting integers",
+      "Subtract an integer by adding its opposite"
+    ],
+    "signedmul": [
+      "Multiplying and dividing integers",
+      "Determine the sign and value of a product or quotient"
+    ],
+    "ratioform": [
+      "Writing ratios",
+      "Write a ratio in the requested order and simplify it"
+    ],
+    "rate": [
+      "Unit rates",
+      "Find the amount per unit and scale to another quantity"
+    ],
+    "proportion": [
+      "Direct proportion",
+      "Check a constant ratio and find the missing value"
+    ],
+    "hundred": [
+      "Percent as hundredths",
+      "Convert percentages to fractions and back"
+    ],
+    "share": [
+      "Percent of a number",
+      "Find a given percentage of a whole"
+    ],
+    "base": [
+      "Finding the whole",
+      "Recover a whole from a part and a nonzero percentage"
+    ],
+    "change": [
+      "Percent change",
+      "Calculate the change relative to the starting amount"
+    ],
+    "missing": [
+      "Missing numbers",
+      "Find a missing addend or a number being subtracted"
+    ],
+    "variable": [
+      "Expressions with variables",
+      "Substitute a number for a variable and evaluate the expression"
+    ],
+    "equation": [
+      "One-step equations",
+      "Solve an equation and check by substitution"
+    ],
+    "linear": [
+      "Two-step equations",
+      "Solve ax + b = c for an integer x with a nonzero coefficient a"
+    ],
+    "shape": [
+      "Flat shapes",
+      "Recognize a triangle, square, rectangle and circle"
+    ],
+    "length": [
+      "Length and units",
+      "Measure a line segment and convert centimeters to decimeters"
+    ],
+    "perimeter": [
+      "Perimeter",
+      "Add all side lengths of a polygon"
+    ],
+    "area": [
+      "Area of a rectangle",
+      "Find the area of a rectangle in square units"
+    ],
+    "angle": [
+      "Measuring angles",
+      "Measure an angle with a protractor and classify it"
+    ],
+    "volume": [
+      "Volume of a rectangular prism",
+      "Find volume from three dimensions in the same unit"
+    ],
+    "story": [
+      "One-step problems",
+      "Choose an operation by relating parts to the whole"
+    ],
+    "steps": [
+      "Multi-step problems",
+      "Plan two or three steps and include units in the answer"
+    ],
+    "motion": [
+      "Speed, time and distance",
+      "Find the unknown quantity for motion at a steady speed"
+    ],
+    "model": [
+      "Modeling with equations",
+      "Choose a variable and check whether your solution makes sense"
+    ],
+    "sort": [
+      "Sorting",
+      "Group objects by a given feature and explain your choice"
+    ],
+    "pattern": [
+      "Number patterns",
+      "Continue a sequence and describe a possible rule"
+    ],
+    "truth": [
+      "True and false statements",
+      "Check claims about all or at least one member of a set"
+    ],
+    "counter": [
+      "Counterexamples",
+      "Disprove a general claim with a suitable example"
+    ],
+    "cases": [
+      "Systematic counting",
+      "List the possibilities without gaps or repeats"
+    ],
+    "infer": [
+      "Chains of reasoning",
+      "Use two conditions to reach a conclusion and justify each step"
+    ],
+    "eliminate": [
+      "Elimination",
+      "Find the only option that meets every condition"
+    ],
+    "invariant": [
+      "Invariants",
+      "Show why a result is impossible when parity stays the same"
+    ],
+    "hypothesis": [
+      "Testing a conjecture",
+      "Find an example that distinguishes two possible rules"
+    ],
+    "backward": [
+      "Backward planning",
+      "Work backwards from a goal and check your plan forwards"
+    ],
+    "branch": [
+      "Decision trees",
+      "List possible continuations for each first move"
+    ],
+    "optimize": [
+      "Least-cost routes",
+      "Compare total route costs and justify the minimum"
+    ],
+    "robust": [
+      "Backup plans",
+      "Choose a first move that works for two different responses"
+    ],
+    "square": [
+      "Square coordinates",
+      "Identify a square by its file and rank"
+    ],
+    "rook": [
+      "Rook lines",
+      "Mark squares a rook can reach before fixed obstacles"
+    ],
+    "knight": [
+      "Knight routes",
+      "Find a two-move knight route using a common intermediate square"
+    ],
+    "cover": [
+      "Covering squares",
+      "Cover the marked squares with as few rooks as possible and justify your answer"
+    ],
+    "turn": [
+      "Mental rotation",
+      "Recognize a shape after a quarter turn"
+    ],
+    "mirror": [
+      "Mirror symmetry",
+      "Reflect a shape across an axis"
+    ],
+    "tile": [
+      "Tiling",
+      "Build a rectangle without gaps or overlaps"
+    ],
+    "net": [
+      "Cube nets",
+      "Predict opposite faces when folding a cube"
+    ],
+    "prompt": [
+      "Reading the question",
+      "Identify the question, given information and required answer format"
+    ],
+    "method": [
+      "Choosing a method",
+      "Compare two solutions and justify your choice"
+    ],
+    "check": [
+      "Checking answers",
+      "Check whether a result makes sense using estimates and units"
+    ],
+    "explain": [
+      "Explaining a solution",
+      "Justify each step and answer the question"
+    ]
+  }
+}

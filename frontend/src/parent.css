@@ -1,0 +1,29 @@
+.parent-dialog{width:min(940px,94vw);box-sizing:border-box}
+.parent-dashboard{display:grid;gap:14px;padding-block:4px 20px}
+.parent-dashboard h3{display:flex;align-items:center;gap:10px;color:var(--violet);margin:0}
+.parent-dashboard h4{margin:0 0 12px;font-size:1.04rem}
+.parent-panel,.parent-dashboard .parent-actions{border:1px solid var(--edge);background:var(--wash);padding:16px;border-radius:16px;min-width:0;margin:0}
+.parent-dashboard label{display:flex;align-items:center;gap:9px;justify-content:space-between}
+.parent-dashboard select,.parent-dashboard input{max-width:100%;min-width:0}
+.parent-dialog input:not([type=checkbox],[type=range],[type=file]){width:min(230px,100%);height:44px;padding:8px 12px;border:1px solid var(--edge);border-radius:12px}
+.parent-dialog input[type=file]{width:auto;height:auto}
+.parent-gate{display:grid;gap:12px;justify-items:start}
+.parent-gate label{display:grid;gap:6px}
+.parent-dashboard button{padding-inline:13px}
+.parent-dashboard fieldset{min-width:0}
+.parent-actions,.parent-actions form{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.parent-metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
+.parent-metrics div{background:var(--paper);border-radius:12px;padding:12px;font-size:.86rem}
+.parent-metrics b{display:block;color:var(--violet);font-size:1.5rem}
+.parent-track{display:grid;grid-template-columns:1fr 1fr;gap:3px 12px;margin-block:7px;align-items:center}
+.parent-track progress{width:100%;height:.65rem;accent-color:var(--violet)}
+.parent-track small{grid-column:1/-1;color:var(--sub)}
+.parent-chart{display:grid;gap:7px}
+.parent-chart>div{display:grid;grid-template-columns:7rem 1fr 4rem;gap:8px;align-items:center}
+.parent-bar{height:13px;border-radius:9px;overflow:hidden;display:flex}
+.parent-bar span:nth-child(1){background:#087667}
+.parent-bar span:nth-child(2){background:#6956c6}
+.parent-bar span:nth-child(3){background:#b3baca}
+.parent-panel summary{cursor:pointer;font-weight:750}
+.parent-panel label input[type=file]{font-size:.86rem}
+@media(max-width:550px){.parent-dialog{padding:14px}.parent-dashboard label{flex-wrap:wrap}.parent-chart>div{grid-template-columns:5rem 1fr 3rem}}

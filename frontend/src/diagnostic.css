@@ -1,0 +1,53 @@
+.diag input {font:inherit;font-size:18px;padding:14px 16px;border:1px solid #c8cce1;border-radius:14px;color:#242744;width:100%;min-width:0}
+.diag input:focus {outline:3px solid #d6ccff;border-color:#785de2}
+.diag .solution {background:#f1f8f6;padding:20px;border-radius:18px;display:grid;gap:8px;overflow-wrap:anywhere}
+.solution h3 {margin:0;color:#155f56}
+.diag .solution strong {font-size:16px}
+.training select {max-width:100%}
+.training label {min-width:0}
+.diag,.profile {background:white;border:1px solid #e6e8f4;border-radius:24px;padding:clamp(20px,4vw,48px)}
+.diag {max-width:780px;display:grid;gap:22px;box-shadow:0 12px 32px #22244a08}
+.diag>svg {background:#eeebff;border-radius:18px;padding:12px;width:58px;height:58px;color:#664ade}
+.diag h2 {font-size:clamp(21px,2.1vw,30px);line-height:1.38;letter-spacing:-.02em}
+.diag p,.diag small {line-height:1.6;color:#535d77}
+.diag-bar,.diag button,.hint {display:flex;align-items:center;gap:10px}
+.diag-bar {justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px}
+.diag label {display:grid;gap:7px;flex:1;min-width:170px;color:#565f78;font-size:14px;font-weight:650}
+.diag button,.diag select,.profile button {cursor:pointer;font:inherit;font-weight:700;border:1px solid #dddff0;border-radius:14px;padding:13px 18px;background:white;color:#5139ba}
+.diag select {color:#333955;font-size:16px;width:100%}
+.diag>.button,.diag>button {justify-self:start}
+.diag .button {background:var(--violet);color:white;padding:16px 24px;border:0}
+.diag button:disabled {opacity:.55;cursor:default}
+.diag button:enabled:hover,.profile button:hover {border-color:var(--violet);box-shadow:0 3px 12px #6345cf18}
+.diag progress {accent-color:var(--violet);width:100%;height:10px}
+.answers {display:grid;gap:12px}
+.answers button {text-align:left;color:#27294b;font-size:18px}
+.answers span {background:#f3f4fb;padding:6px 12px;border-radius:10px}
+.answers [aria-pressed=true] {border-color:var(--violet);background:#f2efff}
+.answers [aria-pressed=true] span {color:white;background:var(--violet)}
+.hint {padding:16px;background:#fff6df;border-radius:14px}
+.profile {padding:20px;margin-bottom:16px}
+.profile h3 {margin:0 0 6px}
+.profile small {color:#555f7b}
+.profile div {display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:14px;margin-top:12px}
+.profile button {font-size:14px;padding:8px 12px}
+.profile .strength {color:#13725d}
+.knowledge article p.evidence {font-size:14px;line-height:1.7;background:#f6f7fc;padding:12px;border-radius:12px}
+.assessment {max-width:900px}
+.assessment-clock,.assessment-title,.assessment-help {display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+.assessment-clock {justify-content:space-between;font-variant-numeric:tabular-nums;color:#4d5673}
+.assessment-dialogue,.assessment-tracks>div,.assessment-days>li {padding:16px;border:1px solid #e6e8f4;border-radius:16px;background:#f8f8ff}
+.assessment-dialogue,.assessment-results,.assessment-settings[open] {display:grid;gap:14px}
+.assessment-dialogue h3,.assessment-title h2,.assessment-results p {margin:0}
+.assessment summary {cursor:pointer;font-weight:650}
+.assessment-results details {padding:12px 0;border-bottom:1px solid #e6e8f4}
+.assessment-tracks,.assessment-days {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:10px}
+.assessment-days {padding-left:22px}
+.assessment-days>li>* {display:block}
+.assessment-dialogue form {display:flex;flex-wrap:wrap;gap:12px;margin:12px 0;align-items:end}
+.assessment-settings label,.assessment-settings button {margin:6px 0}
+.assessment-review ol {padding-left:24px;display:grid;gap:12px}
+.assessment-review li {padding:10px 12px;border:1px solid #e6e8f4;border-radius:12px}
+.assessment-review li p,.assessment-review li button {margin-top:5px}
+.assessment-review [aria-pressed=true] {border-color:var(--violet)}
+

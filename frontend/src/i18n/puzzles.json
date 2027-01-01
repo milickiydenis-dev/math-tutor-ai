@@ -1,0 +1,392 @@
+{
+  "en": {
+    "knight": [
+      "Knight’s journey",
+      "Reach ★ in the fewest moves. Jump two squares along one axis and one across. You may jump over walls, never land on them.",
+      "Each jump switches square colour. Compare your square with the star.",
+      "Work backwards from the star and look for a meeting square.",
+      "Trace the two long sides of a small rectangle and jump to the opposite corner.",
+      "Which landing squares bring you closer to the star?"
+    ],
+    "rook": [
+      "Rook corridors",
+      "Reach ★ in the fewest moves. Slide any distance horizontally or vertically. You cannot cross or land on a wall.",
+      "Look along your row and column until the first barrier.",
+      "Find an open line through the star and work back to a turning point.",
+      "Think of each straight corridor as a single move, however long it is.",
+      "Where can you turn to line up with the star?"
+    ],
+    "backward": [
+      "Checkpoint plan",
+      "Visit ◆ before ★ in the fewest steps. Move one square horizontally or vertically. Avoid walls.",
+      "Split the journey at the diamond.",
+      "Plan from the star back to the diamond, then connect to the start.",
+      "Count horizontal and vertical steps separately on each leg. Check for detours.",
+      "Which part of your plan avoids a detour?"
+    ],
+    "method": [
+      "Two ways home",
+      "Build two shortest routes to ★ with different first steps. Move one square horizontally or vertically. Avoid walls.",
+      "Look for two starting directions that reduce the remaining distance.",
+      "Keep the first route. Try a different initial step and compare lengths.",
+      "Start from the star and look for two different ways to approach the start.",
+      "Why can routes with different turns have the same length?"
+    ],
+    "optimize": [
+      "Route costs",
+      "Every number is the cost of a leg. Choose the route with the lowest total.",
+      "Add all legs in each row before comparing.",
+      "Group convenient sums and check every row.",
+      "Cancel equal costs across two routes before comparing the rest.",
+      "Can the cheapest first leg lead to an expensive route?"
+    ],
+    "pattern": [
+      "Hidden step",
+      "The change is constant. What comes next?",
+      "Compare neighbouring terms.",
+      "Subtract each term from the next. Add the common difference to the last term.",
+      "Use the gap between the first and third terms. It covers two equal steps.",
+      "How could you check your rule against the first three terms?"
+    ],
+    "eliminate": [
+      "Clue detective",
+      "Find the only number strictly between {low} and {high} with remainder {rem} when divided by {divisor}.",
+      "First exclude both boundaries and everything outside them.",
+      "Subtract the remainder from each remaining number. Look for an exact multiple.",
+      "Start with multiples of the divisor and add the remainder.",
+      "Which clue rules out the most candidates?"
+    ],
+    "cases": [
+      "Pair workshop",
+      "Select every unordered pair with a sum no greater than {limit}.",
+      "Fix one card and check all its partners.",
+      "Move to the next card. Skip pairs already considered.",
+      "Compare each partner with the limit minus the fixed card.",
+      "How do you know you have found every pair?"
+    ],
+    "turn": [
+      "Quarter turn",
+      "Rebuild the shape after a 90° clockwise turn about the centre. Select cells on the empty grid.",
+      "Follow the top edge to the right edge.",
+      "A cell’s distance from the top becomes its distance from the right.",
+      "Imagine turning the grid like a clock hand. Follow one corner first.",
+      "Which distances stay unchanged during the turn?"
+    ],
+    "mirror": [
+      "Mirror studio",
+      "Reflect the shape across the vertical centre line. Select cells on the empty grid.",
+      "A reflection keeps each cell in its row.",
+      "Count from the left in the original and the right in the reflection.",
+      "Fold the grid vertically in half and match overlapping cells.",
+      "What happens to cells on the mirror line?"
+    ],
+    "branch": [
+      "Branch tree",
+      "The left gate leads to rooms {left}. The right gate leads to rooms {right}. Which list gives all rooms reachable in two steps, with no repeats?",
+      "Follow each first move in turn.",
+      "Combine the lists and remove duplicate destinations.",
+      "Draw a tree and circle its distinct endpoints.",
+      "If a room appears in both branches, how many times should it be counted?"
+    ],
+    "robust": [
+      "Robust plans",
+      "Choose a plan that reaches at least {target} points under both responses. The paired outcomes are {outcomes}.",
+      "Check both outcomes of each plan.",
+      "Compare the smaller outcome with the target.",
+      "Cross out each plan with any outcome below the target.",
+      "Would the same plan still work if the target rose by one?"
+    ],
+    "cover": [
+      "Rook coverage",
+      "On an empty {size} × {size} board, cover {marks}. Each rook covers its entire row and column, including its own square. Lines do not stop at other rooks. What is the smallest number of rooks?",
+      "Look for rows or columns containing several marks.",
+      "Choose rows and columns, then pair them to place rooks.",
+      "Try every choice of rows and count the columns that remain necessary.",
+      "How could you rule out a solution with one fewer rook?"
+    ],
+    "hypothesis": [
+      "Test the rules",
+      "Rule A multiplies by {a}. Rule B also multiplies by {a}, then adds {b} only for inputs above {cutoff}. Which input distinguishes the rules?",
+      "Find where the rules behave differently.",
+      "Test an input beyond the threshold.",
+      "Compare the two output expressions by subtracting them.",
+      "What would change if the threshold moved?"
+    ],
+    "tile": [
+      "Tile workshop",
+      "You have {count} tiles of size 1 × {a}. Which rectangle can you fill with all tiles without gaps, cuts or overlaps?",
+      "Find the total area of the tiles.",
+      "Check the rectangle area and try placing parallel strips along the divisible side.",
+      "Draw a rectangle with groups of equal rows.",
+      "Can two rectangles with equal area differ in how easily they tile?"
+    ],
+    "net": [
+      "Fold a cube",
+      "The strip is {strip}. Tabs {top} and {bottom} attach on opposite sides of {tab}. Which face is opposite {face} when folded into a cube?",
+      "Imagine the strip wrapping around the four sides.",
+      "The tabs form the two caps. In the strip, opposite faces are two positions apart.",
+      "Label a small paper strip and fold it around a cube.",
+      "Why is the first face in the strip adjacent to the last after folding?"
+    ]
+  },
+  "ru": {
+    "knight": [
+      "Путь коня",
+      "Доберись до ★ за минимум ходов. Прыгай на две клетки вдоль одной оси и на одну поперёк. Через стены прыгать можно, вставать на них нельзя.",
+      "Каждый прыжок меняет цвет клетки. Сравни цвет старта и цели.",
+      "Иди от звезды назад и ищи клетку встречи.",
+      "Представь прямоугольник размером две на одну клетку. Прыгни в противоположный угол.",
+      "Какие прыжки приблизят коня к звезде?"
+    ],
+    "rook": [
+      "Коридоры ладьи",
+      "Доберись до ★ за минимум ходов. Ходи по горизонтали или вертикали на любое расстояние. На стены и сквозь них ходить нельзя.",
+      "Проследи ряд и столбец до первой стены.",
+      "Найди свободную линию через звезду и определи точку поворота.",
+      "Считай каждый прямой коридор одним ходом независимо от длины.",
+      "Где повернуть, чтобы выйти на одну линию со звездой?"
+    ],
+    "backward": [
+      "План с остановкой",
+      "Посети ◆ до ★ за минимум шагов. Ходи на одну клетку по горизонтали или вертикали. Обходи стены.",
+      "Раздели путь на две части у ромба.",
+      "Пройди мысленно от звезды к ромбу, затем соедини его со стартом.",
+      "Для каждой части отдельно посчитай шаги по горизонтали и вертикали. Проверь обходы.",
+      "На каком участке можно избежать обхода?"
+    ],
+    "method": [
+      "Два пути домой",
+      "Найди два кратчайших пути до ★ с разными первыми шагами. Ходи на одну клетку по горизонтали или вертикали. Обходи стены.",
+      "Поищи два направления, которые сокращают расстояние до цели.",
+      "Сохрани первый путь. Начни второй иначе и сравни длины.",
+      "Иди от звезды назад и ищи два подхода к старту.",
+      "Почему пути с разными поворотами могут быть равны по длине?"
+    ],
+    "optimize": [
+      "Цена маршрута",
+      "Числа показывают стоимость участков. Выбери самый дешёвый маршрут.",
+      "Сложи стоимости всех участков в каждой строке.",
+      "Сгруппируй удобные слагаемые и проверь каждую строку.",
+      "Вычеркни одинаковые стоимости в двух маршрутах и сравни остатки.",
+      "Может ли дешёвый первый участок вести к дорогому маршруту?"
+    ],
+    "pattern": [
+      "Скрытый шаг",
+      "Шаг постоянный. Какое число следующее?",
+      "Сравни соседние числа.",
+      "Из каждого следующего числа вычти предыдущее. Прибавь найденную разность к последнему числу.",
+      "От первого числа до третьего два одинаковых шага. Используй эту разность.",
+      "Как проверить правило на первых трёх числах?"
+    ],
+    "eliminate": [
+      "Числовой детектив",
+      "Найди число строго между {low} и {high}, которое при делении на {divisor} даёт остаток {rem}.",
+      "Исключи обе границы и всё за ними.",
+      "Вычти остаток из каждого оставшегося числа. Найди результат, который делится без остатка.",
+      "Начни с чисел, кратных делителю, и добавь остаток.",
+      "Какое условие исключает больше всего вариантов?"
+    ],
+    "cases": [
+      "Мастерская пар",
+      "Выбери все пары с суммой не больше {limit}. Порядок не важен.",
+      "Зафиксируй одну карточку и проверь всех партнёров.",
+      "Перейди к следующей карточке. Пропускай уже проверенные пары.",
+      "Вычти число на выбранной карточке из предела и сравни с остатком возможных партнёров.",
+      "Как убедиться, что найдены все пары?"
+    ],
+    "turn": [
+      "Четверть оборота",
+      "Поверни фигуру на 90° по часовой стрелке вокруг центра. Отметь клетки на пустой сетке.",
+      "Верхний край станет правым.",
+      "Расстояние клетки от верхнего края станет расстоянием от правого.",
+      "Представь, что сетка движется как стрелка часов. Проследи за одним углом.",
+      "Какие расстояния при повороте сохраняются?"
+    ],
+    "mirror": [
+      "Зеркальная студия",
+      "Отрази фигуру относительно вертикальной оси через центр. Отметь клетки на пустой сетке.",
+      "При отражении каждая клетка остаётся в своём ряду.",
+      "В исходной фигуре считай слева, а в отражении справа.",
+      "Мысленно сложи сетку пополам по вертикали. Какие клетки совпадут?",
+      "Что произойдёт с клетками на оси отражения?"
+    ],
+    "branch": [
+      "Дерево вариантов",
+      "Левые ворота ведут в комнаты {left}, правые — в комнаты {right}. В каком списке все комнаты, достижимые за два шага, без повторов?",
+      "Проверь каждый первый ход по очереди.",
+      "Объедини списки и убери повторяющиеся комнаты.",
+      "Нарисуй дерево и обведи разные конечные точки.",
+      "Сколько раз считать комнату, которая есть в обеих ветвях?"
+    ],
+    "robust": [
+      "Надёжные планы",
+      "Выбери план, дающий не менее {target} очков при обоих ответах. Пары результатов: {outcomes}.",
+      "Проверь оба результата каждого плана.",
+      "Сравни меньший результат с целью.",
+      "Вычеркни каждый план, у которого есть результат ниже цели.",
+      "Сработает ли план при увеличении цели на единицу?"
+    ],
+    "cover": [
+      "Покрытие ладьями",
+      "На пустой доске {size} × {size} покрой клетки {marks}. Каждая ладья покрывает весь свой ряд и столбец, включая свою клетку. Другие ладьи не перекрывают линии. Сколько ладей нужно как минимум?",
+      "Найди ряды и столбцы с несколькими отметками.",
+      "Выбери ряды и столбцы, затем попарно совмести их для размещения ладей.",
+      "Перебери наборы рядов и считай необходимые оставшиеся столбцы.",
+      "Как доказать, что одной ладьи меньше не хватит?"
+    ],
+    "hypothesis": [
+      "Проверка правил",
+      "Правило A умножает на {a}. Правило B также умножает на {a}, но добавляет {b} только для входов больше {cutoff}. Какой вход различает правила?",
+      "Найди, когда правила ведут себя по-разному.",
+      "Проверь вход за порогом.",
+      "Вычти один результат из другого.",
+      "Что изменится при сдвиге порога?"
+    ],
+    "tile": [
+      "Мастерская плиток",
+      "Есть {count} плиток размера 1 × {a}. Какой прямоугольник можно заполнить всеми плитками без зазоров, разрезов и наложений?",
+      "Найди общую площадь плиток.",
+      "Проверь площадь прямоугольника и уложи параллельные полосы вдоль стороны, которая делится на длину плитки.",
+      "Нарисуй прямоугольник из одинаковых рядов.",
+      "Могут ли прямоугольники одинаковой площади укладываться по-разному?"
+    ],
+    "net": [
+      "Сложи куб",
+      "Полоса граней: {strip}. К грани {tab} с двух противоположных сторон примыкают {top} и {bottom}. Какая грань окажется напротив {face} при складывании куба?",
+      "Представь, как полоса образует четыре боковые грани.",
+      "Две выступающие грани закрывают верх и низ. В полосе противоположные грани разделены одной клеткой.",
+      "Подпиши бумажную полоску и оберни ею кубик.",
+      "Почему первая и последняя грани полосы становятся соседними?"
+    ]
+  },
+  "de": {
+    "knight": [
+      "Springerreise",
+      "Erreiche ★ in möglichst wenigen Zügen. Springe zwei Felder in eine Richtung und eines quer dazu. Überspringe Mauern, aber lande nicht darauf.",
+      "Jeder Sprung wechselt die Feldfarbe. Vergleiche Start und Ziel.",
+      "Gehe vom Stern rückwärts und suche ein gemeinsames Feld.",
+      "Stell dir ein Rechteck vor, zwei Felder lang und eines breit. Springe zur gegenüberliegenden Ecke.",
+      "Welche Sprünge bringen dich näher zum Stern?"
+    ],
+    "rook": [
+      "Turmwege",
+      "Erreiche ★ in möglichst wenigen Zügen. Ziehe beliebig weit waagerecht oder senkrecht. Mauern sind gesperrt und dürfen nicht übersprungen werden.",
+      "Folge deiner Reihe und Spalte bis zur ersten Mauer.",
+      "Suche eine freie Linie durch den Stern und gehe bis zu einem Wendepunkt zurück.",
+      "Zähle jeden geraden Gang als einen Zug, egal wie lang er ist.",
+      "Wo kannst du abbiegen, um auf eine Linie mit dem Stern zu kommen?"
+    ],
+    "backward": [
+      "Mit Zwischenziel",
+      "Besuche ◆ vor ★ in möglichst wenigen Schritten. Gehe je ein Feld waagerecht oder senkrecht. Umgehe Mauern.",
+      "Teile den Weg an der Raute.",
+      "Plane vom Stern zurück zur Raute und verbinde sie mit dem Start.",
+      "Zähle waagerechte und senkrechte Schritte für jede Strecke getrennt. Prüfe Umwege.",
+      "Wo kannst du einen Umweg vermeiden?"
+    ],
+    "method": [
+      "Zwei Wege zum Ziel",
+      "Finde zwei kürzeste Wege zu ★ mit verschiedenen ersten Schritten. Gehe je ein Feld waagerecht oder senkrecht. Umgehe Mauern.",
+      "Suche zwei Startrichtungen, die den Abstand zum Ziel verkürzen.",
+      "Behalte den ersten Weg. Beginne anders und vergleiche die Längen.",
+      "Gehe vom Stern rückwärts und suche zwei verschiedene Zugänge zum Start.",
+      "Warum können Wege mit verschiedenen Kurven gleich lang sein?"
+    ],
+    "optimize": [
+      "Reisekosten",
+      "Jede Zahl steht für die Kosten einer Etappe. Wähle die günstigste Route.",
+      "Addiere die Kosten aller Etappen jeder Zeile.",
+      "Bilde einfache Teilsummen und prüfe jede Zeile.",
+      "Streiche gleiche Kosten bei zwei Routen und vergleiche den Rest.",
+      "Kann die günstigste erste Etappe zu einer teuren Route gehören?"
+    ],
+    "pattern": [
+      "Versteckter Schritt",
+      "Die Schrittweite bleibt gleich. Welche Zahl folgt?",
+      "Vergleiche benachbarte Zahlen.",
+      "Ziehe jede Zahl von der nächsten ab. Addiere die Differenz zur letzten Zahl.",
+      "Zwischen der ersten und der dritten Zahl liegen zwei gleich große Schritte.",
+      "Wie kannst du die Regel mit den ersten drei Zahlen prüfen?"
+    ],
+    "eliminate": [
+      "Zahlendetektiv",
+      "Finde die Zahl, die strikt zwischen {low} und {high} liegt und bei Division durch {divisor} den Rest {rem} hat.",
+      "Streiche die Grenzen und alle Zahlen außerhalb.",
+      "Ziehe den Rest von jeder übrigen Zahl ab. Suche ein Vielfaches des Teilers.",
+      "Beginne mit Vielfachen des Teilers und addiere den Rest.",
+      "Welcher Hinweis schließt die meisten Zahlen aus?"
+    ],
+    "cases": [
+      "Paare bilden",
+      "Wähle alle Paare mit einer Summe von höchstens {limit}. Die Reihenfolge ist egal.",
+      "Halte eine Karte fest und prüfe alle Partner.",
+      "Gehe zur nächsten Karte. Überspringe bereits geprüfte Paare.",
+      "Ziehe die feste Zahl von der Grenze ab und vergleiche die Partner mit dem Rest.",
+      "Wie kannst du sicher sein, dass alle Paare gefunden sind?"
+    ],
+    "turn": [
+      "Vierteldrehung",
+      "Drehe die Figur um 90° im Uhrzeigersinn um die Mitte. Markiere die Felder im leeren Raster.",
+      "Der obere Rand wird zum rechten Rand.",
+      "Der Abstand zum oberen Rand wird zum Abstand zum rechten Rand.",
+      "Drehe das Raster gedanklich wie einen Uhrzeiger. Verfolge zuerst eine Ecke.",
+      "Welche Abstände bleiben bei der Drehung gleich?"
+    ],
+    "mirror": [
+      "Spiegelatelier",
+      "Spiegle die Figur an der senkrechten Mittelachse. Markiere die Felder im leeren Raster.",
+      "Jedes gespiegelte Feld bleibt in seiner Zeile.",
+      "Zähle im Original von links und im Spiegelbild von rechts.",
+      "Falte das Raster gedanklich an der senkrechten Achse und vergleiche die Felder.",
+      "Was passiert mit Feldern auf der Spiegelachse?"
+    ],
+    "branch": [
+      "Entscheidungsbaum",
+      "Das linke Tor führt zu den Räumen {left}. Das rechte führt zu {right}. Welche Liste enthält alle in zwei Schritten erreichbaren Räume ohne Wiederholung?",
+      "Verfolge jeden ersten Schritt einzeln.",
+      "Vereine beide Listen und streiche doppelte Ziele.",
+      "Zeichne einen Baum und markiere unterschiedliche Endpunkte.",
+      "Wie oft zählt ein Raum in beiden Ästen?"
+    ],
+    "robust": [
+      "Robuste Pläne",
+      "Wähle einen Plan, der bei beiden Reaktionen mindestens {target} Punkte erreicht. Die Ergebnispaarungen sind {outcomes}.",
+      "Prüfe beide Ergebnisse jedes Plans.",
+      "Vergleiche das kleinere Ergebnis mit dem Ziel.",
+      "Streiche jeden Plan mit einem Ergebnis unter dem Ziel.",
+      "Erreicht derselbe Plan ein um eins höheres Ziel?"
+    ],
+    "cover": [
+      "Turmabdeckung",
+      "Decke auf einem leeren Brett mit {size} × {size} Feldern die Felder {marks} ab. Jeder Turm deckt seine ganze Zeile und Spalte samt eigenem Feld ab. Andere Türme blockieren die Linien nicht. Wie viele Türme brauchst du mindestens?",
+      "Suche Zeilen und Spalten mit mehreren Marken.",
+      "Wähle Zeilen und Spalten und paare sie für die Turmpositionen.",
+      "Teste die Zeilenauswahlen und zähle jeweils die noch nötigen Spalten.",
+      "Wie schließt du eine Lösung mit einem Turm weniger aus?"
+    ],
+    "hypothesis": [
+      "Regeln testen",
+      "Regel A multipliziert mit {a}. Regel B multipliziert auch mit {a}, addiert aber {b} für Eingaben über {cutoff}. Welche Eingabe unterscheidet die Regeln?",
+      "Finde den Bereich, in dem sich die Regeln unterscheiden.",
+      "Teste eine Eingabe oberhalb der Grenze.",
+      "Vergleiche die Ausgaben durch Subtraktion.",
+      "Was ändert sich bei einer anderen Grenze?"
+    ],
+    "tile": [
+      "Plättchenwerkstatt",
+      "Du hast {count} Plättchen der Größe 1 × {a}. Welches Rechteck lässt sich mit allen Plättchen lückenlos und ohne Schneiden oder Überlappen füllen?",
+      "Bestimme die Gesamtfläche der Plättchen.",
+      "Prüfe die Fläche und lege parallele Streifen entlang der teilbaren Seite.",
+      "Zeichne das Rechteck in Gruppen gleicher Reihen.",
+      "Können flächengleiche Rechtecke unterschiedlich zu pflastern sein?"
+    ],
+    "net": [
+      "Würfel falten",
+      "Der Streifen lautet {strip}. Die Laschen {top} und {bottom} sitzen gegenüber an {tab}. Welche Fläche liegt nach dem Falten gegenüber von {face}?",
+      "Stell dir den Streifen um vier Seiten herum vor.",
+      "Die Laschen bilden Deckel und Boden. Gegenflächen im Streifen liegen zwei Positionen auseinander.",
+      "Beschrifte einen Papierstreifen und falte ihn um einen Würfel.",
+      "Warum sind erste und letzte Fläche nach dem Falten benachbart?"
+    ]
+  }
+}

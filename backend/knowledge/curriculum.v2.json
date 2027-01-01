@@ -1,0 +1,2584 @@
+{
+  "schema_version": 2,
+  "version": "2.0.0",
+  "tracks": [
+    {
+      "id": "math",
+      "labels": {
+        "ru": "Математическое развитие",
+        "de": "Mathematische Entwicklung"
+      }
+    },
+    {
+      "id": "analysis",
+      "labels": {
+        "ru": "Логика и анализ",
+        "de": "Logik und Analyse"
+      }
+    },
+    {
+      "id": "strategy",
+      "labels": {
+        "ru": "Стратегия и шахматные задачи",
+        "de": "Strategie und Schachaufgaben"
+      }
+    },
+    {
+      "id": "spatial",
+      "labels": {
+        "ru": "Пространственное мышление",
+        "de": "Räumliches Denken"
+      }
+    },
+    {
+      "id": "school",
+      "labels": {
+        "ru": "Школа и экзамены",
+        "de": "Schule und Prüfungen"
+      }
+    }
+  ],
+  "strategies": [
+    {
+      "id": "diagram",
+      "labels": {
+        "ru": "Схема",
+        "de": "Skizze"
+      }
+    },
+    {
+      "id": "verify",
+      "labels": {
+        "ru": "Обратная проверка",
+        "de": "Gegenprobe"
+      }
+    },
+    {
+      "id": "estimate",
+      "labels": {
+        "ru": "Оценка",
+        "de": "Überschlag"
+      }
+    },
+    {
+      "id": "reverse",
+      "labels": {
+        "ru": "От цели к началу",
+        "de": "Rückwärtsarbeiten"
+      }
+    },
+    {
+      "id": "deduce",
+      "labels": {
+        "ru": "Дедукция",
+        "de": "Deduktion"
+      }
+    },
+    {
+      "id": "cases",
+      "labels": {
+        "ru": "Перебор случаев",
+        "de": "Fallunterscheidung"
+      }
+    },
+    {
+      "id": "visualize",
+      "labels": {
+        "ru": "Мысленное преобразование",
+        "de": "Mentale Transformation"
+      }
+    },
+    {
+      "id": "split",
+      "labels": {
+        "ru": "Разбиение на части",
+        "de": "Zerlegen"
+      }
+    },
+    {
+      "id": "patterning",
+      "labels": {
+        "ru": "Поиск закономерности",
+        "de": "Muster erkennen"
+      }
+    }
+  ],
+  "domains": [
+    {
+      "id": "number",
+      "labels": {
+        "ru": "Числа и разряды",
+        "de": "Zahlen und Stellenwerte"
+      },
+      "track": "math"
+    },
+    {
+      "id": "sum",
+      "labels": {
+        "ru": "Сложение и вычитание",
+        "de": "Addition und Subtraktion"
+      },
+      "track": "math"
+    },
+    {
+      "id": "product",
+      "labels": {
+        "ru": "Умножение и деление",
+        "de": "Multiplikation und Division"
+      },
+      "track": "math"
+    },
+    {
+      "id": "order",
+      "labels": {
+        "ru": "Порядок действий",
+        "de": "Rechenregeln"
+      },
+      "track": "math"
+    },
+    {
+      "id": "fraction",
+      "labels": {
+        "ru": "Дроби и десятичные числа",
+        "de": "Brüche und Dezimalzahlen"
+      },
+      "track": "math"
+    },
+    {
+      "id": "signed",
+      "labels": {
+        "ru": "Отрицательные числа",
+        "de": "Negative Zahlen"
+      },
+      "track": "math"
+    },
+    {
+      "id": "ratio",
+      "labels": {
+        "ru": "Отношения и пропорции",
+        "de": "Verhältnisse und Proportionen"
+      },
+      "track": "math"
+    },
+    {
+      "id": "percent",
+      "labels": {
+        "ru": "Проценты",
+        "de": "Prozentrechnung"
+      },
+      "track": "math"
+    },
+    {
+      "id": "algebra",
+      "labels": {
+        "ru": "Алгебра и уравнения",
+        "de": "Algebra und Gleichungen"
+      },
+      "track": "math"
+    },
+    {
+      "id": "geometry",
+      "labels": {
+        "ru": "Геометрия и измерения",
+        "de": "Geometrie und Messen"
+      },
+      "track": "math"
+    },
+    {
+      "id": "word",
+      "labels": {
+        "ru": "Текстовые задачи",
+        "de": "Sachaufgaben"
+      },
+      "track": "math"
+    },
+    {
+      "id": "logic",
+      "labels": {
+        "ru": "Рассуждения и логика",
+        "de": "Mathematisches Denken und Logik"
+      },
+      "track": "analysis"
+    },
+    {
+      "id": "deduction",
+      "labels": {
+        "ru": "Выводы и доказательства",
+        "de": "Schlussfolgern und Beweisen"
+      },
+      "track": "analysis"
+    },
+    {
+      "id": "planning",
+      "labels": {
+        "ru": "Планирование и оптимизация",
+        "de": "Planung und Optimierung"
+      },
+      "track": "strategy"
+    },
+    {
+      "id": "board",
+      "labels": {
+        "ru": "Задачи на шахматной доске",
+        "de": "Aufgaben auf dem Schachbrett"
+      },
+      "track": "strategy"
+    },
+    {
+      "id": "visual",
+      "labels": {
+        "ru": "Пространственные преобразования",
+        "de": "Räumliche Vorstellungen"
+      },
+      "track": "spatial"
+    },
+    {
+      "id": "exam",
+      "labels": {
+        "ru": "Учебные и экзаменационные задачи",
+        "de": "Schul- und Prüfungsaufgaben"
+      },
+      "track": "school"
+    }
+  ],
+  "competencies": [
+    {
+      "id": "count",
+      "domain": "number",
+      "labels": {
+        "ru": "Счёт до 20",
+        "de": "Zählen bis 20"
+      },
+      "objective": {
+        "ru": "Сосчитать предметы и назвать соседей числа",
+        "de": "Gegenstände zählen und Nachbarzahlen nennen"
+      },
+      "difficulty": 1,
+      "prerequisites": [],
+      "mastery_criteria": "Самостоятельно выполнить задание «Сосчитать предметы и назвать соседей числа» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "пропуск нуля при обратном счёте"
+      ],
+      "teaching_approach": "Передвигать по одной фишке на числовой дорожке",
+      "exercise_types": [
+        "счёт",
+        "числовой ряд"
+      ],
+      "strategies": [
+        "diagram",
+        "split"
+      ]
+    },
+    {
+      "id": "compare",
+      "domain": "number",
+      "labels": {
+        "ru": "Сравнение чисел",
+        "de": "Zahlen vergleichen"
+      },
+      "objective": {
+        "ru": "Расположить числа до 20 по возрастанию и выбрать знак",
+        "de": "Zahlen bis 20 ordnen und das passende Vergleichszeichen wählen"
+      },
+      "difficulty": 1,
+      "prerequisites": [
+        "count"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Расположить числа до 20 по возрастанию и выбрать знак» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "путаница знаков больше и меньше"
+      ],
+      "teaching_approach": "Сопоставить предметы парами и показать остаток",
+      "exercise_types": [
+        "сравнение",
+        "упорядочивание"
+      ],
+      "strategies": [
+        "diagram",
+        "split"
+      ]
+    },
+    {
+      "id": "tens",
+      "domain": "number",
+      "labels": {
+        "ru": "Десятки и единицы",
+        "de": "Zehner und Einer"
+      },
+      "objective": {
+        "ru": "Разложить двузначное число на десятки и единицы",
+        "de": "Eine zweistellige Zahl in Zehner und Einer zerlegen"
+      },
+      "difficulty": 1,
+      "prerequisites": [
+        "count"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Разложить двузначное число на десятки и единицы» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "перестановка цифр в 14 и 41"
+      ],
+      "teaching_approach": "Связать палочки в десятки и оставить единицы отдельно",
+      "exercise_types": [
+        "разложение",
+        "запись числа"
+      ],
+      "strategies": [
+        "diagram",
+        "split"
+      ]
+    },
+    {
+      "id": "place",
+      "domain": "number",
+      "labels": {
+        "ru": "Многозначные числа",
+        "de": "Mehrstellige Zahlen"
+      },
+      "objective": {
+        "ru": "Записать и сравнить числа до миллиона с нулями внутри",
+        "de": "Zahlen bis zu einer Million mit inneren Nullen schreiben und vergleichen"
+      },
+      "difficulty": 2,
+      "prerequisites": [
+        "tens",
+        "compare"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Записать и сравнить числа до миллиона с нулями внутри» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "пропуск пустого разряда"
+      ],
+      "teaching_approach": "Разместить цифры в таблице классов и разрядов",
+      "exercise_types": [
+        "диктант",
+        "сравнение"
+      ],
+      "strategies": [
+        "diagram",
+        "split"
+      ]
+    },
+    {
+      "id": "round",
+      "domain": "number",
+      "labels": {
+        "ru": "Округление",
+        "de": "Runden"
+      },
+      "objective": {
+        "ru": "Округлить до десятков, сотен и тысяч",
+        "de": "Auf Zehner, Hunderter und Tausender runden"
+      },
+      "difficulty": 2,
+      "prerequisites": [
+        "place"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Округлить до десятков, сотен и тысяч» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "проверка последней цифры вместо соседней"
+      ],
+      "teaching_approach": "Отметить ближайшие круглые числа и середину отрезка",
+      "exercise_types": [
+        "оценка",
+        "числовая прямая"
+      ],
+      "strategies": [
+        "diagram",
+        "estimate"
+      ]
+    },
+    {
+      "id": "plus",
+      "domain": "sum",
+      "labels": {
+        "ru": "Сложение до 10",
+        "de": "Addieren bis 10"
+      },
+      "objective": {
+        "ru": "Найти сумму двух групп в пределах десяти",
+        "de": "Zwei Mengen im Zahlenraum bis zehn zusammenzählen"
+      },
+      "difficulty": 1,
+      "prerequisites": [
+        "count"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Найти сумму двух групп в пределах десяти» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "двойной счёт первого предмета"
+      ],
+      "teaching_approach": "Объединить две группы на рамке из десяти клеток",
+      "exercise_types": [
+        "модель",
+        "устный счёт"
+      ],
+      "strategies": [
+        "split",
+        "verify"
+      ]
+    },
+    {
+      "id": "minus",
+      "domain": "sum",
+      "labels": {
+        "ru": "Вычитание до 10",
+        "de": "Subtrahieren bis 10"
+      },
+      "objective": {
+        "ru": "Найти остаток и проверить ответ сложением",
+        "de": "Den Rest bestimmen und durch Addition prüfen"
+      },
+      "difficulty": 1,
+      "prerequisites": [
+        "plus"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Найти остаток и проверить ответ сложением» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "подмена остатка числом убранных предметов"
+      ],
+      "teaching_approach": "Закрыть часть фишек и восстановить целое",
+      "exercise_types": [
+        "устный счёт",
+        "пропуск"
+      ],
+      "strategies": [
+        "split",
+        "verify"
+      ]
+    },
+    {
+      "id": "bridge",
+      "domain": "sum",
+      "labels": {
+        "ru": "Переход через десяток",
+        "de": "Zehnerübergang"
+      },
+      "objective": {
+        "ru": "Сложить и вычесть в пределах 20 через десяток",
+        "de": "Bis 20 mit Zehnerübergang addieren und subtrahieren"
+      },
+      "difficulty": 2,
+      "prerequisites": [
+        "minus",
+        "tens"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Сложить и вычесть в пределах 20 через десяток» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "потеря второй части слагаемого"
+      ],
+      "teaching_approach": "Разбить шаг на движение до десяти и после него",
+      "exercise_types": [
+        "устный счёт",
+        "разложение"
+      ],
+      "strategies": [
+        "split",
+        "verify"
+      ]
+    },
+    {
+      "id": "add",
+      "domain": "sum",
+      "labels": {
+        "ru": "Письменное сложение",
+        "de": "Schriftliche Addition"
+      },
+      "objective": {
+        "ru": "Сложить многозначные числа с переносом",
+        "de": "Mehrstellige Zahlen mit Übertrag addieren"
+      },
+      "difficulty": 2,
+      "prerequisites": [
+        "bridge",
+        "place"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Сложить многозначные числа с переносом» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "забытый перенос единицы в старший разряд"
+      ],
+      "teaching_approach": "Обменять десять кубиков на один брусок и записать перенос",
+      "exercise_types": [
+        "столбик",
+        "поиск ошибки"
+      ],
+      "strategies": [
+        "split",
+        "verify"
+      ]
+    },
+    {
+      "id": "subtract",
+      "domain": "sum",
+      "labels": {
+        "ru": "Письменное вычитание",
+        "de": "Schriftliche Subtraktion"
+      },
+      "objective": {
+        "ru": "Вычесть столбиком с разменом через нулевой разряд",
+        "de": "Schriftlich über eine Nullstelle hinweg subtrahieren"
+      },
+      "difficulty": 3,
+      "prerequisites": [
+        "add"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Вычесть столбиком с разменом через нулевой разряд» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "вычитание меньшей цифры из большей в любом порядке"
+      ],
+      "teaching_approach": "Показать последовательный размен сотни на десятки и единицы",
+      "exercise_types": [
+        "столбик",
+        "проверка"
+      ],
+      "strategies": [
+        "split",
+        "verify"
+      ]
+    },
+    {
+      "id": "groups",
+      "domain": "product",
+      "labels": {
+        "ru": "Равные группы",
+        "de": "Gleich große Gruppen"
+      },
+      "objective": {
+        "ru": "Заменить сумму одинаковых слагаемых произведением",
+        "de": "Gleiche Summanden als Produkt schreiben"
+      },
+      "difficulty": 1,
+      "prerequisites": [
+        "plus"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Заменить сумму одинаковых слагаемых произведением» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "сложение числа групп и их размера"
+      ],
+      "teaching_approach": "Разложить фишки в прямоугольные ряды",
+      "exercise_types": [
+        "модель",
+        "запись выражения"
+      ],
+      "strategies": [
+        "split",
+        "verify"
+      ]
+    },
+    {
+      "id": "table",
+      "domain": "product",
+      "labels": {
+        "ru": "Таблица умножения",
+        "de": "Einmaleins"
+      },
+      "objective": {
+        "ru": "Вычислить произведения множителей от 0 до 10",
+        "de": "Mit Faktoren von 0 bis 10 multiplizieren"
+      },
+      "difficulty": 2,
+      "prerequisites": [
+        "groups",
+        "bridge"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Вычислить произведения множителей от 0 до 10» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "смешение умножения на ноль и на один"
+      ],
+      "teaching_approach": "Вывести новые факты из удвоения и соседних рядов",
+      "exercise_types": [
+        "устный счёт",
+        "пары"
+      ],
+      "strategies": [
+        "split",
+        "verify"
+      ]
+    },
+    {
+      "id": "divide",
+      "domain": "product",
+      "labels": {
+        "ru": "Деление поровну",
+        "de": "Gerechtes Teilen"
+      },
+      "objective": {
+        "ru": "Найти размер или число равных групп и проверить умножением",
+        "de": "Größe oder Anzahl gleicher Gruppen bestimmen und durch Multiplikation prüfen"
+      },
+      "difficulty": 2,
+      "prerequisites": [
+        "table"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Найти размер или число равных групп и проверить умножением» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "перестановка делимого и делителя"
+      ],
+      "teaching_approach": "Сравнить раздачу поровну и упаковку по заданному числу",
+      "exercise_types": [
+        "распределение",
+        "пропуск"
+      ],
+      "strategies": [
+        "split",
+        "verify"
+      ]
+    },
+    {
+      "id": "remainder",
+      "domain": "product",
+      "labels": {
+        "ru": "Деление с остатком",
+        "de": "Division mit Rest"
+      },
+      "objective": {
+        "ru": "Выделить полные группы и остаток меньше делителя",
+        "de": "Volle Gruppen und einen Rest kleiner als der Divisor bestimmen"
+      },
+      "difficulty": 3,
+      "prerequisites": [
+        "divide",
+        "subtract"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Выделить полные группы и остаток меньше делителя» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "остаток равен делителю"
+      ],
+      "teaching_approach": "Собрать ещё одну группу при слишком большом остатке",
+      "exercise_types": [
+        "группировка",
+        "проверка"
+      ],
+      "strategies": [
+        "split",
+        "verify"
+      ]
+    },
+    {
+      "id": "multiply",
+      "domain": "product",
+      "labels": {
+        "ru": "Письменное умножение",
+        "de": "Schriftliche Multiplikation"
+      },
+      "objective": {
+        "ru": "Умножить многозначное число на двузначное",
+        "de": "Eine mehrstellige Zahl mit einer zweistelligen Zahl multiplizieren"
+      },
+      "difficulty": 3,
+      "prerequisites": [
+        "table",
+        "add"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Умножить многозначное число на двузначное» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "нет сдвига второго произведения"
+      ],
+      "teaching_approach": "Разложить множитель на десятки и единицы",
+      "exercise_types": [
+        "столбик",
+        "оценка"
+      ],
+      "strategies": [
+        "split",
+        "verify"
+      ]
+    },
+    {
+      "id": "longdiv",
+      "domain": "product",
+      "labels": {
+        "ru": "Письменное деление",
+        "de": "Schriftliche Division"
+      },
+      "objective": {
+        "ru": "Разделить многозначное число с нулём в частном",
+        "de": "Mehrstellige Zahlen mit einer Null im Quotienten dividieren"
+      },
+      "difficulty": 4,
+      "prerequisites": [
+        "remainder",
+        "multiply"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Разделить многозначное число с нулём в частном» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "пропуск нуля в частном"
+      ],
+      "teaching_approach": "Отмечать каждую позицию частного над делимым",
+      "exercise_types": [
+        "столбик",
+        "проверка"
+      ],
+      "strategies": [
+        "split",
+        "verify"
+      ]
+    },
+    {
+      "id": "left",
+      "domain": "order",
+      "labels": {
+        "ru": "Действия одной ступени",
+        "de": "Gleichrangige Rechenarten"
+      },
+      "objective": {
+        "ru": "Выполнить цепочку сложений и вычитаний слева направо",
+        "de": "Additionen und Subtraktionen von links nach rechts ausführen"
+      },
+      "difficulty": 2,
+      "prerequisites": [
+        "bridge"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Выполнить цепочку сложений и вычитаний слева направо» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "сначала все сложения"
+      ],
+      "teaching_approach": "Отмечать очередное действие на ленте выражения",
+      "exercise_types": [
+        "цепочка",
+        "поиск ошибки"
+      ],
+      "strategies": [
+        "split",
+        "verify"
+      ]
+    },
+    {
+      "id": "priority",
+      "domain": "order",
+      "labels": {
+        "ru": "Приоритет действий",
+        "de": "Punkt vor Strich"
+      },
+      "objective": {
+        "ru": "Вычислить выражение с четырьмя действиями с учётом равного приоритета",
+        "de": "Die Rangfolge der vier Grundrechenarten beachten"
+      },
+      "difficulty": 2,
+      "prerequisites": [
+        "left",
+        "divide"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Вычислить выражение с четырьмя действиями с учётом равного приоритета» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "умножение всегда раньше деления"
+      ],
+      "teaching_approach": "Выделить произведения и частные одним цветом",
+      "exercise_types": [
+        "порядок шагов",
+        "вычисление"
+      ],
+      "strategies": [
+        "split",
+        "verify"
+      ]
+    },
+    {
+      "id": "brackets",
+      "domain": "order",
+      "labels": {
+        "ru": "Скобки",
+        "de": "Klammern"
+      },
+      "objective": {
+        "ru": "Вычислить выражение с вложенными скобками",
+        "de": "Terme mit verschachtelten Klammern berechnen"
+      },
+      "difficulty": 3,
+      "prerequisites": [
+        "priority"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Вычислить выражение с вложенными скобками» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "начало с внешних скобок"
+      ],
+      "teaching_approach": "Заменять внутреннюю группу одним числом",
+      "exercise_types": [
+        "вычисление",
+        "расстановка скобок"
+      ],
+      "strategies": [
+        "split",
+        "verify"
+      ]
+    },
+    {
+      "id": "parts",
+      "domain": "fraction",
+      "labels": {
+        "ru": "Доли целого",
+        "de": "Teile eines Ganzen"
+      },
+      "objective": {
+        "ru": "Выделить половину, треть и четверть целого",
+        "de": "Hälften, Drittel und Viertel eines Ganzen markieren"
+      },
+      "difficulty": 1,
+      "prerequisites": [
+        "compare"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Выделить половину, треть и четверть целого» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "признание неравных частей долями одного размера"
+      ],
+      "teaching_approach": "Сложить одинаковые полоски бумаги на равные части",
+      "exercise_types": [
+        "раскраска",
+        "выбор модели"
+      ],
+      "strategies": [
+        "diagram",
+        "split"
+      ]
+    },
+    {
+      "id": "fractional",
+      "domain": "fraction",
+      "labels": {
+        "ru": "Обыкновенные дроби",
+        "de": "Bruchzahlen"
+      },
+      "objective": {
+        "ru": "Записать доли дробью и отметить её на прямой",
+        "de": "Anteile als Bruch schreiben und am Zahlenstrahl markieren"
+      },
+      "difficulty": 2,
+      "prerequisites": [
+        "parts"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Записать доли дробью и отметить её на прямой» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "перестановка числителя и знаменателя"
+      ],
+      "teaching_approach": "Разбить единичный отрезок и отсчитать доли",
+      "exercise_types": [
+        "числовая прямая",
+        "запись дроби"
+      ],
+      "strategies": [
+        "diagram",
+        "split"
+      ]
+    },
+    {
+      "id": "equiv",
+      "domain": "fraction",
+      "labels": {
+        "ru": "Равные дроби",
+        "de": "Gleichwertige Brüche"
+      },
+      "objective": {
+        "ru": "Расширить и сократить дробь без изменения значения",
+        "de": "Brüche wertgleich erweitern und kürzen"
+      },
+      "difficulty": 3,
+      "prerequisites": [
+        "fractional",
+        "divide"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Расширить и сократить дробь без изменения значения» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "прибавление одного числа к обоим членам"
+      ],
+      "teaching_approach": "Наложить полоски с разным делением",
+      "exercise_types": [
+        "сокращение",
+        "пропуск"
+      ],
+      "strategies": [
+        "diagram",
+        "split"
+      ]
+    },
+    {
+      "id": "common",
+      "domain": "fraction",
+      "labels": {
+        "ru": "Общий знаменатель",
+        "de": "Gemeinsamer Nenner"
+      },
+      "objective": {
+        "ru": "Привести две дроби к общему знаменателю и сравнить",
+        "de": "Brüche gleichnamig machen und vergleichen"
+      },
+      "difficulty": 3,
+      "prerequisites": [
+        "equiv"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Привести две дроби к общему знаменателю и сравнить» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "изменение только знаменателя"
+      ],
+      "teaching_approach": "Найти общие кратные и пересчитать доли",
+      "exercise_types": [
+        "сравнение",
+        "преобразование"
+      ],
+      "strategies": [
+        "diagram",
+        "split"
+      ]
+    },
+    {
+      "id": "fracsum",
+      "domain": "fraction",
+      "labels": {
+        "ru": "Сумма и разность дробей",
+        "de": "Brüche addieren und subtrahieren"
+      },
+      "objective": {
+        "ru": "Сложить и вычесть дроби с разными знаменателями",
+        "de": "Ungleichnamige Brüche addieren und subtrahieren"
+      },
+      "difficulty": 3,
+      "prerequisites": [
+        "common",
+        "subtract"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Сложить и вычесть дроби с разными знаменателями» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "сложение знаменателей"
+      ],
+      "teaching_approach": "Перейти к одинаковым долям и сосчитать их",
+      "exercise_types": [
+        "вычисление",
+        "модель"
+      ],
+      "strategies": [
+        "diagram",
+        "split"
+      ]
+    },
+    {
+      "id": "fracmul",
+      "domain": "fraction",
+      "labels": {
+        "ru": "Умножение дробей",
+        "de": "Brüche multiplizieren"
+      },
+      "objective": {
+        "ru": "Найти долю от дроби и сократить произведение",
+        "de": "Den Anteil eines Bruchs bestimmen und das Produkt kürzen"
+      },
+      "difficulty": 4,
+      "prerequisites": [
+        "equiv",
+        "multiply"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Найти долю от дроби и сократить произведение» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "обязательный поиск общего знаменателя"
+      ],
+      "teaching_approach": "Закрасить пересечение двух полос на сетке",
+      "exercise_types": [
+        "модель",
+        "вычисление"
+      ],
+      "strategies": [
+        "diagram",
+        "split"
+      ]
+    },
+    {
+      "id": "fracdiv",
+      "domain": "fraction",
+      "labels": {
+        "ru": "Деление дробей",
+        "de": "Brüche dividieren"
+      },
+      "objective": {
+        "ru": "Разделить дробь на ненулевую дробь",
+        "de": "Durch einen Bruch ungleich null dividieren"
+      },
+      "difficulty": 4,
+      "prerequisites": [
+        "fracmul"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Разделить дробь на ненулевую дробь» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "переворачивание делимого"
+      ],
+      "teaching_approach": "Показать число порций и проверить обратным умножением",
+      "exercise_types": [
+        "вычисление",
+        "проверка"
+      ],
+      "strategies": [
+        "diagram",
+        "split"
+      ]
+    },
+    {
+      "id": "decimal",
+      "domain": "fraction",
+      "labels": {
+        "ru": "Десятичная запись",
+        "de": "Dezimalschreibweise"
+      },
+      "objective": {
+        "ru": "Записать десятые и сотые и сравнить десятичные числа",
+        "de": "Zehntel und Hundertstel schreiben und Dezimalzahlen vergleichen"
+      },
+      "difficulty": 2,
+      "prerequisites": [
+        "fractional",
+        "place"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Записать десятые и сотые и сравнить десятичные числа» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "более длинная запись всегда больше"
+      ],
+      "teaching_approach": "Дополнить разрядную таблицу справа от единиц",
+      "exercise_types": [
+        "запись числа",
+        "сравнение"
+      ],
+      "strategies": [
+        "diagram",
+        "split"
+      ]
+    },
+    {
+      "id": "decsum",
+      "domain": "fraction",
+      "labels": {
+        "ru": "Сложение и вычитание десятичных чисел",
+        "de": "Dezimalzahlen addieren und subtrahieren"
+      },
+      "objective": {
+        "ru": "Сложить и вычесть числа с разным количеством десятичных знаков",
+        "de": "Zahlen mit unterschiedlich vielen Nachkommastellen addieren und subtrahieren"
+      },
+      "difficulty": 3,
+      "prerequisites": [
+        "decimal",
+        "subtract"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Сложить и вычесть числа с разным количеством десятичных знаков» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "выравнивание по правой цифре"
+      ],
+      "teaching_approach": "Совместить запятые и дополнить нулями",
+      "exercise_types": [
+        "столбик",
+        "оценка"
+      ],
+      "strategies": [
+        "diagram",
+        "split"
+      ]
+    },
+    {
+      "id": "decmul",
+      "domain": "fraction",
+      "labels": {
+        "ru": "Умножение и деление десятичных чисел",
+        "de": "Dezimalzahlen multiplizieren und dividieren"
+      },
+      "objective": {
+        "ru": "Вычислить произведение и частное десятичных чисел при ненулевом делителе",
+        "de": "Dezimalzahlen multiplizieren und durch Zahlen ungleich null dividieren"
+      },
+      "difficulty": 4,
+      "prerequisites": [
+        "decimal",
+        "multiply",
+        "longdiv"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Вычислить произведение и частное десятичных чисел при ненулевом делителе» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "сдвиг запятой только в делителе"
+      ],
+      "teaching_approach": "Объяснить масштабирование через целые числа и проверить порядок величины",
+      "exercise_types": [
+        "вычисление",
+        "оценка"
+      ],
+      "strategies": [
+        "diagram",
+        "split"
+      ]
+    },
+    {
+      "id": "line",
+      "domain": "signed",
+      "labels": {
+        "ru": "Числа по обе стороны нуля",
+        "de": "Zahlen beiderseits der Null"
+      },
+      "objective": {
+        "ru": "Отметить и сравнить целые числа на прямой",
+        "de": "Ganze Zahlen auf der Zahlengeraden markieren und vergleichen"
+      },
+      "difficulty": 2,
+      "prerequisites": [
+        "compare"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Отметить и сравнить целые числа на прямой» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "число −8 больше −2"
+      ],
+      "teaching_approach": "Сопоставить термометр и горизонтальную прямую",
+      "exercise_types": [
+        "сравнение",
+        "числовая прямая"
+      ],
+      "strategies": [
+        "diagram",
+        "verify"
+      ]
+    },
+    {
+      "id": "absolute",
+      "domain": "signed",
+      "labels": {
+        "ru": "Модуль и противоположные числа",
+        "de": "Betrag und Gegenzahlen"
+      },
+      "objective": {
+        "ru": "Найти расстояние до нуля и противоположное число",
+        "de": "Den Abstand zur Null und die Gegenzahl bestimmen"
+      },
+      "difficulty": 2,
+      "prerequisites": [
+        "line"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Найти расстояние до нуля и противоположное число» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "отрицательный модуль"
+      ],
+      "teaching_approach": "Отразить точки относительно нуля",
+      "exercise_types": [
+        "отражение",
+        "вычисление"
+      ],
+      "strategies": [
+        "diagram",
+        "verify"
+      ]
+    },
+    {
+      "id": "signedsum",
+      "domain": "signed",
+      "labels": {
+        "ru": "Сложение и вычитание целых чисел",
+        "de": "Ganze Zahlen addieren und subtrahieren"
+      },
+      "objective": {
+        "ru": "Вычесть целое число через сложение с противоположным",
+        "de": "Durch Addition der Gegenzahl subtrahieren"
+      },
+      "difficulty": 3,
+      "prerequisites": [
+        "absolute",
+        "bridge"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Вычесть целое число через сложение с противоположным» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "вычитание всегда уменьшает"
+      ],
+      "teaching_approach": "Показать смену направления движения на прямой",
+      "exercise_types": [
+        "числовая прямая",
+        "вычисление"
+      ],
+      "strategies": [
+        "diagram",
+        "verify"
+      ]
+    },
+    {
+      "id": "signedmul",
+      "domain": "signed",
+      "labels": {
+        "ru": "Умножение и деление целых чисел",
+        "de": "Ganze Zahlen multiplizieren und dividieren"
+      },
+      "objective": {
+        "ru": "Определить знак произведения и частного и вычислить результат",
+        "de": "Vorzeichen und Wert von Produkten und Quotienten bestimmen"
+      },
+      "difficulty": 3,
+      "prerequisites": [
+        "signedsum",
+        "divide"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Определить знак произведения и частного и вычислить результат» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "минус при двух отрицательных множителях"
+      ],
+      "teaching_approach": "Продолжить таблицу произведений через ноль",
+      "exercise_types": [
+        "таблица",
+        "вычисление"
+      ],
+      "strategies": [
+        "diagram",
+        "verify"
+      ]
+    },
+    {
+      "id": "ratioform",
+      "domain": "ratio",
+      "labels": {
+        "ru": "Отношение величин",
+        "de": "Größenverhältnisse"
+      },
+      "objective": {
+        "ru": "Записать и упростить отношение в заданном порядке",
+        "de": "Verhältnisse in der geforderten Reihenfolge angeben und vereinfachen"
+      },
+      "difficulty": 2,
+      "prerequisites": [
+        "divide",
+        "equiv"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Записать и упростить отношение в заданном порядке» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "замена отношения частей отношением к целому"
+      ],
+      "teaching_approach": "Сравнить группы бусин двух цветов",
+      "exercise_types": [
+        "модель",
+        "сокращение"
+      ],
+      "strategies": [
+        "diagram",
+        "split"
+      ]
+    },
+    {
+      "id": "rate",
+      "domain": "ratio",
+      "labels": {
+        "ru": "Расчёт на единицу",
+        "de": "Auf eine Einheit zurückrechnen"
+      },
+      "objective": {
+        "ru": "Найти величину на единицу и пересчитать на другое количество",
+        "de": "Auf eine Einheit und dann auf eine andere Menge umrechnen"
+      },
+      "difficulty": 3,
+      "prerequisites": [
+        "ratioform"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Найти величину на единицу и пересчитать на другое количество» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "прибавление разности количеств к стоимости"
+      ],
+      "teaching_approach": "Добавить строку для одной единицы в таблицу",
+      "exercise_types": [
+        "таблица",
+        "задача"
+      ],
+      "strategies": [
+        "diagram",
+        "split"
+      ]
+    },
+    {
+      "id": "proportion",
+      "domain": "ratio",
+      "labels": {
+        "ru": "Прямая пропорциональность",
+        "de": "Direkte Proportionalität"
+      },
+      "objective": {
+        "ru": "Проверить постоянство отношения и найти пропуск в пропорции",
+        "de": "Ein konstantes Verhältnis erkennen und eine fehlende Zahl ergänzen"
+      },
+      "difficulty": 3,
+      "prerequisites": [
+        "rate"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Проверить постоянство отношения и найти пропуск в пропорции» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "сохранение разности вместо отношения"
+      ],
+      "teaching_approach": "Сопоставить удвоение обеих величин с постоянной разностью",
+      "exercise_types": [
+        "таблица",
+        "пропуск"
+      ],
+      "strategies": [
+        "diagram",
+        "split"
+      ]
+    },
+    {
+      "id": "hundred",
+      "domain": "percent",
+      "labels": {
+        "ru": "Процент как сотая доля",
+        "de": "Prozent als Hundertstel"
+      },
+      "objective": {
+        "ru": "Перевести проценты в дробь и обратно",
+        "de": "Prozente in Brüche umwandeln und umgekehrt"
+      },
+      "difficulty": 2,
+      "prerequisites": [
+        "decimal",
+        "equiv"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Перевести проценты в дробь и обратно» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "запись 5% как 0,5"
+      ],
+      "teaching_approach": "Закрасить клетки квадрата десять на десять",
+      "exercise_types": [
+        "сетка",
+        "преобразование"
+      ],
+      "strategies": [
+        "diagram",
+        "verify"
+      ]
+    },
+    {
+      "id": "share",
+      "domain": "percent",
+      "labels": {
+        "ru": "Процент от числа",
+        "de": "Prozentwert"
+      },
+      "objective": {
+        "ru": "Найти заданное число процентов от целого",
+        "de": "Den Prozentwert eines Ganzen berechnen"
+      },
+      "difficulty": 3,
+      "prerequisites": [
+        "hundred",
+        "decmul"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Найти заданное число процентов от целого» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "деление на число процентов"
+      ],
+      "teaching_approach": "Найти один процент и масштабировать",
+      "exercise_types": [
+        "задача",
+        "вычисление"
+      ],
+      "strategies": [
+        "diagram",
+        "verify"
+      ]
+    },
+    {
+      "id": "base",
+      "domain": "percent",
+      "labels": {
+        "ru": "Целое по проценту",
+        "de": "Grundwert"
+      },
+      "objective": {
+        "ru": "Восстановить целое по известной части и ненулевому проценту",
+        "de": "Aus Prozentwert und Prozentsatz ungleich null den Grundwert bestimmen"
+      },
+      "difficulty": 4,
+      "prerequisites": [
+        "share",
+        "rate"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Восстановить целое по известной части и ненулевому проценту» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "умножение вместо обратного действия"
+      ],
+      "teaching_approach": "Достроить полосу от известной части до ста процентов",
+      "exercise_types": [
+        "модель",
+        "обратная задача"
+      ],
+      "strategies": [
+        "diagram",
+        "verify"
+      ]
+    },
+    {
+      "id": "change",
+      "domain": "percent",
+      "labels": {
+        "ru": "Изменение в процентах",
+        "de": "Prozentuale Veränderung"
+      },
+      "objective": {
+        "ru": "Вычислить процент изменения относительно исходной величины",
+        "de": "Die prozentuale Änderung zum Ausgangswert berechnen"
+      },
+      "difficulty": 4,
+      "prerequisites": [
+        "share",
+        "decsum"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Вычислить процент изменения относительно исходной величины» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "использование конечного значения как базы"
+      ],
+      "teaching_approach": "Сопоставить начальную цену с отметкой 100%",
+      "exercise_types": [
+        "таблица",
+        "задача"
+      ],
+      "strategies": [
+        "diagram",
+        "verify"
+      ]
+    },
+    {
+      "id": "missing",
+      "domain": "algebra",
+      "labels": {
+        "ru": "Неизвестное число",
+        "de": "Fehlende Zahl"
+      },
+      "objective": {
+        "ru": "Найти неизвестное слагаемое или вычитаемое",
+        "de": "Einen fehlenden Summanden oder Subtrahenden finden"
+      },
+      "difficulty": 1,
+      "prerequisites": [
+        "minus"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Найти неизвестное слагаемое или вычитаемое» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "сложение всех видимых чисел"
+      ],
+      "teaching_approach": "Скрыть часть набора в коробке",
+      "exercise_types": [
+        "пропуск",
+        "проверка"
+      ],
+      "strategies": [
+        "reverse",
+        "verify"
+      ]
+    },
+    {
+      "id": "variable",
+      "domain": "algebra",
+      "labels": {
+        "ru": "Буквенные выражения",
+        "de": "Terme mit Variablen"
+      },
+      "objective": {
+        "ru": "Подставить число вместо буквы и вычислить значение",
+        "de": "Eine Zahl einsetzen und den Termwert berechnen"
+      },
+      "difficulty": 2,
+      "prerequisites": [
+        "missing",
+        "brackets"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Подставить число вместо буквы и вычислить значение» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "разные значения одной буквы в одном выражении"
+      ],
+      "teaching_approach": "Заменить одинаковые карточки одной буквой",
+      "exercise_types": [
+        "подстановка",
+        "вычисление"
+      ],
+      "strategies": [
+        "reverse",
+        "verify"
+      ]
+    },
+    {
+      "id": "equation",
+      "domain": "algebra",
+      "labels": {
+        "ru": "Уравнение в одно действие",
+        "de": "Einstufige Gleichungen"
+      },
+      "objective": {
+        "ru": "Решить уравнение с неизвестным компонентом и проверить подстановкой",
+        "de": "Eine einstufige Gleichung lösen und die Probe machen"
+      },
+      "difficulty": 3,
+      "prerequisites": [
+        "missing",
+        "divide"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Решить уравнение с неизвестным компонентом и проверить подстановкой» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "неверный выбор обратного действия"
+      ],
+      "teaching_approach": "Восстановить исходное значение на схеме операций",
+      "exercise_types": [
+        "уравнение",
+        "проверка"
+      ],
+      "strategies": [
+        "reverse",
+        "verify"
+      ]
+    },
+    {
+      "id": "linear",
+      "domain": "algebra",
+      "labels": {
+        "ru": "Уравнение в два действия",
+        "de": "Zweistufige Gleichungen"
+      },
+      "objective": {
+        "ru": "Решить уравнение вида ax + b = c с целым корнем и ненулевым a",
+        "de": "Eine Gleichung ax + b = c mit ganzzahliger Lösung und a ≠ 0 lösen"
+      },
+      "difficulty": 4,
+      "prerequisites": [
+        "variable",
+        "equation",
+        "signedsum"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Решить уравнение вида ax + b = c с целым корнем и ненулевым a» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "деление до вычитания без деления всех членов"
+      ],
+      "teaching_approach": "Снимать одинаковые грузы с обеих чаш весов",
+      "exercise_types": [
+        "уравнение",
+        "поиск ошибки"
+      ],
+      "strategies": [
+        "reverse",
+        "verify"
+      ]
+    },
+    {
+      "id": "shape",
+      "domain": "geometry",
+      "labels": {
+        "ru": "Плоские фигуры",
+        "de": "Ebene Figuren"
+      },
+      "objective": {
+        "ru": "Распознать треугольник, квадрат, прямоугольник и круг",
+        "de": "Dreieck, Quadrat, Rechteck und Kreis erkennen"
+      },
+      "difficulty": 1,
+      "prerequisites": [
+        "count"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Распознать треугольник, квадрат, прямоугольник и круг» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "повёрнутый квадрат перестаёт быть квадратом"
+      ],
+      "teaching_approach": "Вращать вырезанные фигуры и считать стороны",
+      "exercise_types": [
+        "сортировка",
+        "распознавание"
+      ],
+      "strategies": [
+        "diagram",
+        "visualize"
+      ]
+    },
+    {
+      "id": "length",
+      "domain": "geometry",
+      "labels": {
+        "ru": "Длина и единицы",
+        "de": "Längen und Einheiten"
+      },
+      "objective": {
+        "ru": "Измерить отрезок и перевести сантиметры в дециметры",
+        "de": "Strecken messen und Zentimeter in Dezimeter umrechnen"
+      },
+      "difficulty": 1,
+      "prerequisites": [
+        "tens"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Измерить отрезок и перевести сантиметры в дециметры» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "начало измерения с единицы"
+      ],
+      "teaching_approach": "Сравнить линейку с рядом сантиметровых плиток",
+      "exercise_types": [
+        "измерение",
+        "перевод единиц"
+      ],
+      "strategies": [
+        "diagram",
+        "visualize"
+      ]
+    },
+    {
+      "id": "perimeter",
+      "domain": "geometry",
+      "labels": {
+        "ru": "Периметр",
+        "de": "Umfang"
+      },
+      "objective": {
+        "ru": "Найти сумму длин сторон многоугольника",
+        "de": "Die Seitenlängen eines Vielecks addieren"
+      },
+      "difficulty": 2,
+      "prerequisites": [
+        "shape",
+        "length",
+        "add"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Найти сумму длин сторон многоугольника» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "учёт только двух сторон прямоугольника"
+      ],
+      "teaching_approach": "Обвести границу нитью и распрямить её",
+      "exercise_types": [
+        "чертёж",
+        "вычисление"
+      ],
+      "strategies": [
+        "diagram",
+        "visualize"
+      ]
+    },
+    {
+      "id": "area",
+      "domain": "geometry",
+      "labels": {
+        "ru": "Площадь прямоугольника",
+        "de": "Rechtecksfläche"
+      },
+      "objective": {
+        "ru": "Вычислить площадь прямоугольника в квадратных единицах",
+        "de": "Den Flächeninhalt eines Rechtecks in Quadrateinheiten bestimmen"
+      },
+      "difficulty": 2,
+      "prerequisites": [
+        "shape",
+        "length",
+        "table"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Вычислить площадь прямоугольника в квадратных единицах» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "сложение длин вместо умножения"
+      ],
+      "teaching_approach": "Покрыть фигуру рядами единичных квадратов",
+      "exercise_types": [
+        "сетка",
+        "вычисление"
+      ],
+      "strategies": [
+        "diagram",
+        "visualize"
+      ]
+    },
+    {
+      "id": "angle",
+      "domain": "geometry",
+      "labels": {
+        "ru": "Измерение углов",
+        "de": "Winkel messen"
+      },
+      "objective": {
+        "ru": "Измерить угол транспортиром и определить его вид",
+        "de": "Winkel mit dem Winkelmesser messen und einordnen"
+      },
+      "difficulty": 2,
+      "prerequisites": [
+        "shape",
+        "place"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Измерить угол транспортиром и определить его вид» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "чтение противоположной шкалы"
+      ],
+      "teaching_approach": "Совместить луч с нулевой отметкой и оценить угол относительно прямого",
+      "exercise_types": [
+        "измерение",
+        "классификация"
+      ],
+      "strategies": [
+        "diagram",
+        "visualize"
+      ]
+    },
+    {
+      "id": "volume",
+      "domain": "geometry",
+      "labels": {
+        "ru": "Объём прямоугольного параллелепипеда",
+        "de": "Quadervolumen"
+      },
+      "objective": {
+        "ru": "Найти объём по трём измерениям в одинаковых единицах",
+        "de": "Aus drei Längen in gleicher Einheit das Volumen berechnen"
+      },
+      "difficulty": 3,
+      "prerequisites": [
+        "area",
+        "multiply"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Найти объём по трём измерениям в одинаковых единицах» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "подсчёт только видимых кубиков"
+      ],
+      "teaching_approach": "Собрать основание из кубиков и повторить слой",
+      "exercise_types": [
+        "модель",
+        "вычисление"
+      ],
+      "strategies": [
+        "diagram",
+        "visualize"
+      ]
+    },
+    {
+      "id": "story",
+      "domain": "word",
+      "labels": {
+        "ru": "Задача в одно действие",
+        "de": "Einschrittige Sachaufgaben"
+      },
+      "objective": {
+        "ru": "Выбрать действие по связи части и целого",
+        "de": "Die Rechenart aus der Beziehung zwischen Teil und Ganzem ableiten"
+      },
+      "difficulty": 1,
+      "prerequisites": [
+        "minus"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Выбрать действие по связи части и целого» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "выбор по одному ключевому слову"
+      ],
+      "teaching_approach": "Изобразить известные части и вопрос отрезками",
+      "exercise_types": [
+        "схема",
+        "выбор действия"
+      ],
+      "strategies": [
+        "diagram",
+        "reverse"
+      ]
+    },
+    {
+      "id": "steps",
+      "domain": "word",
+      "labels": {
+        "ru": "Задача в несколько действий",
+        "de": "Mehrschrittige Sachaufgaben"
+      },
+      "objective": {
+        "ru": "Построить цепочку из двух или трёх действий и записать ответ с единицами",
+        "de": "Zwei oder drei Rechenschritte verbinden und die Antwort mit Einheit angeben"
+      },
+      "difficulty": 3,
+      "prerequisites": [
+        "story",
+        "priority"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Построить цепочку из двух или трёх действий и записать ответ с единицами» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "остановка на промежуточном ответе"
+      ],
+      "teaching_approach": "Двигаться от вопроса к недостающим данным",
+      "exercise_types": [
+        "план",
+        "задача"
+      ],
+      "strategies": [
+        "diagram",
+        "reverse"
+      ]
+    },
+    {
+      "id": "motion",
+      "domain": "word",
+      "labels": {
+        "ru": "Скорость, время и путь",
+        "de": "Geschwindigkeit, Zeit und Strecke"
+      },
+      "objective": {
+        "ru": "Найти неизвестную величину при равномерном движении",
+        "de": "Bei gleichförmiger Bewegung die fehlende Größe bestimmen"
+      },
+      "difficulty": 3,
+      "prerequisites": [
+        "steps",
+        "length"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Найти неизвестную величину при равномерном движении» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "смешение минут и часов"
+      ],
+      "teaching_approach": "Разметить путь на равные интервалы времени",
+      "exercise_types": [
+        "таблица",
+        "обратная задача"
+      ],
+      "strategies": [
+        "diagram",
+        "reverse"
+      ]
+    },
+    {
+      "id": "model",
+      "domain": "word",
+      "labels": {
+        "ru": "Уравнение по условию",
+        "de": "Sachaufgaben mit Gleichungen"
+      },
+      "objective": {
+        "ru": "Выразить неизвестное через переменную и проверить ответ по смыслу",
+        "de": "Eine Variable wählen und die Lösung im Kontext prüfen"
+      },
+      "difficulty": 4,
+      "prerequisites": [
+        "steps",
+        "linear"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Выразить неизвестное через переменную и проверить ответ по смыслу» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "обратный порядок при сравнении величин"
+      ],
+      "teaching_approach": "Подписать отрезки выражениями и составить равенство",
+      "exercise_types": [
+        "моделирование",
+        "проверка"
+      ],
+      "strategies": [
+        "diagram",
+        "reverse"
+      ]
+    },
+    {
+      "id": "sort",
+      "domain": "logic",
+      "labels": {
+        "ru": "Классификация",
+        "de": "Klassifizieren"
+      },
+      "objective": {
+        "ru": "Сгруппировать объекты по заданному признаку и объяснить выбор",
+        "de": "Objekte nach einem Merkmal gruppieren und die Wahl erklären"
+      },
+      "difficulty": 1,
+      "prerequisites": [],
+      "mastery_criteria": "Самостоятельно выполнить задание «Сгруппировать объекты по заданному признаку и объяснить выбор» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "смена признака внутри группы"
+      ],
+      "teaching_approach": "Пересортировать одни карточки по форме и по цвету",
+      "exercise_types": [
+        "сортировка",
+        "объяснение"
+      ],
+      "strategies": [
+        "cases",
+        "deduce"
+      ]
+    },
+    {
+      "id": "pattern",
+      "domain": "logic",
+      "labels": {
+        "ru": "Закономерности",
+        "de": "Muster und Folgen"
+      },
+      "objective": {
+        "ru": "Продолжить последовательность и сформулировать возможное правило",
+        "de": "Eine Folge fortsetzen und eine mögliche Regel angeben"
+      },
+      "difficulty": 2,
+      "prerequisites": [
+        "sort",
+        "count"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Продолжить последовательность и сформулировать возможное правило» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "повтор последнего элемента без проверки"
+      ],
+      "teaching_approach": "Выделить повторяющийся фрагмент цветом",
+      "exercise_types": [
+        "последовательность",
+        "объяснение"
+      ],
+      "strategies": [
+        "patterning",
+        "cases"
+      ]
+    },
+    {
+      "id": "truth",
+      "domain": "logic",
+      "labels": {
+        "ru": "Истинные и ложные утверждения",
+        "de": "Wahre und falsche Aussagen"
+      },
+      "objective": {
+        "ru": "Проверить утверждения со словами все и хотя бы один на конечном наборе",
+        "de": "Aussagen mit „alle“ und „mindestens ein“ an einer endlichen Menge prüfen"
+      },
+      "difficulty": 2,
+      "prerequisites": [
+        "sort",
+        "compare"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Проверить утверждения со словами все и хотя бы один на конечном наборе» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "одного примера достаточно для всех"
+      ],
+      "teaching_approach": "Сопоставить утверждения с набором карточек",
+      "exercise_types": [
+        "выбор",
+        "обоснование"
+      ],
+      "strategies": [
+        "cases",
+        "deduce"
+      ]
+    },
+    {
+      "id": "counter",
+      "domain": "logic",
+      "labels": {
+        "ru": "Контрпример",
+        "de": "Gegenbeispiel"
+      },
+      "objective": {
+        "ru": "Опровергнуть общее утверждение подходящим примером",
+        "de": "Eine allgemeine Aussage durch ein Gegenbeispiel widerlegen"
+      },
+      "difficulty": 3,
+      "prerequisites": [
+        "truth"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Опровергнуть общее утверждение подходящим примером» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "пример не удовлетворяет условию"
+      ],
+      "teaching_approach": "Сначала проверить условие, затем нарушить вывод",
+      "exercise_types": [
+        "контрпример",
+        "обоснование"
+      ],
+      "strategies": [
+        "cases",
+        "deduce"
+      ]
+    },
+    {
+      "id": "cases",
+      "domain": "logic",
+      "labels": {
+        "ru": "Систематический перебор",
+        "de": "Systematisches Probieren"
+      },
+      "objective": {
+        "ru": "Перечислить варианты без пропусков и повторов",
+        "de": "Alle Möglichkeiten ohne Lücken oder Wiederholungen aufzählen"
+      },
+      "difficulty": 3,
+      "prerequisites": [
+        "pattern"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Перечислить варианты без пропусков и повторов» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "двойной учёт одного варианта"
+      ],
+      "teaching_approach": "Разветвить дерево вариантов по первому выбору",
+      "exercise_types": [
+        "дерево",
+        "таблица"
+      ],
+      "strategies": [
+        "cases",
+        "deduce"
+      ]
+    },
+    {
+      "id": "infer",
+      "labels": {
+        "ru": "Цепочка выводов",
+        "de": "Schlussketten"
+      },
+      "domain": "deduction",
+      "objective": {
+        "ru": "Получить вывод из двух условий и назвать основание каждого шага",
+        "de": "Aus zwei Bedingungen folgern und jeden Schritt begründen"
+      },
+      "difficulty": 2,
+      "prerequisites": [
+        "truth"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Получить вывод из двух условий и назвать основание каждого шага» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "обращение импликации"
+      ],
+      "teaching_approach": "Соединить карточки условий стрелками",
+      "exercise_types": [
+        "цепочка условий",
+        "объяснение решения"
+      ],
+      "strategies": [
+        "deduce",
+        "diagram"
+      ]
+    },
+    {
+      "id": "eliminate",
+      "labels": {
+        "ru": "Исключение вариантов",
+        "de": "Ausschlussverfahren"
+      },
+      "domain": "deduction",
+      "objective": {
+        "ru": "Найти единственный вариант, удовлетворяющий всем условиям",
+        "de": "Die einzige Möglichkeit finden, die alle Bedingungen erfüllt"
+      },
+      "difficulty": 3,
+      "prerequisites": [
+        "infer",
+        "cases"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Найти единственный вариант, удовлетворяющий всем условиям» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "проверка только первого условия"
+      ],
+      "teaching_approach": "Вычёркивать противоречия в таблице",
+      "exercise_types": [
+        "логическая таблица",
+        "объяснение решения"
+      ],
+      "strategies": [
+        "cases",
+        "deduce"
+      ]
+    },
+    {
+      "id": "invariant",
+      "labels": {
+        "ru": "Что остаётся неизменным",
+        "de": "Invarianten"
+      },
+      "domain": "deduction",
+      "objective": {
+        "ru": "Объяснить невозможность результата через сохранение чётности",
+        "de": "Unmöglichkeit mit der Erhaltung der Parität begründen"
+      },
+      "difficulty": 4,
+      "prerequisites": [
+        "pattern",
+        "remainder"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Объяснить невозможность результата через сохранение чётности» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "вывод из нескольких проб"
+      ],
+      "teaching_approach": "Сравнить чётность до и после каждого разрешённого шага",
+      "exercise_types": [
+        "доказательство невозможности",
+        "объяснение решения"
+      ],
+      "strategies": [
+        "deduce",
+        "cases"
+      ]
+    },
+    {
+      "id": "hypothesis",
+      "labels": {
+        "ru": "Проверка гипотезы",
+        "de": "Vermutungen prüfen"
+      },
+      "domain": "deduction",
+      "objective": {
+        "ru": "Сравнить два правила и подобрать различающий их пример",
+        "de": "Zwei Regeln durch ein geeignetes Beispiel unterscheiden"
+      },
+      "difficulty": 3,
+      "prerequisites": [
+        "pattern",
+        "counter"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Сравнить два правила и подобрать различающий их пример» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "проверка только совпадающих случаев"
+      ],
+      "teaching_approach": "Искать первую точку расхождения предсказаний",
+      "exercise_types": [
+        "распознавание закономерности",
+        "объяснение решения"
+      ],
+      "strategies": [
+        "cases",
+        "verify"
+      ]
+    },
+    {
+      "id": "backward",
+      "labels": {
+        "ru": "План от цели",
+        "de": "Rückwärtsplanung"
+      },
+      "domain": "planning",
+      "objective": {
+        "ru": "Построить план от конечного состояния и проверить его вперёд",
+        "de": "Vom Ziel aus planen und den Weg vorwärts prüfen"
+      },
+      "difficulty": 2,
+      "prerequisites": [],
+      "mastery_criteria": "Самостоятельно выполнить задание «Построить план от конечного состояния и проверить его вперёд» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "применение прямого шага вместо обратного"
+      ],
+      "teaching_approach": "Начать с последнего допустимого шага",
+      "exercise_types": [
+        "планирование маршрута",
+        "объяснение решения"
+      ],
+      "strategies": [
+        "reverse",
+        "diagram"
+      ]
+    },
+    {
+      "id": "branch",
+      "labels": {
+        "ru": "Дерево решений",
+        "de": "Entscheidungsbaum"
+      },
+      "domain": "planning",
+      "objective": {
+        "ru": "Показать возможные продолжения для каждого первого шага",
+        "de": "Für jeden ersten Schritt mögliche Fortsetzungen zeigen"
+      },
+      "difficulty": 3,
+      "prerequisites": [
+        "cases",
+        "backward"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Показать возможные продолжения для каждого первого шага» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "исследование одной ветви"
+      ],
+      "teaching_approach": "Записывать альтернативы на одном уровне дерева",
+      "exercise_types": [
+        "дерево решений",
+        "объяснение решения"
+      ],
+      "strategies": [
+        "cases",
+        "diagram"
+      ]
+    },
+    {
+      "id": "optimize",
+      "labels": {
+        "ru": "Самый выгодный маршрут",
+        "de": "Günstigster Weg"
+      },
+      "domain": "planning",
+      "objective": {
+        "ru": "Сравнить полную стоимость маршрутов и обосновать минимум",
+        "de": "Gesamtkosten vergleichen und den günstigsten Weg begründen"
+      },
+      "difficulty": 3,
+      "prerequisites": [
+        "branch",
+        "add"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Сравнить полную стоимость маршрутов и обосновать минимум» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "выбор самого дешёвого первого шага"
+      ],
+      "teaching_approach": "Подписать стоимость каждого перехода и суммировать по путям",
+      "exercise_types": [
+        "оптимизация",
+        "объяснение решения"
+      ],
+      "strategies": [
+        "cases",
+        "reverse"
+      ]
+    },
+    {
+      "id": "robust",
+      "labels": {
+        "ru": "План с запасным ходом",
+        "de": "Plan mit Alternative"
+      },
+      "domain": "planning",
+      "objective": {
+        "ru": "Подобрать первый шаг, сохраняющий решение при двух разных ответах",
+        "de": "Einen ersten Schritt finden, der bei beiden Antworten zum Ziel führt"
+      },
+      "difficulty": 4,
+      "prerequisites": [
+        "branch",
+        "infer"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Подобрать первый шаг, сохраняющий решение при двух разных ответах» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "расчёт только на удобный ответ"
+      ],
+      "teaching_approach": "Проверить худшее продолжение каждой ветви",
+      "exercise_types": [
+        "анализ ответов",
+        "объяснение решения"
+      ],
+      "strategies": [
+        "cases",
+        "deduce"
+      ]
+    },
+    {
+      "id": "square",
+      "labels": {
+        "ru": "Координаты клеток",
+        "de": "Feldkoordinaten"
+      },
+      "domain": "board",
+      "objective": {
+        "ru": "Назвать клетку по букве вертикали и номеру горизонтали",
+        "de": "Ein Feld mit Linie und Reihe benennen"
+      },
+      "difficulty": 1,
+      "prerequisites": [],
+      "mastery_criteria": "Самостоятельно выполнить задание «Назвать клетку по букве вертикали и номеру горизонтали» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "обмен осей"
+      ],
+      "teaching_approach": "Проследить пересечение двух полос",
+      "exercise_types": [
+        "координаты на доске",
+        "объяснение решения"
+      ],
+      "strategies": [
+        "diagram",
+        "verify"
+      ],
+      "interaction": "chess"
+    },
+    {
+      "id": "rook",
+      "labels": {
+        "ru": "Линии ладьи",
+        "de": "Turmlinien"
+      },
+      "domain": "board",
+      "objective": {
+        "ru": "Отметить доступные ладье клетки до неподвижных преград",
+        "de": "Erreichbare Turmfelder bis zu festen Hindernissen markieren"
+      },
+      "difficulty": 2,
+      "prerequisites": [
+        "square"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Отметить доступные ладье клетки до неподвижных преград» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "проход сквозь препятствие"
+      ],
+      "teaching_approach": "Вести лучи из клетки до первой преграды",
+      "exercise_types": [
+        "шахматная головоломка",
+        "объяснение решения"
+      ],
+      "strategies": [
+        "diagram",
+        "cases"
+      ],
+      "interaction": "chess"
+    },
+    {
+      "id": "knight",
+      "labels": {
+        "ru": "Маршрут коня",
+        "de": "Springerweg"
+      },
+      "domain": "board",
+      "objective": {
+        "ru": "Найти путь коня в два хода через общую промежуточную клетку",
+        "de": "Einen Springerweg in zwei Zügen über ein gemeinsames Zwischenfeld finden"
+      },
+      "difficulty": 3,
+      "prerequisites": [
+        "square",
+        "backward"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Найти путь коня в два хода через общую промежуточную клетку» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "движение по диагонали"
+      ],
+      "teaching_approach": "Пересечь множества ходов от старта и цели",
+      "exercise_types": [
+        "шахматный маршрут",
+        "объяснение решения"
+      ],
+      "strategies": [
+        "reverse",
+        "diagram"
+      ],
+      "interaction": "chess"
+    },
+    {
+      "id": "cover",
+      "labels": {
+        "ru": "Покрытие клеток",
+        "de": "Felder abdecken"
+      },
+      "domain": "board",
+      "objective": {
+        "ru": "Покрыть отмеченные клетки минимальным числом ладей и обосновать минимум",
+        "de": "Markierte Felder mit möglichst wenigen Türmen abdecken und das Minimum begründen"
+      },
+      "difficulty": 4,
+      "prerequisites": [
+        "rook",
+        "optimize"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Покрыть отмеченные клетки минимальным числом ладей и обосновать минимум» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "двойной подсчёт покрытия"
+      ],
+      "teaching_approach": "Сопоставить строки и столбцы с множествами целей",
+      "exercise_types": [
+        "шахматная оптимизация",
+        "объяснение решения"
+      ],
+      "strategies": [
+        "cases",
+        "deduce"
+      ],
+      "interaction": "chess"
+    },
+    {
+      "id": "turn",
+      "labels": {
+        "ru": "Мысленный поворот",
+        "de": "Mentale Rotation"
+      },
+      "domain": "visual",
+      "objective": {
+        "ru": "Узнать фигуру после поворота на четверть оборота",
+        "de": "Eine Figur nach einer Vierteldrehung erkennen"
+      },
+      "difficulty": 2,
+      "prerequisites": [
+        "shape"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Узнать фигуру после поворота на четверть оборота» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "подмена поворота отражением"
+      ],
+      "teaching_approach": "Проследить за двумя отмеченными вершинами",
+      "exercise_types": [
+        "поворот фигуры",
+        "объяснение решения"
+      ],
+      "strategies": [
+        "visualize",
+        "diagram"
+      ],
+      "interaction": "visual"
+    },
+    {
+      "id": "mirror",
+      "labels": {
+        "ru": "Зеркальная симметрия",
+        "de": "Spiegelsymmetrie"
+      },
+      "domain": "visual",
+      "objective": {
+        "ru": "Восстановить фигуру по другую сторону оси",
+        "de": "Eine Figur an einer Achse spiegeln"
+      },
+      "difficulty": 2,
+      "prerequisites": [
+        "shape"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Восстановить фигуру по другую сторону оси» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "сохранение ориентации при отражении"
+      ],
+      "teaching_approach": "Считать клетки перпендикулярно оси",
+      "exercise_types": [
+        "достраивание рисунка",
+        "объяснение решения"
+      ],
+      "strategies": [
+        "visualize",
+        "verify"
+      ],
+      "interaction": "visual"
+    },
+    {
+      "id": "tile",
+      "labels": {
+        "ru": "Замощение",
+        "de": "Parkettierung"
+      },
+      "domain": "visual",
+      "objective": {
+        "ru": "Составить прямоугольник из частей без наложений и щелей",
+        "de": "Ein Rechteck lückenlos und ohne Überlappungen zusammensetzen"
+      },
+      "difficulty": 3,
+      "prerequisites": [
+        "turn",
+        "area"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Составить прямоугольник из частей без наложений и щелей» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "равенство площадей считается достаточным"
+      ],
+      "teaching_approach": "Начать с углов и сравнить ориентации частей",
+      "exercise_types": [
+        "пространственная головоломка",
+        "объяснение решения"
+      ],
+      "strategies": [
+        "cases",
+        "visualize"
+      ],
+      "interaction": "visual"
+    },
+    {
+      "id": "net",
+      "labels": {
+        "ru": "Развёртки куба",
+        "de": "Würfelnetze"
+      },
+      "domain": "visual",
+      "objective": {
+        "ru": "Предсказать противоположные грани при складывании куба",
+        "de": "Beim Falten eines Würfels gegenüberliegende Flächen bestimmen"
+      },
+      "difficulty": 4,
+      "prerequisites": [
+        "turn"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Предсказать противоположные грани при складывании куба» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "все несоседние грани считаются противоположными"
+      ],
+      "teaching_approach": "Зафиксировать основание и мысленно поднять боковые грани",
+      "exercise_types": [
+        "складывание развёртки",
+        "объяснение решения"
+      ],
+      "strategies": [
+        "visualize",
+        "diagram"
+      ],
+      "interaction": "visual"
+    },
+    {
+      "id": "prompt",
+      "labels": {
+        "ru": "Разбор условия",
+        "de": "Aufgabenstellung verstehen"
+      },
+      "domain": "exam",
+      "objective": {
+        "ru": "Выделить вопрос, данные и требуемый вид ответа",
+        "de": "Frage, Angaben und verlangte Antwortform erkennen"
+      },
+      "difficulty": 1,
+      "prerequisites": [],
+      "mastery_criteria": "Самостоятельно выполнить задание «Выделить вопрос, данные и требуемый вид ответа» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "использование всех чисел подряд"
+      ],
+      "teaching_approach": "Разметить условие тремя цветами",
+      "exercise_types": [
+        "анализ условия",
+        "объяснение решения"
+      ],
+      "strategies": [
+        "diagram",
+        "deduce"
+      ]
+    },
+    {
+      "id": "method",
+      "labels": {
+        "ru": "Выбор способа решения",
+        "de": "Lösungsweg wählen"
+      },
+      "domain": "exam",
+      "objective": {
+        "ru": "Решить задачу двумя способами и объяснить выбор более удобного",
+        "de": "Zwei Lösungswege vergleichen und die Wahl begründen"
+      },
+      "difficulty": 3,
+      "prerequisites": [
+        "prompt",
+        "steps"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Решить задачу двумя способами и объяснить выбор более удобного» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "сравнение только по длине записи"
+      ],
+      "teaching_approach": "Поставить рядом схему и выражение",
+      "exercise_types": [
+        "сравнение решений",
+        "объяснение решения"
+      ],
+      "strategies": [
+        "diagram",
+        "reverse"
+      ]
+    },
+    {
+      "id": "check",
+      "labels": {
+        "ru": "Проверка ответа",
+        "de": "Ergebnis prüfen"
+      },
+      "domain": "exam",
+      "objective": {
+        "ru": "Проверить правдоподобие ответа оценкой и единицами",
+        "de": "Das Ergebnis mit Überschlag und Einheiten prüfen"
+      },
+      "difficulty": 2,
+      "prerequisites": [
+        "prompt",
+        "round"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Проверить правдоподобие ответа оценкой и единицами» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "повтор той же вычислительной ошибки"
+      ],
+      "teaching_approach": "Сопоставить ответ с разумными границами",
+      "exercise_types": [
+        "поиск ошибки",
+        "объяснение решения"
+      ],
+      "strategies": [
+        "estimate",
+        "verify"
+      ]
+    },
+    {
+      "id": "explain",
+      "labels": {
+        "ru": "Обоснование решения",
+        "de": "Lösung begründen"
+      },
+      "domain": "exam",
+      "objective": {
+        "ru": "Оформить решение с обоснованием шагов и ответом на вопрос",
+        "de": "Schritte begründen und die gestellte Frage beantworten"
+      },
+      "difficulty": 3,
+      "prerequisites": [
+        "prompt",
+        "infer"
+      ],
+      "mastery_criteria": "Самостоятельно выполнить задание «Оформить решение с обоснованием шагов и ответом на вопрос» в 4 из 5 разных случаев и объяснить решение.",
+      "misconceptions": [
+        "запись только результата"
+      ],
+      "teaching_approach": "Связать каждый шаг с условием или правилом",
+      "exercise_types": [
+        "развёрнутый ответ",
+        "объяснение решения"
+      ],
+      "strategies": [
+        "deduce",
+        "verify"
+      ]
+    }
+  ]
+}

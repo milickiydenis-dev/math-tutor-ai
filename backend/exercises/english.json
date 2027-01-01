@@ -1,0 +1,112 @@
+{
+  "add": [
+    "{a} + {b} = ?",
+    "Start with the ones.",
+    "Carry a full ten to the next place."
+  ],
+  "subtract": [
+    "{a} − {b} = ?",
+    "Are there enough ones?",
+    "Trade a hundred for tens and then a ten for ones."
+  ],
+  "multiply": [
+    "{a} × {b} = ?",
+    "Split the second factor.",
+    "Add the products for the tens and the ones."
+  ],
+  "divide": [
+    "Share {a} objects equally among {b} groups. How many in each?",
+    "Divide the total by the number of groups.",
+    "Check by multiplying by {b}."
+  ],
+  "priority": [
+    "{a} + {b} × {c} − {n} ÷ {b} = ?",
+    "Multiply and divide first.",
+    "Find {b} × {c} and {n} ÷ {b}."
+  ],
+  "brackets": [
+    "{a} × ({b} + ({c} − {d})) = ?",
+    "Start inside the inner parentheses.",
+    "Add {b} to the difference, then multiply."
+  ],
+  "fracsum": [
+    "{a}/{b} + {c}/{d} = ?",
+    "Find a common denominator.",
+    "Try the product {b} × {d}."
+  ],
+  "decsum": [
+    "{a} + {b} = ? Use exactly two decimal places.",
+    "Align the decimal points.",
+    "Add a trailing zero to the tenths."
+  ],
+  "signedsum": [
+    "−{a} − (−{b}) = ?",
+    "Turn subtraction into addition.",
+    "Start at −{a} and move {b} steps right."
+  ],
+  "ratioform": [
+    "Simplify {a} : {b} fully. Write m:n.",
+    "Find a common factor.",
+    "Divide both numbers by their greatest common factor."
+  ],
+  "proportion": [
+    "{a} : {b} = x : {c}. Find x.",
+    "Compare the second terms.",
+    "Multiply {a} by {c} divided by {b}."
+  ],
+  "share": [
+    "Find {a}% of {b}.",
+    "Percent means per hundred.",
+    "Multiply the numbers and divide by 100."
+  ],
+  "variable": [
+    "Evaluate {a}·x + {b}·x for x = {c}.",
+    "Factor out x.",
+    "Add the coefficients, then substitute x."
+  ],
+  "linear": [
+    "{a}·x + {b} = {c}. Find x.",
+    "Isolate the term with x.",
+    "Subtract {b} from both sides, then divide by {a}."
+  ],
+  "area": [
+    "A rectangle measures {a} cm by {b} cm. Find its area in cm².",
+    "Picture rows of unit squares.",
+    "Multiply length by width."
+  ],
+  "motion": [
+    "A train travels for {b} hours at {a} km/h. How far does it go in km?",
+    "It covers the same distance each hour.",
+    "Multiply speed by time."
+  ],
+  "pattern": [
+    "The same number is added at each step. What comes next? {a}, {b}, {c}, …",
+    "Compare neighboring numbers.",
+    "Add the second number minus the first to the last number."
+  ],
+  "infer": [
+    "{chain}. The sign > means “taller than”. What follows?",
+    "Join comparisons at a shared letter.",
+    "Order everyone from tallest to shortest."
+  ],
+  "cases": [
+    "There are {a} colors and {b} shapes. How many color and shape pairs are possible?",
+    "Fix one color.",
+    "Every color can go with every shape."
+  ],
+  "optimize": [
+    "Route costs by stage — {routes}. Choose any least-cost route.",
+    "Compare the full costs.",
+    "Add the costs for each route. If there is a tie, either minimum works."
+  ],
+  "turn": [
+    "The x-axis points right and the y-axis points up. Rotate ({a}, {b}) by 90° {direction} about (0, 0). Where does it land?",
+    "Imagine a quarter turn.",
+    "Swap the coordinates and change one sign."
+  ],
+  "check": [
+    "You buy {a} books at {b} euros each. Round the price per book to the nearest ten and choose the estimated total.",
+    "Look at the ones digit of the price.",
+    "Round one price and multiply by the number of books."
+  ]
+}

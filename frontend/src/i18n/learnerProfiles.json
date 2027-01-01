@@ -1,0 +1,44 @@
+{
+  "en": {
+    "heading": "Learner profiles",
+    "manage": "Manage or switch learner",
+    "default": "Default learner",
+    "name": "Preferred name",
+    "age": "Age (optional)",
+    "school": "School year (optional)",
+    "create": "Create learner",
+    "switch": "Switch learner",
+    "save": "Save learner information",
+    "newAssessment": "Start a fresh timed assessment",
+    "confirm": "Close any unfinished assessment and set up a new one? All previous answers and progress will be kept.",
+    "error": "Could not update the learner. Check parent access and try again."
+  },
+  "ru": {
+    "heading": "Профили учеников",
+    "manage": "Управление и смена ученика",
+    "default": "Основной профиль",
+    "name": "Имя или псевдоним",
+    "age": "Возраст (необязательно)",
+    "school": "Класс (необязательно)",
+    "create": "Создать профиль",
+    "switch": "Выбрать ученика",
+    "save": "Сохранить данные ученика",
+    "newAssessment": "Начать новую диагностику по времени",
+    "confirm": "Завершить текущую диагностику и настроить новую? Отправленные ответы и прогресс сохранятся.",
+    "error": "Не удалось обновить профиль. Проверь родительский доступ и попробуй ещё раз."
+  },
+  "de": {
+    "heading": "Lernprofile",
+    "manage": "Lernprofil verwalten oder wechseln",
+    "default": "Standardprofil",
+    "name": "Gewünschter Name",
+    "age": "Alter (freiwillig)",
+    "school": "Klassenstufe (freiwillig)",
+    "create": "Lernprofil anlegen",
+    "switch": "Lernprofil wechseln",
+    "save": "Lernprofil speichern",
+    "newAssessment": "Neuen Lerncheck mit Zeitrahmen starten",
+    "confirm": "Den offenen Lerncheck beenden und einen neuen einrichten? Bisherige Antworten und Fortschritte bleiben erhalten.",
+    "error": "Das Profil konnte nicht geändert werden. Prüfe den Elternzugang und versuche es erneut."
+  }
+}

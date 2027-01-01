@@ -1,0 +1,5 @@
+export const voiceText={
+ ru:{enable:'Озвучивать ответы',play:'Слушать',pause:'Пауза',resume:'Продолжить',stop:'Стоп',replay:'Повторить',volume:'Громкость',speed:'Скорость',busy:'Готовлю озвучку…',error:'Звук недоступен. Текст остаётся на экране.',provider:'Голос учителя',off:'Выключен',preset:'Встроенный голос',gpu:'CUDA при наличии, иначе CPU'},
+ en:{enable:'Read replies aloud',play:'Listen',pause:'Pause',resume:'Resume',stop:'Stop',replay:'Replay',volume:'Volume',speed:'Speed',busy:'Preparing audio…',error:'Audio unavailable. You can still read the text.',provider:'Tutor voice',off:'Off',preset:'Built-in voice',gpu:'CUDA if available, otherwise CPU'},
+ de:{enable:'Antworten vorlesen',play:'Anhören',pause:'Pause',resume:'Fortsetzen',stop:'Stopp',replay:'Wiederholen',volume:'Lautstärke',speed:'Tempo',busy:'Ton wird vorbereitet…',error:'Ton nicht verfügbar. Der Text bleibt sichtbar.',provider:'Stimme der Lehrkraft',off:'Aus',preset:'Integrierte Stimme',gpu:'CUDA wenn verfügbar, sonst CPU'}
+}

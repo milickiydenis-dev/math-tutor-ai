@@ -1,0 +1,8 @@
+.speech {display:flex;flex-wrap:wrap;gap:8px;align-items:center;min-width:0}
+.speech [role=status]:empty{display:none}
+.speech [role=status],.speech small,.speech label{width:100%;overflow-wrap:anywhere;display:grid;gap:6px}
+.diag .speech button,.diag .speech select {display:inline-flex;align-items:center;gap:6px;width:auto;max-width:100%;min-height:42px;padding:8px 12px;font-size:.92rem}
+.diag .speech textarea{font:inherit;width:100%;border:1px solid #b5bedc;border-radius:12px;padding:10px;resize:vertical;color:var(--ink);background:white}
+.diag .speech .confirm-speech{background:#5345b9;color:white}
+.manager .mic-access{display:flex;align-items:center;gap:12px}
+.manager .mic-access input{width:22px;height:22px}

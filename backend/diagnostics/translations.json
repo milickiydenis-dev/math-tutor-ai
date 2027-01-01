@@ -1,0 +1,782 @@
+{
+  "count_1": {
+    "en": {
+      "prompt": "Count all the symbols: ◆◆◆◆ ■■■ ●●",
+      "hint": "Mark each object exactly once.",
+      "options": [
+        "8",
+        "9",
+        "10"
+      ]
+    },
+    "de": {
+      "prompt": "Zähle alle Symbole: ◆◆◆◆ ■■■ ●●",
+      "hint": "Markiere jedes Objekt genau einmal.",
+      "options": [
+        "8",
+        "9",
+        "10"
+      ]
+    }
+  },
+  "count_2": {
+    "en": {
+      "prompt": "Count all the symbols: ◆◆◆◆◆ ■■■■ ●●",
+      "hint": "Mark each object exactly once.",
+      "options": [
+        "10",
+        "11",
+        "12"
+      ]
+    },
+    "de": {
+      "prompt": "Zähle alle Symbole: ◆◆◆◆◆ ■■■■ ●●",
+      "hint": "Markiere jedes Objekt genau einmal.",
+      "options": [
+        "10",
+        "11",
+        "12"
+      ]
+    }
+  },
+  "count_3": {
+    "en": {
+      "prompt": "Count all the symbols: ◆◆◆◆◆◆ ■■ ●●●●",
+      "hint": "Mark each object exactly once.",
+      "options": [
+        "11",
+        "12",
+        "13"
+      ]
+    },
+    "de": {
+      "prompt": "Zähle alle Symbole: ◆◆◆◆◆◆ ■■ ●●●●",
+      "hint": "Markiere jedes Objekt genau einmal.",
+      "options": [
+        "11",
+        "12",
+        "13"
+      ]
+    }
+  },
+  "plus_1": {
+    "en": {
+      "prompt": "A box holds one red bead and 5 blue beads. How many beads are in the box?",
+      "hint": "Add the sizes of both groups.",
+      "options": [
+        "6",
+        "7",
+        "5"
+      ]
+    },
+    "de": {
+      "prompt": "Eine Schachtel enthält eine rote und 5 blaue Perlen. Wie viele Perlen sind darin?",
+      "hint": "Addiere die Anzahlen beider Gruppen.",
+      "options": [
+        "6",
+        "7",
+        "5"
+      ]
+    }
+  },
+  "plus_2": {
+    "en": {
+      "prompt": "A box holds 3 red tiles and 6 blue tiles. How many are in the box?",
+      "hint": "Add the sizes of both groups.",
+      "options": [
+        "9",
+        "10",
+        "6"
+      ]
+    },
+    "de": {
+      "prompt": "Eine Schachtel enthält 3 rote und 6 blaue Plättchen. Wie viele Plättchen sind darin?",
+      "hint": "Addiere die Anzahlen beider Gruppen.",
+      "options": [
+        "9",
+        "10",
+        "6"
+      ]
+    }
+  },
+  "plus_3": {
+    "en": {
+      "prompt": "A box holds 2 red buttons and 3 blue buttons. How many are in the box?",
+      "hint": "Add the sizes of both groups.",
+      "options": [
+        "5",
+        "6",
+        "3"
+      ]
+    },
+    "de": {
+      "prompt": "Eine Schachtel enthält 2 rote und 3 blaue Knöpfe. Wie viele Knöpfe sind darin?",
+      "hint": "Addiere die Anzahlen beider Gruppen.",
+      "options": [
+        "5",
+        "6",
+        "3"
+      ]
+    }
+  },
+  "minus_1": {
+    "en": {
+      "prompt": "A frame holds 10 cards. Remove 4 of them. How many remain?",
+      "hint": "Subtract what was removed from the starting amount.",
+      "options": [
+        "7",
+        "5",
+        "6"
+      ]
+    },
+    "de": {
+      "prompt": "In einem Rahmen liegen 10 Karten. Davon werden 4 entfernt. Wie viele bleiben?",
+      "hint": "Ziehe die entfernte Menge von der Anfangsmenge ab.",
+      "options": [
+        "7",
+        "5",
+        "6"
+      ]
+    }
+  },
+  "minus_2": {
+    "en": {
+      "prompt": "A frame holds 7 cards. Remove 2 of them. How many remain?",
+      "hint": "Subtract what was removed from the starting amount.",
+      "options": [
+        "6",
+        "4",
+        "5"
+      ]
+    },
+    "de": {
+      "prompt": "In einem Rahmen liegen 7 Karten. Davon werden 2 entfernt. Wie viele bleiben?",
+      "hint": "Ziehe die entfernte Menge von der Anfangsmenge ab.",
+      "options": [
+        "6",
+        "4",
+        "5"
+      ]
+    }
+  },
+  "minus_3": {
+    "en": {
+      "prompt": "A frame holds 9 cards. Remove 6 of them. How many remain?",
+      "hint": "Subtract what was removed from the starting amount.",
+      "options": [
+        "4",
+        "2",
+        "3"
+      ]
+    },
+    "de": {
+      "prompt": "In einem Rahmen liegen 9 Karten. Davon werden 6 entfernt. Wie viele bleiben?",
+      "hint": "Ziehe die entfernte Menge von der Anfangsmenge ab.",
+      "options": [
+        "4",
+        "2",
+        "3"
+      ]
+    }
+  },
+  "bridge_1": {
+    "en": {
+      "prompt": "Start at 7. Where do you land after a step of +6?",
+      "hint": "Reach ten first.",
+      "options": [
+        "14",
+        "13",
+        "12"
+      ]
+    },
+    "de": {
+      "prompt": "Starte bei 7. Wo landest du nach einem Schritt um +6?",
+      "hint": "Rechne zuerst bis zur Zehn.",
+      "options": [
+        "14",
+        "13",
+        "12"
+      ]
+    }
+  },
+  "bridge_2": {
+    "en": {
+      "prompt": "Start at 15. Where do you land after a step of −7?",
+      "hint": "Reach ten first.",
+      "options": [
+        "9",
+        "8",
+        "7"
+      ]
+    },
+    "de": {
+      "prompt": "Starte bei 15. Wo landest du nach einem Schritt um −7?",
+      "hint": "Rechne zuerst bis zur Zehn.",
+      "options": [
+        "9",
+        "8",
+        "7"
+      ]
+    }
+  },
+  "bridge_3": {
+    "en": {
+      "prompt": "Start at 9. Where do you land after a step of +7?",
+      "hint": "Reach ten first.",
+      "options": [
+        "17",
+        "16",
+        "15"
+      ]
+    },
+    "de": {
+      "prompt": "Starte bei 9. Wo landest du nach einem Schritt um +7?",
+      "hint": "Rechne zuerst bis zur Zehn.",
+      "options": [
+        "17",
+        "16",
+        "15"
+      ]
+    }
+  },
+  "sort_1": {
+    "en": {
+      "prompt": "The cards show 11, 8, 17. Which number has a different parity from the other two?",
+      "hint": "Compare the remainders after dividing by two.",
+      "options": [
+        "11",
+        "8",
+        "17"
+      ]
+    },
+    "de": {
+      "prompt": "Auf den Karten stehen 11, 8, 17. Welche Zahl ist als einzige gerade oder als einzige ungerade?",
+      "hint": "Vergleiche die Reste beim Teilen durch zwei.",
+      "options": [
+        "11",
+        "8",
+        "17"
+      ]
+    }
+  },
+  "sort_2": {
+    "en": {
+      "prompt": "The cards show 6, 13, 16. Which number has a different parity from the other two?",
+      "hint": "Compare the remainders after dividing by two.",
+      "options": [
+        "6",
+        "13",
+        "16"
+      ]
+    },
+    "de": {
+      "prompt": "Auf den Karten stehen 6, 13, 16. Welche Zahl ist als einzige gerade oder als einzige ungerade?",
+      "hint": "Vergleiche die Reste beim Teilen durch zwei.",
+      "options": [
+        "6",
+        "13",
+        "16"
+      ]
+    }
+  },
+  "sort_3": {
+    "en": {
+      "prompt": "The cards show 15, 19, 4. Which number has a different parity from the other two?",
+      "hint": "Compare the remainders after dividing by two.",
+      "options": [
+        "15",
+        "19",
+        "4"
+      ]
+    },
+    "de": {
+      "prompt": "Auf den Karten stehen 15, 19, 4. Welche Zahl ist als einzige gerade oder als einzige ungerade?",
+      "hint": "Vergleiche die Reste beim Teilen durch zwei.",
+      "options": [
+        "15",
+        "19",
+        "4"
+      ]
+    }
+  },
+  "truth_1": {
+    "en": {
+      "prompt": "Which claim is true for the list 2, 6, 9?",
+      "hint": "Check the claim against each number in the list.",
+      "options": [
+        "All numbers are even",
+        "There is an even number and an odd number",
+        "No number is even"
+      ]
+    },
+    "de": {
+      "prompt": "Welche Aussage gilt für die Liste 2, 6, 9?",
+      "hint": "Prüfe die Aussage an jeder Zahl der Liste.",
+      "options": [
+        "Alle Zahlen sind gerade",
+        "Es gibt eine gerade und eine ungerade Zahl",
+        "Keine Zahl ist gerade"
+      ]
+    }
+  },
+  "truth_2": {
+    "en": {
+      "prompt": "Which claim is true for the list 3, 7, 11?",
+      "hint": "Check the claim against each number in the list.",
+      "options": [
+        "All numbers are even",
+        "There is an even number and an odd number",
+        "No number is even"
+      ]
+    },
+    "de": {
+      "prompt": "Welche Aussage gilt für die Liste 3, 7, 11?",
+      "hint": "Prüfe die Aussage an jeder Zahl der Liste.",
+      "options": [
+        "Alle Zahlen sind gerade",
+        "Es gibt eine gerade und eine ungerade Zahl",
+        "Keine Zahl ist gerade"
+      ]
+    }
+  },
+  "truth_3": {
+    "en": {
+      "prompt": "Which claim is true for the list 4, 8, 12?",
+      "hint": "Check the claim against each number in the list.",
+      "options": [
+        "All numbers are even",
+        "There is an even number and an odd number",
+        "No number is even"
+      ]
+    },
+    "de": {
+      "prompt": "Welche Aussage gilt für die Liste 4, 8, 12?",
+      "hint": "Prüfe die Aussage an jeder Zahl der Liste.",
+      "options": [
+        "Alle Zahlen sind gerade",
+        "Es gibt eine gerade und eine ungerade Zahl",
+        "Keine Zahl ist gerade"
+      ]
+    }
+  },
+  "infer_1": {
+    "en": {
+      "prompt": "Every tag in box A shows a multiple of 4. Every multiple of 4 is even. What follows about the number on a tag from box A?",
+      "hint": "Apply the rule for tags from the box, then the rule for multiples.",
+      "options": [
+        "It is odd",
+        "It equals 12",
+        "It is even"
+      ]
+    },
+    "de": {
+      "prompt": "Auf jedem Schild in Kiste A steht ein Vielfaches von 4. Alle Vielfachen von 4 sind gerade. Was folgt für eine Zahl auf einem Schild aus Kiste A?",
+      "hint": "Wende erst die Regel für die Schilder an, dann die Regel für Vielfache.",
+      "options": [
+        "Sie ist ungerade",
+        "Sie ist gleich 12",
+        "Sie ist gerade"
+      ]
+    }
+  },
+  "infer_2": {
+    "en": {
+      "prompt": "Every board in section B holds six counters. Here, any six counters are split into two equal groups. What follows for a board from section B?",
+      "hint": "Find how many counters are on the board, then apply the grouping rule.",
+      "options": [
+        "Two counters in each group",
+        "Six counters in each group",
+        "Three counters in each group"
+      ]
+    },
+    "de": {
+      "prompt": "Auf jeder Tafel in Abschnitt B liegen sechs Spielsteine. Je sechs Spielsteine werden hier in zwei gleich grosse Gruppen geteilt. Was folgt für eine Tafel aus Abschnitt B?",
+      "hint": "Bestimme die Anzahl auf der Tafel und wende dann die Aufteilungsregel an.",
+      "options": [
+        "Zwei Spielsteine pro Gruppe",
+        "Sechs Spielsteine pro Gruppe",
+        "Drei Spielsteine pro Gruppe"
+      ]
+    }
+  },
+  "infer_3": {
+    "en": {
+      "prompt": "The key marked K opens cabinet 2. Cabinet 2 contains only rectangular tiles. What kind of tile can you take from the cabinet opened with key K?",
+      "hint": "Find the cabinet number, then apply the rule about its contents.",
+      "options": [
+        "A circular tile",
+        "A triangular tile",
+        "A rectangular tile"
+      ]
+    },
+    "de": {
+      "prompt": "Der Schlüssel K öffnet Schrank 2. In Schrank 2 liegen nur rechteckige Plättchen. Welche Form hat ein Plättchen aus dem Schrank, den K öffnet?",
+      "hint": "Bestimme die Schranknummer und wende dann die Regel für den Inhalt an.",
+      "options": [
+        "Ein rundes Plättchen",
+        "Ein dreieckiges Plättchen",
+        "Ein rechteckiges Plättchen"
+      ]
+    }
+  },
+  "square_1": {
+    "en": {
+      "prompt": "A counter is at column e, row 3. Which square is it on?",
+      "hint": "Write the column letter first, then the row number.",
+      "options": [
+        "f3",
+        "e3",
+        "e4"
+      ]
+    },
+    "de": {
+      "prompt": "Ein Spielstein steht in Spalte e und Reihe 3. Wie lautet das Feld?",
+      "hint": "Schreibe zuerst den Spaltenbuchstaben, dann die Zeilennummer.",
+      "options": [
+        "f3",
+        "e3",
+        "e4"
+      ]
+    }
+  },
+  "square_2": {
+    "en": {
+      "prompt": "A counter is at column g, row 5. Which square is it on?",
+      "hint": "Write the column letter first, then the row number.",
+      "options": [
+        "h5",
+        "g5",
+        "g6"
+      ]
+    },
+    "de": {
+      "prompt": "Ein Spielstein steht in Spalte g und Reihe 5. Wie lautet das Feld?",
+      "hint": "Schreibe zuerst den Spaltenbuchstaben, dann die Zeilennummer.",
+      "options": [
+        "h5",
+        "g5",
+        "g6"
+      ]
+    }
+  },
+  "square_3": {
+    "en": {
+      "prompt": "A counter is at column a, row 6. Which square is it on?",
+      "hint": "Write the column letter first, then the row number.",
+      "options": [
+        "b6",
+        "a6",
+        "a7"
+      ]
+    },
+    "de": {
+      "prompt": "Ein Spielstein steht in Spalte a und Reihe 6. Wie lautet das Feld?",
+      "hint": "Schreibe zuerst den Spaltenbuchstaben, dann die Zeilennummer.",
+      "options": [
+        "b6",
+        "a6",
+        "a7"
+      ]
+    }
+  },
+  "rook_1": {
+    "en": {
+      "prompt": "A rook is on c2, with a friendly piece on c5. The board is otherwise clear. Which square can the rook reach in one move?",
+      "hint": "A rook follows one line and cannot jump over a blocker.",
+      "options": [
+        "c7",
+        "d4",
+        "c4"
+      ]
+    },
+    "de": {
+      "prompt": "Ein Turm steht auf c2, eine eigene Figur auf c5. Sonst ist das Brett frei. Welches Feld erreicht der Turm in einem Zug?",
+      "hint": "Ein Turm zieht auf einer Linie und kann kein Hindernis überspringen.",
+      "options": [
+        "c7",
+        "d4",
+        "c4"
+      ]
+    }
+  },
+  "rook_2": {
+    "en": {
+      "prompt": "A rook is on f6, with a friendly piece on d6. The board is otherwise clear. Which square can the rook reach in one move?",
+      "hint": "A rook follows one line and cannot jump over a blocker.",
+      "options": [
+        "e6",
+        "c6",
+        "e5"
+      ]
+    },
+    "de": {
+      "prompt": "Ein Turm steht auf f6, eine eigene Figur auf d6. Sonst ist das Brett frei. Welches Feld erreicht der Turm in einem Zug?",
+      "hint": "Ein Turm zieht auf einer Linie und kann kein Hindernis überspringen.",
+      "options": [
+        "e6",
+        "c6",
+        "e5"
+      ]
+    }
+  },
+  "rook_3": {
+    "en": {
+      "prompt": "A rook is on b7, with a friendly piece on b4. The board is otherwise clear. Which square can the rook reach in one move?",
+      "hint": "A rook follows one line and cannot jump over a blocker.",
+      "options": [
+        "b3",
+        "b5",
+        "c6"
+      ]
+    },
+    "de": {
+      "prompt": "Ein Turm steht auf b7, eine eigene Figur auf b4. Sonst ist das Brett frei. Welches Feld erreicht der Turm in einem Zug?",
+      "hint": "Ein Turm zieht auf einer Linie und kann kein Hindernis überspringen.",
+      "options": [
+        "b3",
+        "b5",
+        "c6"
+      ]
+    }
+  },
+  "shape_1": {
+    "en": {
+      "prompt": "A shape has no straight sides and no corners. Which of these fits?",
+      "hint": "Compare the number and lengths of sides and the angles.",
+      "options": [
+        "circle",
+        "triangle",
+        "rectangle"
+      ]
+    },
+    "de": {
+      "prompt": "Eine Figur hat keine geraden Seiten und keine Ecken. Welche passt?",
+      "hint": "Vergleiche Seitenzahl, Seitenlängen und Winkel.",
+      "options": [
+        "Kreis",
+        "Dreieck",
+        "Rechteck"
+      ]
+    }
+  },
+  "shape_2": {
+    "en": {
+      "prompt": "Masha closed an outline with exactly three straight segments. What shape did she make?",
+      "hint": "Compare the number and lengths of sides and the angles.",
+      "options": [
+        "circle",
+        "triangle",
+        "rectangle"
+      ]
+    },
+    "de": {
+      "prompt": "Mascha hat einen Umriss aus genau drei geraden Strecken geschlossen. Welche Figur ist entstanden?",
+      "hint": "Vergleiche Seitenzahl, Seitenlängen und Winkel.",
+      "options": [
+        "Kreis",
+        "Dreieck",
+        "Rechteck"
+      ]
+    }
+  },
+  "shape_3": {
+    "en": {
+      "prompt": "A frame has four right angles and two adjacent sides of different lengths. What shape is it?",
+      "hint": "Compare the number and lengths of sides and the angles.",
+      "options": [
+        "circle",
+        "triangle",
+        "rectangle"
+      ]
+    },
+    "de": {
+      "prompt": "Ein Rahmen hat vier rechte Winkel und zwei unterschiedlich lange Nachbarseiten. Welche Form hat er?",
+      "hint": "Vergleiche Seitenzahl, Seitenlängen und Winkel.",
+      "options": [
+        "Kreis",
+        "Dreieck",
+        "Rechteck"
+      ]
+    }
+  },
+  "turn_1": {
+    "en": {
+      "prompt": "Rotate ← by 90° clockwise. Where does it point?",
+      "hint": "Turn the direction by one of the four steps in a full rotation.",
+      "options": [
+        "↓",
+        "↑",
+        "←"
+      ]
+    },
+    "de": {
+      "prompt": "Drehe ← um 90° im Uhrzeigersinn. Wohin zeigt der Pfeil?",
+      "hint": "Drehe die Richtung um einen von vier Schritten einer vollen Drehung.",
+      "options": [
+        "↓",
+        "↑",
+        "←"
+      ]
+    }
+  },
+  "turn_2": {
+    "en": {
+      "prompt": "Rotate ↓ by 90° counterclockwise. Where does it point?",
+      "hint": "Turn the direction by one of the four steps in a full rotation.",
+      "options": [
+        "←",
+        "→",
+        "↓"
+      ]
+    },
+    "de": {
+      "prompt": "Drehe ↓ um 90° gegen den Uhrzeigersinn. Wohin zeigt der Pfeil?",
+      "hint": "Drehe die Richtung um einen von vier Schritten einer vollen Drehung.",
+      "options": [
+        "←",
+        "→",
+        "↓"
+      ]
+    }
+  },
+  "turn_3": {
+    "en": {
+      "prompt": "Rotate → by 90° clockwise. Where does it point?",
+      "hint": "Turn the direction by one of the four steps in a full rotation.",
+      "options": [
+        "↑",
+        "↓",
+        "→"
+      ]
+    },
+    "de": {
+      "prompt": "Drehe → um 90° im Uhrzeigersinn. Wohin zeigt der Pfeil?",
+      "hint": "Drehe die Richtung um einen von vier Schritten einer vollen Drehung.",
+      "options": [
+        "↑",
+        "↓",
+        "→"
+      ]
+    }
+  },
+  "prompt_1": {
+    "en": {
+      "prompt": "An exhibit uses 5 boards with 6 clips each. It has 28 clips available. What is the question to answer?",
+      "hint": "Separate what is given from what you need to find.",
+      "options": [
+        "How many boards are there?",
+        "Are there enough clips?",
+        "How many clips go on one board?"
+      ]
+    },
+    "de": {
+      "prompt": "Für eine Ausstellung braucht man 5 Tafeln mit je 6 Klammern. Es sind 28 Klammern da. Welche Frage soll beantwortet werden?",
+      "hint": "Unterscheide Gegebenes und Gesuchtes.",
+      "options": [
+        "Wie viele Tafeln sind es?",
+        "Reichen die Klammern?",
+        "Wie viele Klammern braucht eine Tafel?"
+      ]
+    }
+  },
+  "prompt_2": {
+    "en": {
+      "prompt": "There are 7 baskets, each with 4 apples. The shelf holds up to 9 baskets. Which numbers do you need to find the total number of apples?",
+      "hint": "Separate what is given from what you need to find.",
+      "options": [
+        "7 and 4",
+        "4 and 9",
+        "7 and 9"
+      ]
+    },
+    "de": {
+      "prompt": "Es gibt 7 Körbe mit je 4 Äpfeln. Auf das Regal passen 9 Körbe. Welche Zahlen braucht man für die Gesamtzahl der Äpfel?",
+      "hint": "Unterscheide Gegebenes und Gesuchtes.",
+      "options": [
+        "7 und 4",
+        "4 und 9",
+        "7 und 9"
+      ]
+    }
+  },
+  "prompt_3": {
+    "en": {
+      "prompt": "One section of a path is 3 m long and the other is 5 m long. Which unit can express the length of the entire path?",
+      "hint": "Separate what is given from what you need to find.",
+      "options": [
+        "kilograms",
+        "minutes",
+        "metres"
+      ]
+    },
+    "de": {
+      "prompt": "Ein Wegabschnitt ist 3 m lang, der andere 5 m. In welcher Einheit lässt sich die Länge des ganzen Wegs angeben?",
+      "hint": "Unterscheide Gegebenes und Gesuchtes.",
+      "options": [
+        "Kilogramm",
+        "Minuten",
+        "Meter"
+      ]
+    }
+  },
+  "check_1": {
+    "en": {
+      "prompt": "A box holds 4 seed packs of 197 g each. Which total in grams is reasonable?",
+      "hint": "Use a common unit and check the calculation.",
+      "options": [
+        "7880",
+        "788",
+        "78.8"
+      ]
+    },
+    "de": {
+      "prompt": "Eine Schachtel enthält 4 Saatgutpackungen zu je 197 g. Welche Gesamtmasse in Gramm ist plausibel?",
+      "hint": "Verwende dieselbe Einheit und überprüfe die Rechnung.",
+      "options": [
+        "7880",
+        "788",
+        "78,8"
+      ]
+    }
+  },
+  "check_2": {
+    "en": {
+      "prompt": "There are five ribbons of 160 cm each. Which total in metres is correct?",
+      "hint": "Use a common unit and check the calculation.",
+      "options": [
+        "80",
+        "8",
+        "0.8"
+      ]
+    },
+    "de": {
+      "prompt": "Fünf Bänder sind je 160 cm lang. Welche Gesamtlänge in Metern ist richtig?",
+      "hint": "Verwende dieselbe Einheit und überprüfe die Rechnung.",
+      "options": [
+        "80",
+        "8",
+        "0,8"
+      ]
+    }
+  },
+  "check_3": {
+    "en": {
+      "prompt": "Six containers hold 125 mL each. Which total in litres is correct?",
+      "hint": "Use a common unit and check the calculation.",
+      "options": [
+        "7.5",
+        "0.75",
+        "0.075"
+      ]
+    },
+    "de": {
+      "prompt": "Sechs Behälter enthalten je 125 ml. Welche Gesamtmenge in Litern ist richtig?",
+      "hint": "Verwende dieselbe Einheit und überprüfe die Rechnung.",
+      "options": [
+        "7,5",
+        "0,75",
+        "0,075"
+      ]
+    }
+  }
+}

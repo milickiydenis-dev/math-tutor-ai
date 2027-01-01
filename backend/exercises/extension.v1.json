@@ -1,0 +1,625 @@
+{
+  "version": "1.1.0",
+  "skills": {
+    "round": {
+      "type": "integer",
+      "strategy": "diagram",
+      "en": [
+        "Round {a} to the nearest multiple of {b}. Round ties up.",
+        "Find the multiples on either side.",
+        "Compare the two distances. If equal, choose the larger multiple.",
+        "Rounding picks the closer neighbour at the requested scale.",
+        "Changing the wrong digit can change the scale.",
+        "Mark the midpoint on a number line.",
+        "What happens exactly halfway?"
+      ],
+      "ru": [
+        "Округли {a} до ближайшего числа, кратного {b}. При равенстве расстояний округляй вверх.",
+        "Найди соседние кратные.",
+        "Сравни расстояния. При равенстве выбери большее кратное.",
+        "При округлении выбирают ближайшего соседа с заданным шагом.",
+        "Если изменить не тот разряд, шаг изменится.",
+        "Отметь середину отрезка на числовой прямой.",
+        "Что произойдёт ровно посередине?"
+      ],
+      "de": [
+        "Runde {a} auf das nächste Vielfache von {b}. Runde bei Gleichstand auf.",
+        "Finde die beiden benachbarten Vielfachen.",
+        "Vergleiche die Abstände. Bei Gleichstand wähle das größere Vielfache.",
+        "Runden sucht den näheren Nachbarn mit der vorgegebenen Schrittweite.",
+        "Die falsche Stelle verändert die Schrittweite.",
+        "Markiere die Mitte auf dem Zahlenstrahl.",
+        "Was passiert genau in der Mitte?"
+      ]
+    },
+    "remainder": {
+      "type": "integer",
+      "strategy": "split",
+      "en": [
+        "Pack {a} beads in groups of {b}. How many are left over?",
+        "Find the greatest multiple that fits.",
+        "Subtract the packed beads. The rest must be smaller than one group.",
+        "A whole number equals the number of full groups times their size plus the remainder.",
+        "A full group cannot be part of the remainder.",
+        "Count forward from the last multiple.",
+        "How does a zero remainder show divisibility?"
+      ],
+      "ru": [
+        "Разложи {a} бусин в группы по {b}. Сколько останется вне полных групп?",
+        "Найди наибольшее кратное, которое помещается.",
+        "Вычти упакованные бусины. Остаток меньше размера группы.",
+        "Число равно произведению количества полных групп на их размер плюс остаток.",
+        "В остатке не может быть целой группы.",
+        "Досчитай от последнего кратного до исходного числа.",
+        "Что говорит о делимости нулевой остаток?"
+      ],
+      "de": [
+        "Verteile {a} Perlen auf Gruppen zu je {b}. Wie viele bleiben übrig?",
+        "Finde das größte passende Vielfache.",
+        "Ziehe die verteilten Perlen ab. Der Rest muss kleiner als eine Gruppe sein.",
+        "Eine Zahl ist die Anzahl voller Gruppen mal Gruppengröße plus Rest.",
+        "Eine volle Gruppe gehört nicht zum Rest.",
+        "Zähle vom letzten Vielfachen weiter.",
+        "Was bedeutet Rest null für die Teilbarkeit?"
+      ]
+    },
+    "longdiv": {
+      "type": "integer",
+      "strategy": "split",
+      "en": [
+        "{a} ÷ {b} = ?",
+        "Divide starting at the highest place.",
+        "Write a zero whenever a place after the first quotient digit contains no full group.",
+        "Each quotient digit has a place, even when it is zero.",
+        "Skipping a zero shifts the other digits.",
+        "Split the dividend into two divisible parts.",
+        "How can multiplication check the position of each zero?"
+      ],
+      "ru": [
+        "{a} ÷ {b} = ?",
+        "Начни делить со старшего разряда.",
+        "После первой цифры частного пиши ноль в каждом разряде, где нет полной группы.",
+        "У каждой цифры частного есть свой разряд, даже у нуля.",
+        "Пропуск нуля сдвигает другие цифры.",
+        "Разбей делимое на две части, которые делятся нацело.",
+        "Как умножение поможет проверить место каждого нуля?"
+      ],
+      "de": [
+        "{a} ÷ {b} = ?",
+        "Beginne an der höchsten Stelle.",
+        "Schreibe nach der ersten Quotientenziffer eine Null an jede Stelle ohne volle Gruppe.",
+        "Jede Ziffer im Quotienten hat eine Stelle, auch die Null.",
+        "Eine ausgelassene Null verschiebt andere Ziffern.",
+        "Zerlege die Zahl in zwei teilbare Summanden.",
+        "Wie prüfst du die Position jeder Null durch Multiplikation?"
+      ]
+    },
+    "left": {
+      "type": "integer",
+      "strategy": "split",
+      "en": [
+        "{a} − {b} + {c} = ?",
+        "Start with the subtraction.",
+        "Add the last number to the difference.",
+        "Addition and subtraction have equal priority. Work from left to right.",
+        "Subtracting the sum of the last two numbers reverses the final sign.",
+        "Find the net change by subtracting the loss from the gain.",
+        "Why does compensation save mental work here?"
+      ],
+      "ru": [
+        "{a} − {b} + {c} = ?",
+        "Начни с вычитания.",
+        "К разности прибавь последнее число.",
+        "У сложения и вычитания одинаковый приоритет. Выполняй действия слева направо.",
+        "Вычитая сумму двух последних чисел, ты меняешь последний знак.",
+        "Вычти потерю из прибавки и найди общее изменение.",
+        "Почему компенсация упрощает устный счёт?"
+      ],
+      "de": [
+        "{a} − {b} + {c} = ?",
+        "Beginne mit der Subtraktion.",
+        "Addiere die letzte Zahl zur Differenz.",
+        "Addition und Subtraktion sind gleichrangig. Rechne von links nach rechts.",
+        "Wer die Summe der letzten Zahlen abzieht, vertauscht das letzte Vorzeichen.",
+        "Ziehe den Verlust vom Gewinn ab und finde die Gesamtänderung.",
+        "Warum hilft Ausgleichen beim Kopfrechnen?"
+      ]
+    },
+    "equiv": {
+      "type": "fraction",
+      "strategy": "diagram",
+      "en": [
+        "Reduce {a}/{b} fully. Enter a fraction.",
+        "Find the greatest common divisor (GCD).",
+        "Divide numerator and denominator by that same divisor.",
+        "Grouping equal pieces changes their number and size together, preserving the share.",
+        "Dividing only the numerator changes the fraction.",
+        "Cancel common prime factors one at a time.",
+        "How can you tell when no factor remains to cancel?"
+      ],
+      "ru": [
+        "Полностью сократи {a}/{b}. Запиши дробь.",
+        "Найди наибольший общий делитель (НОД).",
+        "Раздели числитель и знаменатель на этот делитель.",
+        "При объединении равных частей их число и размер меняются вместе, а доля сохраняется.",
+        "Если разделить только числитель, значение дроби изменится.",
+        "Сокращай общие простые множители по одному.",
+        "Как понять, что больше сокращать нельзя?"
+      ],
+      "de": [
+        "Kürze {a}/{b} vollständig. Gib einen Bruch an.",
+        "Finde den größten gemeinsamen Teiler (ggT).",
+        "Teile Zähler und Nenner durch diesen Teiler.",
+        "Beim Bündeln ändern sich Anzahl und Größe der Teile gemeinsam. Der Anteil bleibt gleich.",
+        "Nur den Zähler zu teilen verändert den Bruch.",
+        "Kürze gemeinsame Primfaktoren einzeln.",
+        "Woran erkennst du, dass du nicht weiter kürzen kannst?"
+      ]
+    },
+    "common": {
+      "type": "choice",
+      "strategy": "diagram",
+      "en": [
+        "Compare {a}/{b} and {c}/{d}. Choose the sign between them.",
+        "Find the least common multiple (LCM) of the denominators.",
+        "Scale both fractions to that denominator and compare numerators.",
+        "A common denominator makes the pieces equally large.",
+        "A larger denominator alone does not mean a larger share.",
+        "Compare the cross products instead.",
+        "Why must each numerator change with its denominator?"
+      ],
+      "ru": [
+        "Сравни {a}/{b} и {c}/{d}. Выбери знак между ними.",
+        "Найди наименьшее общее кратное (НОК) знаменателей.",
+        "Приведи обе дроби к этому знаменателю и сравни числители.",
+        "Общий знаменатель делает доли одинаковыми по размеру.",
+        "Больший знаменатель сам по себе не означает большую дробь.",
+        "Сравни произведения крест-накрест.",
+        "Почему числитель нужно менять вместе со знаменателем?"
+      ],
+      "de": [
+        "Vergleiche {a}/{b} und {c}/{d}. Wähle das Zeichen dazwischen.",
+        "Finde das kleinste gemeinsame Vielfache (kgV) der Nenner.",
+        "Erweitere beide Brüche auf diesen Nenner und vergleiche die Zähler.",
+        "Ein gemeinsamer Nenner macht die Teile gleich groß.",
+        "Ein größerer Nenner bedeutet nicht automatisch einen größeren Anteil.",
+        "Vergleiche stattdessen die Kreuzprodukte.",
+        "Warum muss sich der Zähler mit dem Nenner ändern?"
+      ]
+    },
+    "fracmul": {
+      "type": "fraction",
+      "strategy": "diagram",
+      "en": [
+        "Find {a}/{b} of {c}/{d}. Give a fraction.",
+        "Think of a share of a share.",
+        "Multiply numerators and denominators separately, then simplify.",
+        "Taking a fraction of a quantity means multiplying by that fraction.",
+        "Adding denominators does not count the smaller pieces.",
+        "Shade rows and columns of a rectangle and count the overlap.",
+        "Why is the overlap smaller than either original share?"
+      ],
+      "ru": [
+        "Найди {a}/{b} от {c}/{d}. Запиши дробь.",
+        "Представь часть от части.",
+        "Перемножь отдельно числители и знаменатели, затем сократи.",
+        "Чтобы найти часть величины, умножь её на эту дробь.",
+        "Сложение знаменателей не даёт число мелких долей.",
+        "Закрась строки и столбцы прямоугольника и посчитай пересечение.",
+        "Почему пересечение меньше каждой исходной части?"
+      ],
+      "de": [
+        "Bestimme {a}/{b} von {c}/{d}. Gib einen Bruch an.",
+        "Denke an einen Anteil eines Anteils.",
+        "Multipliziere Zähler und Nenner getrennt und kürze dann.",
+        "Einen Bruchteil zu nehmen bedeutet, mit dem Bruch zu multiplizieren.",
+        "Die Summe der Nenner zählt die kleinen Teile nicht.",
+        "Markiere Zeilen und Spalten eines Rechtecks und zähle die Überlappung.",
+        "Warum ist die Überlappung kleiner als jeder ursprüngliche Anteil?"
+      ]
+    },
+    "fracdiv": {
+      "type": "fraction",
+      "strategy": "diagram",
+      "en": [
+        "({a}/{b}) ÷ ({c}/{d}) = ? Give a fraction or integer.",
+        "Which fraction is the divisor?",
+        "Multiply the first fraction by the reciprocal of the second.",
+        "Division asks how many groups of the divisor fit, including partial groups.",
+        "Inverting the dividend changes the question.",
+        "Use a common denominator and divide the two counts.",
+        "How can you check by multiplying back?"
+      ],
+      "ru": [
+        "({a}/{b}) ÷ ({c}/{d}) = ? Запиши дробь или целое число.",
+        "Какая дробь служит делителем?",
+        "Умножь первую дробь на дробь, обратную второй.",
+        "Деление показывает, сколько групп размера делителя помещается, включая неполные группы.",
+        "Если перевернуть делимое, задача изменится.",
+        "Приведи к общему знаменателю и раздели числители.",
+        "Как проверить результат обратным умножением?"
+      ],
+      "de": [
+        "({a}/{b}) ÷ ({c}/{d}) = ? Gib einen Bruch oder eine ganze Zahl an.",
+        "Welcher Bruch ist der Divisor?",
+        "Multipliziere den ersten Bruch mit dem Kehrwert des zweiten.",
+        "Division fragt, wie viele Gruppen der Größe des Divisors hineinpassen, auch anteilig.",
+        "Den ersten Bruch umzukehren verändert die Aufgabe.",
+        "Bringe die Brüche auf denselben Nenner und teile die Zähler.",
+        "Wie prüfst du durch Rückmultiplikation?"
+      ]
+    },
+    "decimal": {
+      "type": "choice",
+      "strategy": "diagram",
+      "en": [
+        "{a} ? {b}",
+        "Write both numbers in hundredths.",
+        "Append a zero to the tenths and compare the resulting counts.",
+        "Place value determines the size of each digit.",
+        "More decimal places do not mean a greater number.",
+        "Locate both numbers between neighbouring tenths.",
+        "Why does a trailing decimal zero leave the value unchanged?"
+      ],
+      "ru": [
+        "{a} ? {b}",
+        "Представь оба числа в сотых.",
+        "Допиши ноль после десятых и сравни количество сотых.",
+        "Разряд определяет значение каждой цифры.",
+        "Больше знаков после запятой не означает большее число.",
+        "Расположи числа между соседними десятыми.",
+        "Почему ноль в конце дробной части не меняет значение?"
+      ],
+      "de": [
+        "{a} ? {b}",
+        "Schreibe beide Zahlen in Hundertsteln.",
+        "Ergänze bei den Zehnteln eine Null und vergleiche die Anzahlen.",
+        "Der Stellenwert bestimmt den Wert einer Ziffer.",
+        "Mehr Nachkommastellen bedeuten keine größere Zahl.",
+        "Ordne beide Zahlen zwischen benachbarten Zehnteln ein.",
+        "Warum ändert eine angehängte Nachkommanull den Wert nicht?"
+      ]
+    },
+    "decmul": {
+      "type": "decimal",
+      "strategy": "diagram",
+      "en": [
+        "{a} {op} {b} = ? Use exactly two decimal places.",
+        "Write the numbers as fractions with powers of ten.",
+        "Multiply or divide the fractions and express the result in hundredths.",
+        "Tenths times tenths give hundredths. For division scale both numbers equally.",
+        "Moving just one decimal point changes a quotient.",
+        "Estimate with nearby whole numbers to check the scale.",
+        "How does scaling both numbers affect a product versus a quotient?"
+      ],
+      "ru": [
+        "{a} {op} {b} = ? Запиши ровно два знака после запятой.",
+        "Запиши числа дробями со степенями десяти в знаменателе.",
+        "Умножь или раздели дроби и вырази результат в сотых.",
+        "Десятые при умножении на десятые дают сотые. При делении меняй масштаб обоих чисел одинаково.",
+        "Перенос запятой только в одном числе меняет частное.",
+        "Оцени порядок результата с помощью ближайших целых чисел.",
+        "Как изменение масштаба обоих чисел влияет на произведение и частное?"
+      ],
+      "de": [
+        "{a} {op} {b} = ? Schreibe genau zwei Nachkommastellen.",
+        "Schreibe die Zahlen als Brüche mit Zehnerpotenzen.",
+        "Multipliziere oder dividiere die Brüche und gib das Ergebnis in Hundertsteln an.",
+        "Zehntel mal Zehntel ergeben Hundertstel. Skaliere beim Dividieren beide Zahlen gleich.",
+        "Nur ein Komma zu verschieben verändert den Quotienten.",
+        "Überschlage mit nahen ganzen Zahlen.",
+        "Wie wirkt sich die Skalierung beider Zahlen auf Produkt und Quotient aus?"
+      ]
+    },
+    "signedmul": {
+      "type": "integer",
+      "strategy": "diagram",
+      "en": [
+        "({a}) {op} ({b}) = ?",
+        "Decide the sign first.",
+        "Equal signs give a positive result here. Then calculate with absolute values.",
+        "Multiplication and division of nonzero numbers with different signs give a negative result.",
+        "Two negative factors give a positive product.",
+        "Check the sign by counting negative factors or using the inverse operation.",
+        "Why does changing just one sign reverse the result?"
+      ],
+      "ru": [
+        "({a}) {op} ({b}) = ?",
+        "Сначала определи знак.",
+        "Здесь одинаковые знаки дают плюс. Затем считай с модулями.",
+        "При умножении и делении ненулевых чисел с разными знаками результат отрицательный.",
+        "Два отрицательных множителя дают положительное произведение.",
+        "Проверь знак подсчётом отрицательных множителей или обратным действием.",
+        "Почему изменение одного знака меняет знак результата?"
+      ],
+      "de": [
+        "({a}) {op} ({b}) = ?",
+        "Bestimme zuerst das Vorzeichen.",
+        "Gleiche Vorzeichen ergeben hier Plus. Rechne dann mit den Beträgen.",
+        "Beim Multiplizieren oder Dividieren zweier Zahlen ungleich null mit verschiedenen Vorzeichen ist das Ergebnis negativ.",
+        "Zwei negative Faktoren ergeben ein positives Produkt.",
+        "Prüfe das Vorzeichen durch Zählen negativer Faktoren oder die Umkehroperation.",
+        "Warum wechselt das Ergebnis sein Vorzeichen, wenn du ein Vorzeichen änderst?"
+      ]
+    },
+    "rate": {
+      "type": "integer",
+      "strategy": "diagram",
+      "en": [
+        "Meter readings in litres: minute 0 → {start}, minute {a} → {end}. At a constant rate, how many litres flow during {c} minutes? Enter a number.",
+        "Find the change between readings.",
+        "Divide the change by elapsed minutes and scale to the requested time.",
+        "A rate measures change per unit of time.",
+        "The final reading can include water counted before the start.",
+        "Build a time and volume table with a one-minute column.",
+        "Would adding the same amount to both readings change the rate?"
+      ],
+      "ru": [
+        "Показания счётчика в литрах: минута 0 → {start}, минута {a} → {end}. Сколько литров пройдёт за {c} мин при постоянном расходе? Введи число.",
+        "Найди разность показаний.",
+        "Раздели разность на число минут и умножь на нужное время.",
+        "Расход показывает изменение объёма за единицу времени.",
+        "Конечное показание может включать воду, учтённую до начала измерения.",
+        "Составь таблицу времени и объёма со столбцом для одной минуты.",
+        "Изменится ли расход, если прибавить к обоим показаниям одно и то же число?"
+      ],
+      "de": [
+        "Zählerstände in Litern: Minute 0 → {start}, Minute {a} → {end}. Wie viele Liter fließen bei gleichmäßigem Durchfluss in {c} Minuten? Gib eine Zahl ein.",
+        "Bestimme die Änderung des Zählerstands.",
+        "Teile die Differenz durch die Minuten und multipliziere mit der gesuchten Zeit.",
+        "Eine Rate misst die Änderung pro Zeiteinheit.",
+        "Der Endstand kann schon vorher gezähltes Wasser enthalten.",
+        "Erstelle eine Tabelle für Zeit und Volumen mit einer Spalte für eine Minute.",
+        "Ändert sich die Rate bei gleichem Zuschlag zu beiden Werten?"
+      ]
+    },
+    "hundred": {
+      "type": "integer",
+      "strategy": "diagram",
+      "en": [
+        "A fair spinner has {a} red, {b} blue and {c} green equal sectors. What is the probability of red or blue? Enter the percentage without %.",
+        "Count all equally likely sectors.",
+        "Divide favourable sectors by all sectors and multiply by a hundred.",
+        "A percentage expresses a fraction as a share of a hundred.",
+        "Three colours need not be equally likely.",
+        "Find the probability of green and subtract it from certainty.",
+        "Why can you add the red and blue probabilities here?"
+      ],
+      "ru": [
+        "На честном барабане равные секторы: красных {a}, синих {b}, зелёных {c}. Какова вероятность красного или синего? Введи процент без знака %.",
+        "Сосчитай все равновероятные секторы.",
+        "Раздели число подходящих секторов на общее и умножь на сто.",
+        "Процент выражает дробь в сотых долях.",
+        "Три цвета не обязательно равновероятны.",
+        "Найди вероятность зелёного и вычти её из единицы.",
+        "Почему здесь можно сложить вероятности красного и синего?"
+      ],
+      "de": [
+        "Ein faires Glücksrad hat {a} rote, {b} blaue und {c} grüne gleich große Felder. Wie wahrscheinlich ist Rot oder Blau? Gib die Prozentzahl ohne % ein.",
+        "Zähle alle gleich wahrscheinlichen Felder.",
+        "Teile die günstigen Fälle durch alle Fälle und multipliziere mit hundert.",
+        "Prozent drückt einen Bruch in Hundertsteln aus.",
+        "Drei Farben sind nicht unbedingt gleich wahrscheinlich.",
+        "Ziehe die Wahrscheinlichkeit für Grün von eins ab.",
+        "Warum darfst du hier die Wahrscheinlichkeiten für Rot und Blau addieren?"
+      ]
+    },
+    "base": {
+      "type": "integer",
+      "strategy": "diagram",
+      "en": [
+        "{a}% of a collection is {b} cards. How many cards are in the whole collection?",
+        "Which quantity represents the whole?",
+        "Divide the part by the percentage as a fraction of a hundred.",
+        "The original total corresponds to one hundred percent.",
+        "Applying the same percentage to the part gives a smaller part.",
+        "Find one percent first, then scale up.",
+        "How can the given part check your answer?"
+      ],
+      "ru": [
+        "Доля {a}% коллекции составляет {b} шт. Сколько карточек во всей коллекции?",
+        "Какая величина обозначает целое?",
+        "Раздели часть на процент, записанный в виде дроби со знаменателем сто.",
+        "Исходное количество соответствует ста процентам.",
+        "Если взять тот же процент от части, получится ещё меньшая часть.",
+        "Сначала найди один процент, затем восстанови целое.",
+        "Как проверить результат по известной части?"
+      ],
+      "de": [
+        "{a}% einer Sammlung entsprechen {b} Karten. Wie viele Karten enthält die Sammlung?",
+        "Welche Größe steht für das Ganze?",
+        "Teile den Teil durch den Prozentsatz als Bruch mit Nenner hundert.",
+        "Das Ganze entspricht hundert Prozent.",
+        "Derselbe Prozentsatz vom Teil liefert einen noch kleineren Teil.",
+        "Finde zuerst ein Prozent und rechne dann hoch.",
+        "Wie prüfst du das Ergebnis mit dem bekannten Teil?"
+      ]
+    },
+    "equation": {
+      "type": "integer",
+      "strategy": "reverse",
+      "en": [
+        "{a}(x {b}) = {c}. Find x.",
+        "Undo the factor outside the brackets on both sides.",
+        "Undo the change inside the brackets and substitute your value.",
+        "The same reversible operation on both sides preserves equality.",
+        "When expanding, multiply every term inside the brackets.",
+        "Expand the brackets and balance the constant terms.",
+        "Why does substituting your value test the original equation?"
+      ],
+      "ru": [
+        "{a}(x {b}) = {c}. Найди x.",
+        "Раздели обе части на множитель перед скобками.",
+        "Выполни действие, обратное действию в скобках, и подставь результат.",
+        "Одинаковое обратимое действие с обеими частями сохраняет равенство.",
+        "Раскрывая скобки, умножай каждое слагаемое.",
+        "Раскрой скобки и уравновесь постоянные слагаемые.",
+        "Почему подстановка проверяет исходное уравнение?"
+      ],
+      "de": [
+        "{a}(x {b}) = {c}. Bestimme x.",
+        "Teile beide Seiten durch den Faktor vor der Klammer.",
+        "Mache die Änderung in der Klammer rückgängig und setze deinen Wert ein.",
+        "Dieselbe umkehrbare Operation auf beiden Seiten erhält die Gleichheit.",
+        "Multipliziere beim Ausmultiplizieren jeden Term in der Klammer.",
+        "Löse die Klammer auf und gleiche die konstanten Terme aus.",
+        "Warum prüft Einsetzen die ursprüngliche Gleichung?"
+      ]
+    },
+    "perimeter": {
+      "type": "unit",
+      "strategy": "diagram",
+      "en": [
+        "A rectangular frame measures {a} cm by {b} cm. Find its perimeter. Include cm.",
+        "Trace the full outside edge.",
+        "Add two lengths and two widths.",
+        "Perimeter measures the total distance around a closed shape.",
+        "Multiplying adjacent sides gives area instead.",
+        "Double the distance around half the frame.",
+        "How does adding one centimetre to the width affect the perimeter?"
+      ],
+      "ru": [
+        "Прямоугольная рамка имеет размеры {a} см на {b} см. Найди периметр. Укажи см.",
+        "Проследи весь внешний край.",
+        "Сложи две длины и две ширины.",
+        "Периметр измеряет длину границы замкнутой фигуры.",
+        "Произведение соседних сторон даёт площадь.",
+        "Удвой длину пути вокруг половины рамки.",
+        "Как изменится периметр, если увеличить ширину на сантиметр?"
+      ],
+      "de": [
+        "Ein rechteckiger Rahmen misst {a} cm mal {b} cm. Berechne den Umfang mit Einheit cm.",
+        "Fahre den Rand vollständig ab.",
+        "Addiere zwei Längen und zwei Breiten.",
+        "Der Umfang misst die gesamte Länge des Randes einer geschlossenen Figur.",
+        "Das Produkt benachbarter Seiten ergibt die Fläche.",
+        "Verdopple die Länge des halben Randes.",
+        "Wie verändert ein zusätzlicher Zentimeter Breite den Umfang?"
+      ]
+    },
+    "volume": {
+      "type": "unit",
+      "strategy": "diagram",
+      "en": [
+        "A cuboid measures {a} cm × {b} cm × {c} cm. Find its volume. Include cm³ or cm3.",
+        "Count the unit cubes in one layer.",
+        "Multiply the layer count by the number of layers.",
+        "Volume counts the unit cubes that fill a solid.",
+        "The base area alone counts only one layer.",
+        "Stand the box on a different face and count layers again.",
+        "Why does turning the box preserve the volume?"
+      ],
+      "ru": [
+        "Размеры прямоугольного параллелепипеда {a} см × {b} см × {c} см. Найди объём. Укажи см³ или см3.",
+        "Сосчитай единичные кубики в одном слое.",
+        "Умножь число кубиков в слое на число слоёв.",
+        "Объём показывает, сколько единичных кубиков заполняет тело.",
+        "Площадь основания позволяет сосчитать кубики лишь в одном слое.",
+        "Поставь коробку на другую грань и снова сосчитай слои.",
+        "Почему поворот коробки сохраняет объём?"
+      ],
+      "de": [
+        "Ein Quader misst {a} cm × {b} cm × {c} cm. Berechne das Volumen mit cm³ oder cm3.",
+        "Zähle die Einheitswürfel in einer Schicht.",
+        "Multipliziere diese Anzahl mit der Zahl der Schichten.",
+        "Das Volumen zählt die Einheitswürfel, die einen Körper ausfüllen.",
+        "Die Grundfläche erfasst nur eine Schicht.",
+        "Stelle den Quader auf eine andere Fläche und zähle erneut.",
+        "Warum bleibt das Volumen beim Drehen gleich?"
+      ]
+    },
+    "steps": {
+      "type": "unit",
+      "strategy": "diagram",
+      "en": [
+        "From {a} m of ribbon, cut {b} pieces of {c} cm each. How much remains? Include cm.",
+        "Convert the full length to centimetres.",
+        "Find the total cut length and subtract it from the original length.",
+        "A multi-step solution links quantities in matching units.",
+        "Subtracting centimetres directly from metres mixes units.",
+        "Imagine joining the cut pieces to the remainder to rebuild the ribbon.",
+        "Which intermediate value would you check first?"
+      ],
+      "ru": [
+        "Из ленты длиной {a} м вырезали кусочки по {c} см в количестве {b} шт. Сколько осталось? Укажи см.",
+        "Переведи полную длину в сантиметры.",
+        "Найди общую длину отрезанных кусков и вычти её из начальной.",
+        "В многошаговой задаче связывай величины в одинаковых единицах.",
+        "Нельзя вычитать сантиметры из метров без перевода единиц.",
+        "Мысленно соедини кусочки с остатком и восстанови ленту.",
+        "Какой промежуточный результат ты проверишь первым?"
+      ],
+      "de": [
+        "Von {a} m Band werden {b} Stücke zu je {c} cm abgeschnitten. Wie viel bleibt übrig? Gib cm an.",
+        "Wandle die Gesamtlänge in Zentimeter um.",
+        "Ziehe die Gesamtlänge der abgeschnittenen Stücke von der ursprünglichen Länge ab.",
+        "Verknüpfe in mehreren Schritten Größen mit passenden Einheiten.",
+        "Zentimeter direkt von Metern abzuziehen vermischt Einheiten.",
+        "Setze die abgeschnittenen Stücke und den Rest gedanklich zusammen.",
+        "Welches Zwischenergebnis würdest du zuerst prüfen?"
+      ]
+    },
+    "counter": {
+      "type": "choice",
+      "strategy": "cases",
+      "en": [
+        "Someone claims every odd integer above one is prime. Which number disproves this?",
+        "Find an number with a divisor other than one and itself.",
+        "Try odd divisors up to the square root. Look for an exact division.",
+        "One counterexample disproves a universal claim. A prime has exactly two positive divisors.",
+        "Being odd only rules out division by two.",
+        "Arrange the number of dots into a rectangle with both sides longer than one.",
+        "Why is a single factor pair enough to refute the claim?"
+      ],
+      "ru": [
+        "Утверждают, что любое нечётное целое число больше единицы простое. Какое число это опровергает?",
+        "Найди нечётное число с делителем кроме единицы и самого числа.",
+        "Пробуй нечётные делители до квадратного корня включительно. Ищи деление без остатка.",
+        "Один контрпример опровергает общее утверждение. У простого числа ровно два положительных делителя.",
+        "Нечётность исключает только делимость на два.",
+        "Выложи точки прямоугольником, у которого обе стороны больше единицы.",
+        "Почему для опровержения хватит одной пары множителей?"
+      ],
+      "de": [
+        "Jede ungerade ganze Zahl über eins sei eine Primzahl. Welche Zahl widerlegt das?",
+        "Suche eine ungerade Zahl mit einem weiteren Teiler.",
+        "Teste ungerade Teiler bis zur Quadratwurzel. Suche eine Division ohne Rest.",
+        "Ein Gegenbeispiel widerlegt eine allgemeine Behauptung. Eine Primzahl hat genau zwei positive Teiler.",
+        "Ungerade schließt nur die Teilbarkeit durch zwei aus.",
+        "Lege die Punkte als Rechteck mit beiden Seiten länger als eins aus.",
+        "Warum genügt ein einziges passendes Faktorenpaar zur Widerlegung?"
+      ]
+    },
+    "invariant": {
+      "type": "choice",
+      "strategy": "deduce",
+      "en": [
+        "Of {a} lamps, {b} are on. Each move toggles any two distinct lamps. Which number of lit lamps is impossible after any number of moves?",
+        "Try two lit lamps, two dark lamps and one of each.",
+        "Compare the parity of the initial count with each option.",
+        "An invariant stays unchanged. Toggling two lamps changes the count by an even number.",
+        "Two switches do not always increase the count.",
+        "Pair the lit lamps. Track whether one lamp remains unpaired.",
+        "How could you reach every count of the same parity?"
+      ],
+      "ru": [
+        "Из {a} ламп сейчас включено {b}. За ход меняют состояние двух любых разных ламп. Какое число горящих ламп невозможно получить за любое число ходов?",
+        "Рассмотри две горящие, две погасшие и одну каждого вида.",
+        "Сравни чётность исходного числа с каждым вариантом.",
+        "Инвариант сохраняется. Переключение двух ламп меняет количество горящих на чётное число.",
+        "Два переключения не всегда увеличивают количество.",
+        "Разбей горящие лампы на пары и следи, остаётся ли одна без пары.",
+        "Как получить любое количество той же чётности?"
+      ],
+      "de": [
+        "Von {a} Lampen leuchten {b}. Pro Zug schaltest du zwei beliebige verschiedene Lampen um. Welche Anzahl leuchtender Lampen ist unerreichbar?",
+        "Betrachte zwei helle, zwei dunkle und je eine Lampe.",
+        "Vergleiche bei jeder Option gerade und ungerade mit der Startzahl.",
+        "Eine Invariante bleibt erhalten. Zwei Schalter ändern die Anzahl um eine gerade Zahl.",
+        "Zwei Schalter erhöhen die Anzahl nicht immer.",
+        "Bilde Paare leuchtender Lampen und beobachte, ob eine übrig bleibt.",
+        "Wie erreichst du jede Anzahl gleicher Parität?"
+      ]
+    }
+  }
+}

@@ -1,0 +1,41 @@
+.tracks,.school-option {display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:16px 0}
+.tracks button,.language {font:inherit;font-weight:700;font-size:14px;border:1px solid #dedff3;border-radius:14px;background:white;color:#504589;padding:11px 15px;cursor:pointer}
+.tracks button:hover,.language:hover {border-color:var(--violet)}
+.tracks button[aria-pressed=true] {background:var(--violet);color:white}
+.school-option,.knowledge article .strategies {font-size:14px;color:#565f78}
+.school-option {cursor:pointer;width:fit-content}
+.school-option input {accent-color:var(--violet);width:18px;height:18px}
+.knowledge {overflow-wrap:anywhere}
+.knowledge {color:#252945}
+.map-title,.knowledge details {border-radius:20px;margin-bottom:14px}
+.map-title {display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:26px;background:linear-gradient(110deg,#edeaff,#dfe7ff)}
+.map-title h2,.knowledge summary,.skill-name,.needs {display:flex;align-items:center;gap:12px}
+.map-title h2 {margin-right:auto}
+.map-title svg,.knowledge summary span {color:var(--violet)}
+.map-title p {width:100%;font-size:15px;color:#505675}
+.map-title span,.mastery,.knowledge summary small {font-size:13px;font-weight:700;border-radius:20px;padding:6px 12px;background:white}
+.knowledge details {border:1px solid #e6e8f4;background:white}
+.knowledge summary {cursor:pointer;padding:18px 22px;list-style:none;font-size:18px;font-weight:780;border-radius:20px}
+.knowledge summary::-webkit-details-marker {display:none}
+.knowledge summary span {background:#f0edff;padding:8px 10px;border-radius:12px;font-size:15px}
+.knowledge small,.needs {color:#616b82;font-size:14px}
+.knowledge summary small,.mastery {background:#f1f3f9;margin-left:auto;color:#535d77}
+.knowledge summary:hover,.knowledge article:focus {background:#faf9ff}
+.knowledge details[open] summary svg {transform:rotate(180deg)}
+.knowledge article {border-top:1px solid #eeeefa;padding:20px 26px}
+.knowledge article:focus {outline:2px solid var(--violet);outline-offset:-3px;border-radius:14px}
+.skill-name,.needs {flex-wrap:wrap;gap:8px 14px}
+.skill-name h3 {font-size:17px;margin:0}
+.knowledge article p {margin:6px 0 12px;font-size:15px;color:#49516a}
+.needs button {font:inherit;font-weight:700;border:0;border-radius:9px;background:#f1efff;color:#5639c6;padding:7px 12px;cursor:pointer}
+.needs button:hover {background:#e5e0ff}
+.mastery.mastered {color:#116449;background:#def6ee}
+.mastery.review_required {color:#88500f;background:#fff0dd}
+.mastery.learning,.mastery.practicing {color:#374a9b;background:#e8efff}
+@media(max-width:650px){
+  .map-title h2,.skill-name h3 {width:100%}
+  .knowledge summary,.knowledge article,.map-title {padding:16px}
+  .knowledge summary {font-size:16px;gap:8px}
+  .needs button {min-height:40px}
+}
+

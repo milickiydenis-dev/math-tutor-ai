@@ -1,0 +1,335 @@
+{
+  "version": "1.0.0",
+  "families": [
+    {
+      "skill": "add",
+      "type": "integer",
+      "strategy": "split",
+      "ru": [
+        "{a} + {b} = ?",
+        "Начни с единиц.",
+        "Перенеси полный десяток в следующий разряд."
+      ],
+      "de": [
+        "{a} + {b} = ?",
+        "Beginne mit den Einern.",
+        "Übertrage den vollen Zehner in die nächste Stelle."
+      ]
+    },
+    {
+      "skill": "subtract",
+      "type": "integer",
+      "strategy": "split",
+      "ru": [
+        "{a} − {b} = ?",
+        "Посмотри, хватает ли единиц.",
+        "Размени сотню на десятки, затем десяток на единицы."
+      ],
+      "de": [
+        "{a} − {b} = ?",
+        "Prüfe, ob die Einer reichen.",
+        "Tausche einen Hunderter in Zehner, dann einen Zehner in Einer."
+      ]
+    },
+    {
+      "skill": "multiply",
+      "type": "integer",
+      "strategy": "split",
+      "ru": [
+        "{a} × {b} = ?",
+        "Разложи второй множитель.",
+        "Сложи произведения на десятки и на единицы."
+      ],
+      "de": [
+        "{a} × {b} = ?",
+        "Zerlege den zweiten Faktor.",
+        "Addiere die Produkte mit den Zehnern und den Einern."
+      ]
+    },
+    {
+      "skill": "divide",
+      "type": "integer",
+      "strategy": "verify",
+      "ru": [
+        "{a} предметов делят поровну на {b} групп. Сколько в каждой?",
+        "Раздели общее количество на число групп.",
+        "Проверь результат умножением на {b}."
+      ],
+      "de": [
+        "{a} Dinge werden gleichmäßig auf {b} Gruppen verteilt. Wie viele sind in jeder Gruppe?",
+        "Teile die Gesamtzahl durch die Gruppenzahl.",
+        "Prüfe durch Multiplikation mit {b}."
+      ]
+    },
+    {
+      "skill": "priority",
+      "type": "integer",
+      "strategy": "split",
+      "ru": [
+        "{a} + {b} × {c} − {n} ÷ {b} = ?",
+        "Умножение и деление идут первыми.",
+        "Сначала найди {b} × {c} и {n} ÷ {b}."
+      ],
+      "de": [
+        "{a} + {b} × {c} − {n} ÷ {b} = ?",
+        "Punktrechnung vor Strichrechnung.",
+        "Berechne zuerst {b} × {c} und {n} ÷ {b}."
+      ]
+    },
+    {
+      "skill": "brackets",
+      "type": "integer",
+      "strategy": "split",
+      "ru": [
+        "{a} × ({b} + ({c} − {d})) = ?",
+        "Начни с внутренних скобок.",
+        "Прибавь {b} к разности, затем умножь."
+      ],
+      "de": [
+        "{a} × ({b} + ({c} − {d})) = ?",
+        "Beginne mit der inneren Klammer.",
+        "Addiere {b} zur Differenz, dann multipliziere."
+      ]
+    },
+    {
+      "skill": "fracsum",
+      "type": "fraction",
+      "strategy": "diagram",
+      "ru": [
+        "{a}/{b} + {c}/{d} = ?",
+        "Нужен общий знаменатель.",
+        "Подойдёт произведение {b} × {d}."
+      ],
+      "de": [
+        "{a}/{b} + {c}/{d} = ?",
+        "Finde einen gemeinsamen Nenner.",
+        "Das Produkt {b} × {d} eignet sich."
+      ]
+    },
+    {
+      "skill": "decsum",
+      "type": "decimal",
+      "strategy": "split",
+      "ru": [
+        "{a} + {b} = ? Запиши ровно две цифры после запятой.",
+        "Совмести запятые.",
+        "Дополни десятые нулём до сотых."
+      ],
+      "de": [
+        "{a} + {b} = ? Gib genau zwei Nachkommastellen an.",
+        "Schreibe die Kommas untereinander.",
+        "Ergänze die Zehntel um eine Null."
+      ]
+    },
+    {
+      "skill": "signedsum",
+      "type": "integer",
+      "strategy": "diagram",
+      "ru": [
+        "−{a} − (−{b}) = ?",
+        "Вычти через сложение.",
+        "Начни с −{a} и сдвинься вправо на {b}."
+      ],
+      "de": [
+        "−{a} − (−{b}) = ?",
+        "Ersetze die Subtraktion durch Addition.",
+        "Gehe von −{a} um {b} nach rechts."
+      ]
+    },
+    {
+      "skill": "ratioform",
+      "type": "ratio",
+      "strategy": "diagram",
+      "ru": [
+        "Сократи отношение {a} : {b}. Ответ в виде m:n.",
+        "Найди общий делитель.",
+        "Раздели обе части на их НОД."
+      ],
+      "de": [
+        "Kürze {a} : {b} vollständig. Antwort als m:n.",
+        "Suche einen gemeinsamen Teiler.",
+        "Teile beide Seiten durch ihren ggT."
+      ]
+    },
+    {
+      "skill": "proportion",
+      "type": "integer",
+      "strategy": "diagram",
+      "ru": [
+        "{a} : {b} = x : {c}. Найди x.",
+        "Сравни вторые члены.",
+        "Умножь {a} на отношение {c} к {b}."
+      ],
+      "de": [
+        "{a} : {b} = x : {c}. Bestimme x.",
+        "Vergleiche die zweiten Glieder.",
+        "Multipliziere {a} mit dem Verhältnis von {c} zu {b}."
+      ]
+    },
+    {
+      "skill": "share",
+      "type": "integer",
+      "strategy": "diagram",
+      "ru": [
+        "Найди {a}% от {b}.",
+        "Процент — сотая доля.",
+        "Умножь числа и раздели на 100."
+      ],
+      "de": [
+        "Berechne {a} % von {b}.",
+        "Prozent bedeutet Hundertstel.",
+        "Multipliziere die Zahlen und teile durch 100."
+      ]
+    },
+    {
+      "skill": "variable",
+      "type": "integer",
+      "strategy": "reverse",
+      "ru": [
+        "Вычисли {a}·x + {b}·x при x = {c}.",
+        "Вынеси x за скобки.",
+        "Сложи коэффициенты и подставь значение x."
+      ],
+      "de": [
+        "Berechne {a}·x + {b}·x für x = {c}.",
+        "Klammere x aus.",
+        "Addiere die Koeffizienten und setze x ein."
+      ]
+    },
+    {
+      "skill": "linear",
+      "type": "integer",
+      "strategy": "reverse",
+      "ru": [
+        "{a}·x + {b} = {c}. Найди x.",
+        "Оставь член с x слева.",
+        "Вычти {b} из обеих частей, затем раздели на {a}."
+      ],
+      "de": [
+        "{a}·x + {b} = {c}. Bestimme x.",
+        "Isoliere den Term mit x.",
+        "Subtrahiere beidseitig {b}, dann teile durch {a}."
+      ]
+    },
+    {
+      "skill": "area",
+      "type": "unit",
+      "strategy": "diagram",
+      "ru": [
+        "Стороны прямоугольника {a} см и {b} см. Найди площадь в см².",
+        "Представь ряды единичных квадратов.",
+        "Умножь длину на ширину."
+      ],
+      "de": [
+        "Ein Rechteck hat Seiten von {a} cm und {b} cm. Berechne die Fläche in cm².",
+        "Stelle dir Reihen von Einheitsquadraten vor.",
+        "Multipliziere Länge und Breite."
+      ]
+    },
+    {
+      "skill": "motion",
+      "type": "unit",
+      "strategy": "diagram",
+      "ru": [
+        "Поезд едет {b} ч со скоростью {a} км/ч. Какой путь он пройдёт в км?",
+        "За каждый час путь одинаков.",
+        "Умножь скорость на время."
+      ],
+      "de": [
+        "Ein Zug fährt {b} Stunden mit {a} km/h. Welche Strecke legt er in km zurück?",
+        "In jeder Stunde ist die Strecke gleich.",
+        "Multipliziere Geschwindigkeit und Zeit."
+      ]
+    },
+    {
+      "skill": "pattern",
+      "type": "integer",
+      "strategy": "patterning",
+      "ru": [
+        "Каждый шаг прибавляют одно и то же число. Что дальше? {a}, {b}, {c}, …",
+        "Сравни соседние числа.",
+        "Прибавь к последнему числу разность первых двух (второе минус первое)."
+      ],
+      "de": [
+        "In jedem Schritt wird dieselbe Zahl addiert. Was folgt? {a}, {b}, {c}, …",
+        "Vergleiche benachbarte Zahlen.",
+        "Addiere zum letzten Wert den zweiten Wert minus den ersten."
+      ]
+    },
+    {
+      "skill": "infer",
+      "type": "choice",
+      "strategy": "deduce",
+      "ru": [
+        "{chain}. Знак > означает «выше». Какой вывод верен?",
+        "Соедини сравнения по общей букве.",
+        "Запиши цепочку от самого высокого к самому низкому."
+      ],
+      "de": [
+        "{chain}. Das Zeichen > bedeutet „größer“. Was folgt daraus?",
+        "Verbinde die Vergleiche über gemeinsame Buchstaben.",
+        "Ordne alle von groß nach klein."
+      ]
+    },
+    {
+      "skill": "cases",
+      "type": "integer",
+      "strategy": "cases",
+      "ru": [
+        "Есть {a} цветов и {b} форм. Сколько разных пар «цвет и форма» можно выбрать?",
+        "Зафиксируй один цвет.",
+        "Для каждого цвета доступны все формы."
+      ],
+      "de": [
+        "Es gibt {a} Farben und {b} Formen. Wie viele verschiedene Farb-Form-Paare gibt es?",
+        "Halte eine Farbe fest.",
+        "Zu jeder Farbe passen alle Formen."
+      ]
+    },
+    {
+      "skill": "optimize",
+      "type": "choice",
+      "strategy": "cases",
+      "ru": [
+        "Стоимость маршрутов по этапам: {routes}. Выбери любой самый дешёвый маршрут.",
+        "Сравни полные стоимости.",
+        "Сложи цены этапов каждого пути. При равенстве минимумов подходит любой из них."
+      ],
+      "de": [
+        "Kosten der Teilstrecken: {routes}. Wähle eine beliebige günstigste Route.",
+        "Vergleiche die Gesamtkosten.",
+        "Addiere die Kosten pro Route. Bei Gleichstand genügt eine der günstigsten Routen."
+      ]
+    },
+    {
+      "skill": "turn",
+      "type": "choice",
+      "strategy": "visualize",
+      "ru": [
+        "Точка ({a}, {b}). Ось x направлена вправо, y вверх. Поверни точку вокруг (0, 0) на 90° {direction}. Где она окажется?",
+        "Представь четверть оборота.",
+        "Поменяй координаты местами и измени знак одной из них."
+      ],
+      "de": [
+        "Punkt ({a}, {b}). Die x-Achse zeigt nach rechts, die y-Achse nach oben. Drehe den Punkt um (0, 0) um 90° {direction}. Wo liegt er danach?",
+        "Stelle dir eine Vierteldrehung vor.",
+        "Vertausche die Koordinaten und ändere ein Vorzeichen."
+      ]
+    },
+    {
+      "skill": "check",
+      "type": "choice",
+      "strategy": "estimate",
+      "ru": [
+        "Купили {a} книг по {b} евро. Округли цену одной книги до десятков и выбери оценку всей покупки.",
+        "Посмотри на единицы цены.",
+        "Сначала округли одну цену, затем умножь на число книг."
+      ],
+      "de": [
+        "Für {a} Bücher zahlt man je {b} Euro. Runde den Einzelpreis auf Zehner und wähle den Überschlag für den Einkauf.",
+        "Betrachte die Einerstelle des Preises.",
+        "Runde zuerst den Einzelpreis und multipliziere dann mit der Anzahl."
+      ]
+    }
+  ]
+}

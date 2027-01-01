@@ -1,0 +1,22 @@
+.homework{display:grid;grid-template-columns:minmax(0, .9fr) minmax(0, 1.1fr);gap:20px;align-items:start}
+.homework article{padding:clamp(16px,2.4vw,27px);min-width:0;background:var(--paper);border:1px solid var(--edge);border-radius:var(--r)}
+.homework h2{display:flex;gap:8px;align-items:center;margin:0 0 17px}
+.hw-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.homework fieldset{margin:0;padding:0;border:0;min-width:0}
+.hw-grid label,.hw-skills,.hw-assess label,.hw-parent form label{display:grid;gap:6px;font-size:.94rem}
+.homework select,.homework input:not([type=checkbox]){width:100%;height:auto;min-height:43px;border:1px solid var(--edge);border-radius:12px;background:var(--wash);padding:8px;min-width:0}
+.homework input[type=checkbox]{width:19px;height:19px}
+.hw-skills{margin-top:14px}.hw-checks{display:grid;gap:8px;margin:17px 0}
+.hw-checks label,.hw-assess label:has(input[type=checkbox]){display:flex;align-items:center;gap:7px}
+.hw-parent{border-top:1px solid var(--edge);margin-top:20px;padding-top:12px}
+.hw-parent summary{cursor:pointer;display:flex;align-items:center;gap:8px;font-weight:700}
+.hw-parent form{margin-top:12px;display:grid;gap:8px}
+.hw-record{border:1px solid var(--edge);border-radius:15px;padding:13px;margin:0 0 10px;background:var(--wash)}
+.hw-record small{display:block;color:var(--sub)}
+.hw-record p{margin:4px 0 9px;font-size:.88rem;color:var(--sub)}
+.hw-actions{display:flex;flex-wrap:wrap;gap:7px}
+.hw-actions button,.hw-parent button{display:inline-flex;align-items:center;gap:7px;padding:7px 10px}
+.hw-assess{margin-top:18px}.hw-assess fieldset{padding:12px;background:var(--wash);border-radius:12px;margin:12px 0}
+.hw-assess label{margin:8px 0}
+@media(max-width:980px){.homework{grid-template-columns:1fr}}
+@media(max-width:580px){nav[aria-label] a{min-width:65px}}

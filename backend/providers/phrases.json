@@ -1,0 +1,68 @@
+{
+  "ru": {
+    "checks":{"carry":"Проверь перенос десятка.","borrow":"Проверь размен десятка.","priority":"Начни с умножения.","denominator":"Приведи дроби к общему знаменателю.","sign":"Проверь направление движения на прямой.","reduce":"Сократи обе части отношения.","perimeter":"Нужна площадь, а не длина границы.","product":"Проверь число равных групп."},
+    "open": [
+      "Давай разберём это по шагам.",
+      "Попробуем другой подход.",
+      "Начнём с того, что уже известно."
+    ],
+    "ask": [
+      "Какой шаг ты попробуешь теперь?",
+      "Как можно проверить свою догадку?",
+      "Что ты замечаешь?"
+    ],
+    "uncertain": "Я не могу это надёжно проверить. Вернёмся к задаче.",
+    "visual": "Посмотри на модель и попробуй предсказать, что изменится.",
+    "hint": "С чего можно начать?",
+    "evidence": "Самостоятельных решений среди последних попыток",
+    "next": "Следующий шаг",
+    "practice": "В тренировке можно попробовать похожую задачу.",
+    "mistake": "Сравни свой ход с проверенными шагами.",
+    "solution": "Проверенное решение",
+    "out": "из"
+  },
+  "en": {
+    "checks":{"carry":"Check the carried ten.","borrow":"Check how you regrouped a ten.","priority":"Multiply first.","denominator":"Find a common denominator.","sign":"Check the direction on the number line.","reduce":"Simplify both parts of the ratio.","perimeter":"Find the area inside the boundary.","product":"Check the number of equal groups."},
+    "open": [
+      "Let’s take this one step at a time.",
+      "Let’s try a different approach.",
+      "Start with what you already know."
+    ],
+    "ask": [
+      "What would you try next?",
+      "How could you check your idea?",
+      "What do you notice?"
+    ],
+    "uncertain": "I can’t verify that reliably. Let’s return to the problem.",
+    "visual": "Look at the model and predict what will change.",
+    "hint": "Where could you start?",
+    "evidence": "Independent solutions in your recent attempts",
+    "next": "Next step",
+    "practice": "Try a similar problem in Training.",
+    "mistake": "Compare your approach with the verified steps.",
+    "solution": "Checked solution",
+    "out": "of"
+  },
+  "de": {
+    "checks":{"carry":"Prüfe den Übertrag.","borrow":"Prüfe den Zehnertausch.","priority":"Multipliziere zuerst.","denominator":"Finde einen gemeinsamen Nenner.","sign":"Prüfe die Richtung auf der Zahlengeraden.","reduce":"Kürze beide Teile des Verhältnisses.","perimeter":"Gesucht ist die Fläche im Inneren.","product":"Prüfe die Anzahl gleich großer Gruppen."},
+    "open": [
+      "Gehen wir Schritt für Schritt vor.",
+      "Versuchen wir einen anderen Weg.",
+      "Beginne mit dem, was du schon weißt."
+    ],
+    "ask": [
+      "Was würdest du als Nächstes versuchen?",
+      "Wie könntest du deine Idee prüfen?",
+      "Was fällt dir auf?"
+    ],
+    "uncertain": "Das kann ich nicht zuverlässig prüfen. Bleiben wir bei der Aufgabe.",
+    "visual": "Schau dir das Modell an. Was wird sich wohl ändern?",
+    "hint": "Womit könntest du anfangen?",
+    "evidence": "Selbstständige Lösungen bei den letzten Versuchen",
+    "next": "Nächster Schritt",
+    "practice": "Unter „Üben“ kannst du eine ähnliche Aufgabe ausprobieren.",
+    "mistake": "Vergleiche deinen Weg mit den geprüften Schritten.",
+    "solution": "Geprüfte Lösung",
+    "out": "von"
+  }
+}

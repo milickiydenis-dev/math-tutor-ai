@@ -1,0 +1,15 @@
+.lesson {gap:16px;padding:clamp(18px,3vw,34px)}
+.lesson .durations,.lesson .feedback,.lesson-summary div,.lesson .school-priority {display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.lesson .durations button,.lesson .feedback button {padding:10px 14px;font-size:14px}
+.lesson .durations button {flex:1;justify-content:center;white-space:nowrap}
+.lesson .durations [aria-pressed=true],.lesson .feedback [aria-pressed=true] {color:white;background:#6648dd}
+.lesson .school-priority input {width:19px;height:19px;accent-color:var(--violet)}
+.lesson ol {margin:0;padding:0;list-style:none}
+.lesson li {display:grid;grid-template-columns:1fr 1.4fr 1fr;gap:8px;padding:10px 0;border-bottom:1px solid #eef0f7;align-items:center;font-size:14px}
+.lesson li small {text-align:right}
+.lesson-goal,.lesson-summary {border-radius:16px;background:#f1eeff;color:#45368a;padding:16px;line-height:1.55}
+.lesson-summary {background:#e8f8f2;color:#19574b}
+.lesson-summary div {margin:10px 0;font-size:14px}
+.lesson-summary p {font-size:14px}
+@media(max-width:600px){.lesson li {grid-template-columns:1fr 1fr}.lesson li small {grid-column:1/-1;text-align:left}}
+

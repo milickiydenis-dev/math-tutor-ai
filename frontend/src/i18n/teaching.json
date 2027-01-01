@@ -1,0 +1,314 @@
+{
+  "en": {
+    "add": {
+      "concept": "Add ones to ones and tens to tens. Ten ones make a new ten.",
+      "misconception": "Forgetting to carry a ten",
+      "question": "How many ones can you exchange for a ten?",
+      "hints": [
+        "Start with the ones.",
+        "Write the remaining ones and carry the ten."
+      ],
+      "explanation": "8 + 7 = 15, so the three tens gain another ten.",
+      "alternative": "Trade ten single coins for one coin worth ten."
+    },
+    "subtract": {
+      "concept": "Trade one hundred for ten tens, then one ten for ten ones.",
+      "misconception": "Forgetting to reduce the larger place",
+      "question": "How can you get ones if there are no tens?",
+      "hints": [
+        "Trade one hundred.",
+        "Keep nine tens and ten ones."
+      ],
+      "explanation": "200 = 100 + 90 + 10. Take away 30 and 6 to leave 100 + 60 + 4.",
+      "alternative": "Count back from 200 in two jumps, first 30 and then 6."
+    },
+    "pattern": {
+      "concept": "In a sequence with a constant step, the difference between neighbors stays the same.",
+      "misconception": "Repeating the last term",
+      "question": "What step takes the first number to the second?",
+      "hints": [
+        "Subtract the first number from the second.",
+        "Check the step and add it to the last number."
+      ],
+      "explanation": "5, 8, 11 grows by 3. The next number is 14.",
+      "alternative": "Draw equal jumps on a number line. Start each jump where the last one ended."
+    },
+    "cases": {
+      "concept": "Each color goes with every shape, so each color has a full set of shapes.",
+      "misconception": "Adding the numbers of choices instead of multiplying",
+      "question": "How many pairs can one color make?",
+      "hints": [
+        "Pick one color.",
+        "Repeat the set for every color."
+      ],
+      "explanation": "Three colors with four shapes each make three rows of four pairs.",
+      "alternative": "Draw a table with colors as rows and shapes as columns. Each cell represents a pair."
+    },
+    "infer": {
+      "concept": "Link the outer items of a strict comparison through a shared middle item.",
+      "misconception": "Reversing the comparison",
+      "question": "Which letter occurs in both clues?",
+      "hints": [
+        "Find the shared link.",
+        "Write both comparisons in the same direction."
+      ],
+      "explanation": "If A is taller than B and B is taller than C, A is taller than C.",
+      "alternative": "Put the names on steps. Each clue tells you who stands higher."
+    },
+    "turn": {
+      "concept": "A quarter turn about the origin swaps the coordinates and changes one sign.",
+      "misconception": "Turning in the wrong direction",
+      "question": "Where does an arrow pointing right go after a clockwise quarter turn?",
+      "hints": [
+        "Check the direction.",
+        "Clockwise, (x, y) becomes (y, −x)."
+      ],
+      "explanation": "Three steps up become three right. Two steps right become two down.",
+      "alternative": "Turn a transparent sheet around zero while keeping the axes still."
+    },
+    "optimize": {
+      "concept": "Compare total costs. A cheap first step can lead to an expensive finish.",
+      "misconception": "Choosing by the first cost alone",
+      "question": "How much does each route cost in total?",
+      "hints": [
+        "Add each route separately.",
+        "Find the smallest total."
+      ],
+      "explanation": "The first route costs 10, the second 7. The second costs less.",
+      "alternative": "Imagine two shopping baskets and compare the totals on the receipts."
+    },
+    "check": {
+      "concept": "Estimate a purchase by rounding one price and multiplying by the quantity.",
+      "misconception": "Rounding the total instead of one price",
+      "question": "Which two multiples of ten surround the price?",
+      "hints": [
+        "Find the nearest ten.",
+        "Multiply the rounded price by the quantity."
+      ],
+      "explanation": "Round 28 to 30. Four books cost about 120.",
+      "alternative": "Place the price between two tens on a number line and pick the closer one."
+    },
+    "multiply": {
+      "concept": "Split the second factor into tens and ones. Both parts have the same number of rows.",
+      "misconception": "Forgetting the place shift",
+      "question": "Which two rectangles result from cutting after column ten?",
+      "hints": [
+        "Group the columns.",
+        "Add the areas."
+      ],
+      "explanation": "12 × 10 = 120 and 12 × 3 = 36. Together they make 156.",
+      "alternative": "Picture 13 packs of 12. Count ten packs first."
+    },
+    "divide": {
+      "concept": "Equal sharing gives every group the same amount.",
+      "misconception": "Mixing up the number and size of groups",
+      "question": "How many rows represent four groups?",
+      "hints": [
+        "Give one item to each row.",
+        "Check by multiplying."
+      ],
+      "explanation": "Four rows of six make 24 because 4 × 6 = 24.",
+      "alternative": "Subtract four at a time and count complete rounds."
+    },
+    "fracsum": {
+      "concept": "Before adding fractions, make the parts the same size.",
+      "misconception": "Adding denominators",
+      "question": "How many sixths make a third?",
+      "hints": [
+        "Halve each third.",
+        "Add the counts of sixths."
+      ],
+      "explanation": "Two thirds equal four sixths. Add one sixth to get five sixths.",
+      "alternative": "Compare two equal strips divided into thirds and sixths."
+    },
+    "signedsum": {
+      "concept": "Subtracting a negative number means adding its opposite.",
+      "misconception": "Moving left when subtracting a negative",
+      "question": "Which way does adding a positive number take you?",
+      "hints": [
+        "Start at the first number.",
+        "Move seven steps right."
+      ],
+      "explanation": "Four steps right reach zero. Three more reach three.",
+      "alternative": "Imagine owing four coins and receiving seven."
+    },
+    "linear": {
+      "concept": "Apply the same reversible operation to both sides to keep an equation balanced.",
+      "misconception": "Changing only one side",
+      "question": "What should you remove from both sides first?",
+      "hints": [
+        "Subtract the constant.",
+        "Divide both sides by the coefficient of x."
+      ],
+      "explanation": "For 3x + 2 = 14, we get 3x = 12. So x = 4.",
+      "alternative": "Imagine three equal bags and two loose items. Remove two items from each side."
+    },
+    "area": {
+      "concept": "A rectangle’s area counts the unit squares inside it.",
+      "misconception": "Finding perimeter instead of area",
+      "question": "How many squares are in each row?",
+      "hints": [
+        "Count the rows.",
+        "Multiply the row count by the row length."
+      ],
+      "explanation": "Five rows of eight squares make forty square units.",
+      "alternative": "Split the rectangle into two parts four columns wide and add their areas."
+    }
+  },
+  "de": {
+    "add": {
+      "concept": "Addiere Einer zu Einern und Zehner zu Zehnern. Zehn Einer ergeben einen Zehner.",
+      "misconception": "Den Übertrag vergessen",
+      "question": "Wie viele Einer ergeben einen Zehner?",
+      "hints": [
+        "Beginne mit den Einern.",
+        "Schreibe die übrigen Einer auf und übertrage den Zehner."
+      ],
+      "explanation": "8 + 7 = 15. Zu den drei Zehnern kommt ein Zehner hinzu.",
+      "alternative": "Tausche zehn einzelne Münzen gegen eine Zehnermünze."
+    },
+    "subtract": {
+      "concept": "Tausche einen Hunderter in zehn Zehner und einen Zehner in zehn Einer.",
+      "misconception": "Die größere Stelle beim Tauschen nicht verringern",
+      "question": "Woher kommen die Einer, wenn die Zehnerstelle null ist?",
+      "hints": [
+        "Tausche einen Hunderter.",
+        "Behalte neun Zehner und zehn Einer."
+      ],
+      "explanation": "200 = 100 + 90 + 10. Nach Abzug von 30 und 6 bleiben 100 + 60 + 4.",
+      "alternative": "Gehe von 200 erst 30, dann 6 Schritte zurück."
+    },
+    "pattern": {
+      "concept": "Bei gleicher Schrittweite bleibt die Differenz benachbarter Zahlen gleich.",
+      "misconception": "Die letzte Zahl wiederholen",
+      "question": "Welcher Schritt führt von der ersten zur zweiten Zahl?",
+      "hints": [
+        "Ziehe die erste Zahl von der zweiten ab.",
+        "Prüfe den Schritt und addiere ihn zur letzten Zahl."
+      ],
+      "explanation": "5, 8, 11 wächst jeweils um 3. Danach kommt 14.",
+      "alternative": "Zeichne gleich große Sprünge auf dem Zahlenstrahl. Jeder beginnt am Ende des vorigen."
+    },
+    "cases": {
+      "concept": "Jede Farbe passt zu jeder Form. Für jede Farbe gibt es also alle Formen.",
+      "misconception": "Anzahlen addieren statt multiplizieren",
+      "question": "Wie viele Paare gibt es für eine Farbe?",
+      "hints": [
+        "Wähle eine Farbe.",
+        "Wiederhole die Auswahl für jede Farbe."
+      ],
+      "explanation": "Drei Farben mit je vier Formen ergeben drei Reihen mit je vier Paaren.",
+      "alternative": "Zeichne eine Tabelle mit Farben in den Zeilen und Formen in den Spalten. Jedes Feld ist ein Paar."
+    },
+    "infer": {
+      "concept": "Verbinde die äußeren Glieder eines Größenvergleichs über das gemeinsame Mittelglied.",
+      "misconception": "Die Vergleichsrichtung vertauschen",
+      "question": "Welcher Buchstabe kommt in beiden Bedingungen vor?",
+      "hints": [
+        "Finde das gemeinsame Glied.",
+        "Schreibe die Vergleiche in derselben Richtung."
+      ],
+      "explanation": "Ist A größer als B und B größer als C, dann ist A größer als C.",
+      "alternative": "Ordne Namen auf Treppenstufen an. Jeder Hinweis zeigt, wer höher steht."
+    },
+    "turn": {
+      "concept": "Bei einer Vierteldrehung um den Ursprung tauschen die Koordinaten die Plätze und ein Vorzeichen wechselt.",
+      "misconception": "In die falsche Richtung drehen",
+      "question": "Wohin zeigt ein Pfeil nach rechts nach einer Vierteldrehung im Uhrzeigersinn?",
+      "hints": [
+        "Prüfe die Richtung.",
+        "Im Uhrzeigersinn wird (x, y) zu (y, −x)."
+      ],
+      "explanation": "Drei Schritte nach oben werden drei nach rechts. Zwei nach rechts werden zwei nach unten.",
+      "alternative": "Drehe eine durchsichtige Folie um null und halte die Achsen fest."
+    },
+    "optimize": {
+      "concept": "Vergleiche die Gesamtkosten. Ein günstiger Start kann teuer enden.",
+      "misconception": "Nur den ersten Preis vergleichen",
+      "question": "Wie viel kostet jeder Weg insgesamt?",
+      "hints": [
+        "Addiere die Kosten pro Weg.",
+        "Suche die kleinste Summe."
+      ],
+      "explanation": "Der erste Weg kostet 10, der zweite 7. Der zweite ist günstiger.",
+      "alternative": "Vergleiche zwei Einkaufskörbe anhand der Summen auf den Kassenbons."
+    },
+    "check": {
+      "concept": "Runde für den Überschlag den Einzelpreis und multipliziere mit der Anzahl.",
+      "misconception": "Den Gesamtpreis statt des Einzelpreises runden",
+      "question": "Zwischen welchen Zehnern liegt der Preis?",
+      "hints": [
+        "Suche den nächsten Zehner.",
+        "Multipliziere den gerundeten Preis mit der Anzahl."
+      ],
+      "explanation": "Runde 28 auf 30. Vier Bücher kosten ungefähr 120.",
+      "alternative": "Markiere den Preis zwischen zwei Zehnern und wähle den näheren."
+    },
+    "multiply": {
+      "concept": "Zerlege den zweiten Faktor in Zehner und Einer. Beide Teile haben gleich viele Reihen.",
+      "misconception": "Den Stellenwechsel vergessen",
+      "question": "Welche Rechtecke entstehen nach der zehnten Spalte?",
+      "hints": [
+        "Gruppiere die Spalten.",
+        "Addiere die Flächen."
+      ],
+      "explanation": "12 × 10 = 120 und 12 × 3 = 36. Zusammen sind das 156.",
+      "alternative": "Stelle dir 13 Packungen zu je 12 vor. Zähle zuerst zehn Packungen."
+    },
+    "divide": {
+      "concept": "Beim gerechten Teilen bekommt jede Gruppe gleich viel.",
+      "misconception": "Gruppenzahl und Gruppengröße verwechseln",
+      "question": "Wie viele Reihen stehen für vier Gruppen?",
+      "hints": [
+        "Lege in jede Reihe einen Gegenstand.",
+        "Prüfe durch Multiplikation."
+      ],
+      "explanation": "Vier Reihen mit je sechs ergeben 24, denn 4 × 6 = 24.",
+      "alternative": "Ziehe jeweils vier ab und zähle vollständige Runden."
+    },
+    "fracsum": {
+      "concept": "Bringe die Bruchteile vor dem Addieren auf dieselbe Größe.",
+      "misconception": "Die Nenner addieren",
+      "question": "Wie viele Sechstel sind ein Drittel?",
+      "hints": [
+        "Halbiere jedes Drittel.",
+        "Zähle die Sechstel zusammen."
+      ],
+      "explanation": "Zwei Drittel sind vier Sechstel. Mit einem weiteren Sechstel sind es fünf Sechstel.",
+      "alternative": "Vergleiche zwei gleich lange Streifen mit Dritteln und Sechsteln."
+    },
+    "signedsum": {
+      "concept": "Eine negative Zahl abzuziehen bedeutet, ihre Gegenzahl zu addieren.",
+      "misconception": "Bei der Subtraktion einer negativen Zahl nach links gehen",
+      "question": "Wohin führt die Addition einer positiven Zahl?",
+      "hints": [
+        "Beginne bei der ersten Zahl.",
+        "Gehe sieben Schritte nach rechts."
+      ],
+      "explanation": "Vier Schritte nach rechts führen zur Null, drei weitere zur Drei.",
+      "alternative": "Stell dir vor, du schuldest vier Münzen und bekommst sieben."
+    },
+    "linear": {
+      "concept": "Dieselbe umkehrbare Rechenoperation auf beiden Seiten erhält die Gleichheit.",
+      "misconception": "Nur eine Seite ändern",
+      "question": "Was entfernst du zuerst auf beiden Seiten?",
+      "hints": [
+        "Ziehe die Konstante ab.",
+        "Teile beide Seiten durch den Faktor vor x."
+      ],
+      "explanation": "Aus 3x + 2 = 14 folgt 3x = 12. Damit ist x = 4.",
+      "alternative": "Denke an drei gleiche Beutel und zwei einzelne Dinge. Entferne auf beiden Seiten je zwei Dinge."
+    },
+    "area": {
+      "concept": "Die Fläche eines Rechtecks zählt die Einheitsquadrate darin.",
+      "misconception": "Umfang statt Fläche berechnen",
+      "question": "Wie viele Kästchen hat jede Reihe?",
+      "hints": [
+        "Zähle die Reihen.",
+        "Multipliziere die Anzahl der Reihen mit ihrer Länge."
+      ],
+      "explanation": "Fünf Reihen mit je acht Quadraten ergeben vierzig Flächeneinheiten.",
+      "alternative": "Teile das Rechteck in zwei Teile mit je vier Spalten und addiere die Flächen."
+    }
+  }
+}

@@ -1,0 +1,34 @@
+.tutor-layout {display:grid;gap:22px;align-items:start}
+.tutor-layout-open {grid-template-columns:minmax(265px, .75fr) minmax(0, 1.65fr)}
+.tutor-workspace {min-width:0}
+.tutor-shell {border:1px solid #e4e6f4;border-radius:22px;padding:18px;background:#fff;display:grid;gap:12px;min-width:0}
+.tutor-layout-open .tutor-shell {position:sticky;top:16px;max-height:calc(100dvh - 32px);overflow:auto}
+.tutor-shell h2 {display:flex;align-items:center;gap:8px;font-size:1.04rem;color:#44338a}
+.tutor-shell p {line-height:1.55}
+.tutor-shell p[role="status"]:empty {display:none}
+.tutor-shell-actions {display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+.tutor-shell-actions label {display:flex;align-items:center;gap:4px;font-size:.86rem}
+.tutor-shell button {display:inline-flex;align-items:center;justify-content:center;gap:5px;border:1px solid #e0dcf4;border-radius:10px;padding:7px 10px;background:#faf9ff;color:#413179;font:inherit;cursor:pointer}
+.tutor-shell button:disabled {opacity:.55;cursor:default}
+.tutor-shell button.button {background:var(--violet);color:#fff;border-color:transparent}
+.tutor-shell form {display:flex;gap:6px;align-items:end}
+.tutor-shell textarea {resize:vertical;min-width:0;width:100%;font:inherit;border:1px solid #dcd7f1;border-radius:12px;padding:8px}
+.tutor-transcript {display:grid;gap:10px;overflow:auto;max-height:min(28vh,295px);overscroll-behavior:contain}
+.tutor-transcript:empty {display:none}
+.tutor-transcript p {padding:8px 10px;border-radius:11px;background:#f5f2ff;overflow-wrap:anywhere}
+.tutor-transcript p.tutor-learner {background:#eaf6f3;margin-bottom:5px}
+.tutor-transcript small {display:block;margin:4px 8px;color:#625b7c}
+.tutor-goal {color:#454368;font-size:.9rem}
+.tutor-shell .voice {padding:8px}
+.tutor-shell summary {cursor:pointer;font-weight:650}
+.tutor-shell .speech {min-width:0}
+.learner-profiles {display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}
+.learner-profiles strong {display:flex;align-items:center;gap:8px}
+.learner-profiles dialog form,.learner-profiles dialog label {display:grid;gap:8px;margin-block:8px}
+.learner-profiles dialog button,.learner-profiles dialog input,.learner-profiles dialog select {font:inherit}
+.build-identity {display:block;margin-top:12px}
+@media (max-width:1450px) {.tutor-layout-open .workspace {grid-template-columns:minmax(0,1fr)}}
+@media (max-width:1050px) {
+  .tutor-layout-open {grid-template-columns:minmax(0,1fr)}
+  .tutor-layout-open .tutor-shell {position:static;max-height:none}
+}

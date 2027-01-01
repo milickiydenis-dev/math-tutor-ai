@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 260" fill="none">
+  <title>Geometric construction on a coordinate grid</title>
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M20 0H0V20" stroke="#dedcf9"/>
+    </pattern>
+  </defs>
+  <rect x="34" y="24" width="382" height="212" rx="28" fill="#f3f1ff"/>
+  <rect x="54" y="44" width="342" height="172" rx="12" fill="url(#grid)"/>
+  <path d="M74 194H376M105 207V53" stroke="#aaa3d9" stroke-width="2"/>
+  <path d="M125 176 242 63 342 176Z" fill="#d0c8ff" fill-opacity=".72" stroke="#6150cf" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M242 63V176" stroke="#6150cf" stroke-width="2" stroke-dasharray="6 6"/>
+  <circle cx="125" cy="176" r="7" fill="#6a56dc"/>
+  <circle cx="242" cy="63" r="8" fill="#ef986a"/>
+  <circle cx="342" cy="176" r="7" fill="#6a56dc"/>
+  <path d="M262 176v-17h-20" stroke="#6150cf" stroke-width="2"/>
+  <circle cx="326" cy="88" r="18" fill="#91dcc7"/>
+</svg>

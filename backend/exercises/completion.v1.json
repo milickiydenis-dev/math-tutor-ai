@@ -1,0 +1,1060 @@
+{
+  "families": {
+    "compare": {
+      "type": "choice",
+      "strategy": "diagram",
+      "en": [
+        "{a} ? {b}",
+        "Count up from the left number.",
+        "The number farther to the right is greater.",
+        "The signs compare the value of the number on their left with the one on their right.",
+        "Reading the sign backwards reverses the statement.",
+        "Pair up two groups of counters and compare leftovers.",
+        "How would swapping sides change the sign?",
+        "Compare the scores of two teams."
+      ],
+      "ru": [
+        "{a} ? {b}",
+        "Начни считать от левого числа.",
+        "Число правее больше.",
+        "Знак показывает отношение левого числа к правому.",
+        "Если прочитать знак наоборот, смысл изменится.",
+        "Соедини жетоны из двух групп попарно и сравни остатки.",
+        "Как изменится знак, если поменять числа местами?",
+        "Сравни очки двух команд."
+      ],
+      "de": [
+        "{a} ? {b}",
+        "Zähle von der linken Zahl aus weiter.",
+        "Die weiter rechts liegende Zahl ist größer.",
+        "Das Zeichen vergleicht den Wert links mit dem Wert rechts.",
+        "Rückwärts gelesen kehrt sich die Aussage um.",
+        "Bilde Paare zwischen zwei Gruppen und vergleiche die Reste.",
+        "Wie ändert sich das Zeichen beim Vertauschen der Seiten?",
+        "Vergleiche die Punkte zweier Mannschaften."
+      ]
+    },
+    "tens": {
+      "type": "integer",
+      "strategy": "diagram",
+      "en": [
+        "A box holds {a} counters. Add {b} complete packs of ten. How many complete tens are there now?",
+        "Separate the original tens from the ones.",
+        "Add the number of new packs to the number of original tens.",
+        "A ten is a group of ten ones.",
+        "Leftover ones are not a complete ten.",
+        "Draw a bundle for each ten and dots for the loose ones.",
+        "How many loose ones would make one extra ten?",
+        "Count packs and loose items in a shop."
+      ],
+      "ru": [
+        "В коробке {a} фишек. Добавь {b} полных пачек по десять. Сколько теперь полных десятков?",
+        "Отдели десятки от единиц.",
+        "Прибавь новые пачки к исходным десяткам.",
+        "Десяток состоит из десяти единиц.",
+        "Отдельные единицы не образуют полного десятка.",
+        "Нарисуй связки и отдельные точки.",
+        "Сколько единиц нужно добавить для ещё одного десятка?",
+        "Посчитай полные упаковки и отдельные предметы."
+      ],
+      "de": [
+        "Eine Schachtel enthält {a} Plättchen. Lege {b} volle Zehnerpackungen dazu. Wie viele volle Zehner sind es jetzt?",
+        "Trenne die ursprünglichen Zehner von den Einern.",
+        "Addiere die neuen Packungen zu den ursprünglichen Zehnern.",
+        "Ein Zehner besteht aus zehn Einern.",
+        "Übrige Einer bilden keinen vollen Zehner.",
+        "Zeichne Bündel und einzelne Punkte.",
+        "Wie viele Einer fehlen zu einem weiteren Zehner?",
+        "Zähle Packungen und einzelne Gegenstände im Laden."
+      ]
+    },
+    "place": {
+      "type": "choice",
+      "strategy": "diagram",
+      "en": [
+        "Compare the counters {a} and {b}. Choose the sign.",
+        "Align the ones digits.",
+        "Read from the left to the first different place.",
+        "A zero holds a place even when that place contributes nothing.",
+        "Dropping a zero in the middle changes other place values.",
+        "Expand each number as a sum of place values.",
+        "Could changing a digit to the right reverse this comparison?",
+        "Read large odometer readings."
+      ],
+      "ru": [
+        "Сравни показания {a} и {b}. Выбери знак.",
+        "Совмести разряды единиц.",
+        "Читай слева до первой различающейся цифры.",
+        "Ноль сохраняет позицию разряда, даже если его вклад равен нулю.",
+        "Пропуск нуля внутри числа меняет значения других цифр.",
+        "Разложи числа на разрядные слагаемые.",
+        "Может ли изменение цифры справа изменить сравнение?",
+        "Сравни большие показания счётчика."
+      ],
+      "de": [
+        "Vergleiche die Zählerstände {a} und {b}. Wähle das Zeichen.",
+        "Richte die Einerstellen aus.",
+        "Lies von links bis zur ersten verschiedenen Stelle.",
+        "Eine Null hält die Stelle frei, auch wenn sie nichts zum Wert beiträgt.",
+        "Eine ausgelassene Null in der Mitte verschiebt Stellenwerte.",
+        "Zerlege die Zahlen in Stellenwerte.",
+        "Kann eine Änderung weiter rechts den Vergleich umkehren?",
+        "Lies große Kilometerstände."
+      ]
+    },
+    "groups": {
+      "type": "choice",
+      "strategy": "split",
+      "en": [
+        "Write {a} as number of groups × size of one group.",
+        "Identify the repeated number.",
+        "Count how many times it appears.",
+        "Equal groups can be written as multiplication.",
+        "Adding the group count to its size does not count all items.",
+        "Draw one row per group.",
+        "What changes if you rearrange the same total into different groups?",
+        "Count items in identical trays."
+      ],
+      "ru": [
+        "Представь {a} в виде число групп × размер группы.",
+        "Найди повторяющееся число.",
+        "Сосчитай, сколько раз оно встречается.",
+        "Сумму одинаковых слагаемых можно заменить произведением.",
+        "Сумма числа групп и их размера не даёт общее количество.",
+        "Нарисуй по одному ряду для каждой группы.",
+        "Что изменится при другом разбиении того же количества?",
+        "Посчитай предметы в одинаковых лотках."
+      ],
+      "de": [
+        "Schreibe {a} als Anzahl der Gruppen × Größe einer Gruppe.",
+        "Finde die wiederholte Zahl.",
+        "Zähle, wie oft sie vorkommt.",
+        "Gleiche Gruppen kann man als Multiplikation schreiben.",
+        "Gruppenanzahl plus Gruppengröße ergibt nicht die Gesamtmenge.",
+        "Zeichne eine Reihe pro Gruppe.",
+        "Was ändert sich bei einer anderen Gruppierung derselben Menge?",
+        "Zähle Gegenstände in gleichen Schalen."
+      ]
+    },
+    "table": {
+      "type": "integer",
+      "strategy": "split",
+      "en": [
+        "{a} × {b} = ?",
+        "Think of equal groups.",
+        "Split a difficult factor into smaller factors added together.",
+        "Multiplication counts equal groups.",
+        "Multiplying by zero gives zero. Multiplying by one keeps the number.",
+        "Turn the array to swap the factors.",
+        "How can a known product help you find a neighbouring product?",
+        "Count seats in equal rows."
+      ],
+      "ru": [
+        "{a} × {b} = ?",
+        "Представь равные группы.",
+        "Разбей трудный множитель на сумму меньших чисел.",
+        "Умножение считает предметы в равных группах.",
+        "При умножении на ноль получается ноль, а при умножении на единицу число не меняется.",
+        "Поверни прямоугольную раскладку, чтобы поменять множители местами.",
+        "Как известное произведение помогает найти соседнее?",
+        "Посчитай места в одинаковых рядах."
+      ],
+      "de": [
+        "{a} × {b} = ?",
+        "Denke an gleich große Gruppen.",
+        "Zerlege einen schwierigen Faktor in eine Summe kleinerer Zahlen.",
+        "Multiplikation zählt gleich große Gruppen.",
+        "Mal null ergibt null. Mal eins bleibt die Zahl gleich.",
+        "Drehe die Anordnung und tausche die Faktoren.",
+        "Wie hilft ein bekanntes Produkt beim nächsten Produkt?",
+        "Zähle Sitze in gleich langen Reihen."
+      ]
+    },
+    "parts": {
+      "type": "fraction",
+      "strategy": "diagram",
+      "en": [
+        "What fraction of the bar is shaded?",
+        "Count equal pieces in the whole bar.",
+        "Put the shaded count over the total count.",
+        "The denominator counts equal parts of the whole.",
+        "Count all equal pieces for the denominator, including the shaded ones.",
+        "Imagine folding a strip into equal pieces.",
+        "Would a wider bar change its fraction if the same share is shaded?",
+        "Share a flatbread into equal portions."
+      ],
+      "ru": [
+        "Какая часть полоски закрашена? Запиши дробь.",
+        "Сосчитай равные части всей полоски.",
+        "Запиши число закрашенных частей над общим числом частей.",
+        "Знаменатель считает равные части целого.",
+        "В знаменатель входят и закрашенные, и незакрашенные части.",
+        "Представь полоску, сложенную на равные части.",
+        "Изменится ли дробь у более широкой полоски при той же закрашенной доле?",
+        "Раздели лепёшку на равные доли."
+      ],
+      "de": [
+        "Welcher Bruchteil des Streifens ist markiert?",
+        "Zähle die gleich großen Teile des ganzen Streifens.",
+        "Schreibe die markierte Anzahl über die Gesamtanzahl.",
+        "Der Nenner zählt die gleich großen Teile des Ganzen.",
+        "Zum Nenner gehören auch die markierten Teile.",
+        "Stell dir einen gleichmäßig gefalteten Streifen vor.",
+        "Ändert ein breiterer Streifen bei gleichem Anteil den Bruch?",
+        "Teile ein Fladenbrot in gleich große Stücke."
+      ]
+    },
+    "fractional": {
+      "type": "fraction",
+      "strategy": "diagram",
+      "en": [
+        "Read the fraction at the marked point between zero and one.",
+        "Count intervals between zero and one.",
+        "Count steps from zero to the marked point.",
+        "Equal intervals partition one unit on the number line.",
+        "Count the gaps between marks, not the marks themselves.",
+        "Relate the marked distance to an equally divided fraction bar.",
+        "Where would the same fraction appear if you doubled the number of intervals?",
+        "Mark a share of a kilometre on a route."
+      ],
+      "ru": [
+        "Запиши дробь в отмеченной точке между нулём и единицей.",
+        "Сосчитай промежутки между нулём и единицей.",
+        "Сосчитай шаги от нуля до точки.",
+        "Равные промежутки делят единицу на числовой прямой.",
+        "Считай промежутки между отметками, а не сами отметки.",
+        "Сравни расстояние с частью полоски, разделённой поровну.",
+        "Где окажется та же дробь, если удвоить число промежутков?",
+        "Отметь долю километра на маршруте."
+      ],
+      "de": [
+        "Lies den Bruch am markierten Punkt zwischen null und eins ab.",
+        "Zähle die Abschnitte zwischen null und eins.",
+        "Zähle die Schritte von null bis zum Punkt.",
+        "Gleich lange Abschnitte teilen eine Einheit auf dem Zahlenstrahl.",
+        "Zähle die Abstände zwischen den Markierungen.",
+        "Vergleiche die Strecke mit einem gleichmäßig geteilten Bruchstreifen.",
+        "Wo liegt derselbe Bruch bei doppelt so vielen Abschnitten?",
+        "Markiere einen Teil eines Kilometers auf einer Strecke."
+      ]
+    },
+    "line": {
+      "type": "choice",
+      "strategy": "diagram",
+      "en": [
+        "Locate {a} and {b} on the number line. Which sign belongs between them?",
+        "Find zero first.",
+        "The value farther right is greater.",
+        "Integers increase to the right on a standard number line.",
+        "A greater distance from zero does not always mean a greater number.",
+        "Compare temperatures using the warmer reading.",
+        "Does adding the same amount to both numbers change their order?",
+        "Compare below-zero temperatures."
+      ],
+      "ru": [
+        "Найди {a} и {b} на числовой прямой. Какой знак между ними?",
+        "Сначала найди ноль.",
+        "Число правее больше.",
+        "На числовой прямой числа возрастают вправо.",
+        "Большее расстояние от нуля не всегда означает большее число.",
+        "Сравни показания термометра.",
+        "Изменится ли порядок, если прибавить к обоим числам одно и то же?",
+        "Сравни отрицательные температуры."
+      ],
+      "de": [
+        "Finde {a} und {b} auf dem Zahlenstrahl. Welches Zeichen gehört dazwischen?",
+        "Suche zuerst null.",
+        "Die Zahl weiter rechts ist größer.",
+        "Ganze Zahlen werden auf dem Zahlenstrahl nach rechts größer.",
+        "Ein größerer Abstand zu null bedeutet nicht immer eine größere Zahl.",
+        "Vergleiche Temperaturen anhand des wärmeren Werts.",
+        "Ändert dieselbe Addition auf beiden Seiten die Reihenfolge?",
+        "Vergleiche Temperaturen unter null."
+      ]
+    },
+    "absolute": {
+      "type": "integer",
+      "strategy": "diagram",
+      "en": [
+        "Find the distance from {a} to zero.",
+        "Locate the point relative to zero.",
+        "Its distance is nonnegative. Its opposite lies equally far away on the other side.",
+        "Absolute value is distance from zero. Opposite numbers have equal absolute values.",
+        "Distance and the opposite number are different operations.",
+        "Reflect the point across zero and compare the distances.",
+        "When can the opposite number and the distance be the same?",
+        "Measure distance above or below sea level."
+      ],
+      "ru": [
+        "Найди расстояние от {a} до нуля.",
+        "Найди точку относительно нуля.",
+        "Расстояние неотрицательно. Противоположное число лежит на таком же расстоянии по другую сторону.",
+        "Модуль — расстояние от нуля. Модули противоположных чисел равны.",
+        "Расстояние и противоположное число — разные операции.",
+        "Отрази точку относительно нуля и сравни расстояния.",
+        "Когда противоположное число совпадает с расстоянием?",
+        "Измерь расстояние выше или ниже уровня моря."
+      ],
+      "de": [
+        "Bestimme den Abstand von {a} zu null.",
+        "Finde den Punkt relativ zu null.",
+        "Der Abstand ist nicht negativ. Die Gegenzahl liegt gleich weit auf der anderen Seite.",
+        "Der Betrag ist der Abstand zu null. Gegenzahlen haben denselben Betrag.",
+        "Abstand und Gegenzahl sind verschiedene Operationen.",
+        "Spiegle den Punkt an null und vergleiche die Abstände.",
+        "Wann stimmen Gegenzahl und Abstand überein?",
+        "Miss den Abstand über oder unter dem Meeresspiegel."
+      ],
+      "modes": {
+        "en": [
+          "Find the distance from {a} to zero.",
+          "Find the opposite of {a}.",
+          "Find the opposite of {a}."
+        ],
+        "ru": [
+          "Найди расстояние от {a} до нуля.",
+          "Найди число, противоположное {a}.",
+          "Найди число, противоположное {a}."
+        ],
+        "de": [
+          "Bestimme den Abstand von {a} zu null.",
+          "Bestimme die Gegenzahl von {a}.",
+          "Bestimme die Gegenzahl von {a}."
+        ]
+      }
+    },
+    "change": {
+      "type": "integer",
+      "strategy": "diagram",
+      "en": [
+        "A reading changes from {a} to {b}. Enter the signed percentage change without the percent sign.",
+        "Find the signed difference.",
+        "Divide by the starting value and multiply by a hundred.",
+        "Percentage change measures a change against its starting value.",
+        "Using the final value changes the reference.",
+        "Ask what one percent of the original represents.",
+        "Why does reversing the change usually give a different percentage?",
+        "Compare an original and a reduced price."
+      ],
+      "ru": [
+        "Показание изменилось с {a} до {b}. Введи изменение в процентах со знаком, без символа процента.",
+        "Найди разность со знаком.",
+        "Раздели на исходное значение и умножь на сто.",
+        "Процентное изменение отсчитывается от исходной величины.",
+        "Конечное значение задаёт другую базу.",
+        "Узнай, чему равен один процент исходной величины.",
+        "Почему обратное изменение обычно даёт другой процент?",
+        "Сравни начальную цену с ценой после скидки."
+      ],
+      "de": [
+        "Ein Wert ändert sich von {a} auf {b}. Gib die prozentuale Änderung mit Vorzeichen und ohne Prozentzeichen an.",
+        "Berechne die Differenz mit Vorzeichen.",
+        "Teile durch den Anfangswert und multipliziere mit hundert.",
+        "Eine prozentuale Änderung bezieht sich auf den Anfangswert.",
+        "Der Endwert ist eine andere Bezugsgröße.",
+        "Berechne ein Prozent des Ausgangswerts.",
+        "Warum ergibt die Umkehr meist einen anderen Prozentsatz?",
+        "Vergleiche den ursprünglichen und den reduzierten Preis."
+      ]
+    },
+    "missing": {
+      "type": "integer",
+      "strategy": "reverse",
+      "en": [
+        "Find the missing number in {equation}.",
+        "Locate the unknown in the equation.",
+        "Use addition and subtraction as inverse operations. Substitute to check.",
+        "Both sides of an equation represent equal values.",
+        "The missing starting value and the missing amount removed are different.",
+        "Draw a total bar split into two parts.",
+        "How do you know the original equation has only one answer?",
+        "Recover a missing payment from a total."
+      ],
+      "ru": [
+        "Найди пропущенное число в {equation}.",
+        "Определи место неизвестного.",
+        "Используй сложение и вычитание как обратные действия. Проверь подстановкой.",
+        "Обе части уравнения имеют одинаковое значение.",
+        "Пропущенное начальное число и пропущенное вычитаемое — разные величины.",
+        "Нарисуй целое как полоску из двух частей.",
+        "Почему у исходного уравнения только один ответ?",
+        "Восстанови пропущенный платёж по общей сумме."
+      ],
+      "de": [
+        "Finde die fehlende Zahl in {equation}.",
+        "Bestimme die Stelle der unbekannten Zahl.",
+        "Nutze Addition und Subtraktion als Umkehroperationen. Prüfe durch Einsetzen.",
+        "Beide Seiten der Gleichung haben denselben Wert.",
+        "Ein unbekannter Anfangswert unterscheidet sich von einem unbekannten Abzug.",
+        "Zeichne das Ganze als Balken aus zwei Teilen.",
+        "Warum hat die ursprüngliche Gleichung nur eine Lösung?",
+        "Ermittle eine fehlende Zahlung aus der Gesamtsumme."
+      ]
+    },
+    "length": {
+      "type": "integer",
+      "strategy": "diagram",
+      "en": [
+        "A segment starts at {a} cm and ends at {b} cm. Enter its length in decimetres as a number.",
+        "Subtract the start reading from the end reading.",
+        "Every ten centimetres make one decimetre.",
+        "Length is the distance between endpoints.",
+        "The end reading alone gives the wrong length when the start is not zero.",
+        "Slide the segment so its start sits at zero.",
+        "Would shifting both marks change the length?",
+        "Measure an object with a ruler whose zero edge is broken."
+      ],
+      "ru": [
+        "Отрезок начинается на отметке {a} см, а заканчивается на {b} см. Введи длину в дециметрах числом.",
+        "Вычти начальную отметку из конечной.",
+        "В одном дециметре десять сантиметров.",
+        "Длина — расстояние между концами отрезка.",
+        "Если начало не на нуле, конечная отметка не равна длине.",
+        "Сдвинь отрезок так, чтобы его начало оказалось на нуле.",
+        "Изменится ли длина при сдвиге обеих отметок?",
+        "Измерь предмет линейкой с отломанным началом."
+      ],
+      "de": [
+        "Eine Strecke beginnt bei {a} cm und endet bei {b} cm. Gib die Länge in Dezimetern als Zahl an.",
+        "Ziehe den Anfangswert vom Endwert ab.",
+        "Zehn Zentimeter ergeben einen Dezimeter.",
+        "Eine Länge ist der Abstand zwischen zwei Endpunkten.",
+        "Der Endwert allein stimmt nur bei einem Start bei null.",
+        "Verschiebe die Strecke so, dass sie bei null beginnt.",
+        "Ändert gemeinsames Verschieben ihre Länge?",
+        "Miss mit einem Lineal, dessen Nullkante abgebrochen ist."
+      ]
+    },
+    "angle": {
+      "type": "integer",
+      "strategy": "diagram",
+      "en": [
+        "Read the marked angle in degrees. Enter a number.",
+        "Start at the zero on the baseline ray.",
+        "Read the graduation where the other ray crosses the scale.",
+        "An angle measures opening, so longer rays leave the measure unchanged.",
+        "Starting at the wrong end gives the supplementary measure.",
+        "Compare the ray to a right angle before reading.",
+        "How could you detect a wrong scale reading using ninety degrees?",
+        "Measure how far a door is open."
+      ],
+      "ru": [
+        "Считай величину отмеченного угла в градусах. Введи число.",
+        "Начни с нуля на базовом луче.",
+        "Найди деление, где второй луч пересекает шкалу.",
+        "Величина угла описывает раскрытие и не зависит от длины лучей.",
+        "Если начать с другого конца, получится угол, дополняющий до развёрнутого.",
+        "Сначала сравни угол с прямым.",
+        "Как заметить ошибку чтения шкалы с помощью прямого угла?",
+        "Измерь угол открытой двери."
+      ],
+      "de": [
+        "Lies den markierten Winkel in Grad ab. Gib eine Zahl ein.",
+        "Beginne bei null am Grundstrahl.",
+        "Lies den Teilstrich ab, den der zweite Strahl schneidet.",
+        "Ein Winkel misst die Öffnung. Längere Strahlen ändern ihn nicht.",
+        "Vom falschen Ende liest du den Ergänzungswinkel ab.",
+        "Vergleiche zuerst mit einem rechten Winkel.",
+        "Wie hilft ein rechter Winkel, einen Ablesefehler zu erkennen?",
+        "Miss den Öffnungswinkel einer Tür."
+      ]
+    },
+    "story": {
+      "type": "choice",
+      "strategy": "diagram",
+      "en": [
+        "Use the known quantities {known}. Which expression answers the story?",
+        "Identify what the question asks for.",
+        "Connect the parts and the whole before choosing an operation.",
+        "Add two known parts to find a whole. Subtract a known part to find the remainder.",
+        "The largest number does not automatically tell you which operation to choose.",
+        "Draw a bar for the total and divide it into the two parts.",
+        "How could the same quantities make a different question?",
+        "Work out a missing share of a collection."
+      ],
+      "ru": [
+        "Используй известные числа {known}. Какое выражение отвечает на вопрос задачи?",
+        "Определи, что нужно найти.",
+        "Свяжи части с целым перед выбором действия.",
+        "Сложи две известные части для поиска целого. Вычти известную часть для поиска остатка.",
+        "Самое большое число не подсказывает действие само по себе.",
+        "Начерти полоску целого и раздели на две части.",
+        "Как составить другой вопрос с теми же величинами?",
+        "Найди неизвестную часть коллекции."
+      ],
+      "de": [
+        "Nutze die bekannten Größen {known}. Welcher Ausdruck beantwortet die Frage?",
+        "Finde heraus, was gesucht ist.",
+        "Verbinde die Teile mit dem Ganzen, bevor du eine Rechenart wählst.",
+        "Addiere zwei bekannte Teile zum Ganzen. Ziehe einen bekannten Teil ab, um den Rest zu finden.",
+        "Die größte Zahl bestimmt die Rechenart nicht automatisch.",
+        "Zeichne das Ganze als Balken und teile ihn in zwei Abschnitte.",
+        "Welche andere Frage passt zu denselben Größen?",
+        "Bestimme den fehlenden Teil einer Sammlung."
+      ],
+      "modes": {
+        "en": [
+          "There are {a} blue and {b} red books. Which expression gives the total?",
+          "There are {c} books. Of these, {a} are blue and the rest red. Which expression gives the red count?",
+          "A class donated {c} books. A shelf already holds the {a} blue ones. All the others are red. Which expression counts the books still to shelve?"
+        ],
+        "ru": [
+          "Есть {a} синих и {b} красных книг. Какое выражение даёт общее количество?",
+          "Есть {c} книг. Из них {a} синих, остальные красные. Какое выражение даёт число красных?",
+          "Класс подарил {c} книг. На полке уже стоят синие книги в количестве {a}. Остальные красные. Какое выражение даёт число книг, ещё не поставленных на полку?"
+        ],
+        "de": [
+          "Es gibt {a} blaue und {b} rote Bücher. Welcher Ausdruck ergibt die Gesamtanzahl?",
+          "Von {c} Büchern sind {a} blau und der Rest rot. Welcher Ausdruck ergibt die Anzahl roter Bücher?",
+          "Eine Klasse spendet {c} Bücher. Die {a} blauen stehen bereits im Regal. Alle übrigen sind rot. Welcher Ausdruck zählt die noch nicht eingeräumten Bücher?"
+        ]
+      }
+    },
+    "model": {
+      "type": "integer",
+      "strategy": "diagram",
+      "en": [
+        "A delivery costs {b} credits plus {a} credits per box. The total is {c} credits. How many boxes were delivered?",
+        "Let the unknown stand for the number of boxes.",
+        "Subtract the fixed charge before dividing the remaining cost.",
+        "A fixed charge and a per-unit cost describe different parts of a total.",
+        "Dividing the full total includes the fixed charge in the box count.",
+        "Use a table of totals and box counts, beginning with zero boxes.",
+        "What does the total at zero boxes tell you about the model?",
+        "Compare deliveries with different fees."
+      ],
+      "ru": [
+        "Доставка стоит {b} кредитов плюс {a} кредитов за коробку. Всего заплатили {c} кредитов. Сколько доставили коробок?",
+        "Обозначь неизвестным число коробок.",
+        "Вычти фиксированный сбор, затем раздели оставшуюся стоимость.",
+        "Фиксированный сбор и стоимость за единицу дают разные части общей суммы.",
+        "Если делить всю сумму, в расчёт попадёт фиксированный сбор.",
+        "Составь таблицу общей стоимости и числа коробок, начиная с нуля.",
+        "Что означает стоимость при нуле коробок?",
+        "Сравни условия доставки с разными сборами."
+      ],
+      "de": [
+        "Eine Lieferung kostet {b} Einheiten Grundgebühr plus {a} je Kiste. Insgesamt kostet sie {c}. Wie viele Kisten wurden geliefert?",
+        "Die Unbekannte steht für die Anzahl der Kisten.",
+        "Ziehe die Grundgebühr ab und teile den Rest.",
+        "Grundgebühr und Stückpreis sind verschiedene Teile der Gesamtkosten.",
+        "Wer die Gesamtsumme teilt, zählt die Grundgebühr zu den Kisten.",
+        "Erstelle eine Tabelle ab null Kisten.",
+        "Was bedeutet der Preis für null Kisten?",
+        "Vergleiche Lieferdienste mit unterschiedlichen Gebühren."
+      ]
+    },
+    "hypothesis": {
+      "type": "choice",
+      "strategy": "cases",
+      "en": [
+        "Rule A multiplies by {a}. Rule B also multiplies by {a}, then adds {b} only for inputs above {cutoff}. Which input distinguishes the rules?",
+        "Find where the rules behave differently.",
+        "Test an input beyond the threshold.",
+        "An experiment distinguishes hypotheses when their predictions differ.",
+        "Several matching examples cannot rule out a different rule elsewhere.",
+        "Compare the two output expressions by subtracting them.",
+        "What would change if the threshold moved?",
+        "Plan a test that distinguishes two pricing rules."
+      ],
+      "ru": [
+        "Правило A умножает на {a}. Правило B также умножает на {a}, но добавляет {b} только для входов больше {cutoff}. Какой вход различает правила?",
+        "Найди, когда правила ведут себя по-разному.",
+        "Проверь вход за порогом.",
+        "Проверка различает гипотезы, когда их предсказания различны.",
+        "Совпадение на нескольких примерах не исключает различий в других случаях.",
+        "Вычти один результат из другого.",
+        "Что изменится при сдвиге порога?",
+        "Спланируй проверку двух правил расчёта цены."
+      ],
+      "de": [
+        "Regel A multipliziert mit {a}. Regel B multipliziert auch mit {a}, addiert aber {b} für Eingaben über {cutoff}. Welche Eingabe unterscheidet die Regeln?",
+        "Finde den Bereich, in dem sich die Regeln unterscheiden.",
+        "Teste eine Eingabe oberhalb der Grenze.",
+        "Ein Test unterscheidet Hypothesen mit unterschiedlichen Vorhersagen.",
+        "Einige gleiche Ergebnisse schließen Unterschiede an anderer Stelle nicht aus.",
+        "Vergleiche die Ausgaben durch Subtraktion.",
+        "Was ändert sich bei einer anderen Grenze?",
+        "Plane einen Test für zwei Preisregeln."
+      ]
+    },
+    "branch": {
+      "type": "choice",
+      "strategy": "cases",
+      "en": [
+        "The left gate leads to rooms {left}. The right gate leads to rooms {right}. Which list gives all rooms reachable in two steps, with no repeats?",
+        "Follow each first move in turn.",
+        "Combine the lists and remove duplicate destinations.",
+        "A branch represents one available choice followed by its continuations.",
+        "Checking one gate cannot establish the complete list.",
+        "Draw a tree and circle its distinct endpoints.",
+        "If a room appears in both branches, how many times should it be counted?",
+        "Plan possible connections from two bus stops."
+      ],
+      "ru": [
+        "Левые ворота ведут в комнаты {left}, правые — в комнаты {right}. В каком списке все комнаты, достижимые за два шага, без повторов?",
+        "Проверь каждый первый ход по очереди.",
+        "Объедини списки и убери повторяющиеся комнаты.",
+        "Ветвь показывает один выбор и его продолжения.",
+        "По одним воротам нельзя восстановить полный список.",
+        "Нарисуй дерево и обведи разные конечные точки.",
+        "Сколько раз считать комнату, которая есть в обеих ветвях?",
+        "Перечисли пересадки с двух остановок."
+      ],
+      "de": [
+        "Das linke Tor führt zu den Räumen {left}. Das rechte führt zu {right}. Welche Liste enthält alle in zwei Schritten erreichbaren Räume ohne Wiederholung?",
+        "Verfolge jeden ersten Schritt einzeln.",
+        "Vereine beide Listen und streiche doppelte Ziele.",
+        "Ein Ast steht für eine Wahl und ihre Fortsetzungen.",
+        "Ein Tor allein liefert keine vollständige Liste.",
+        "Zeichne einen Baum und markiere unterschiedliche Endpunkte.",
+        "Wie oft zählt ein Raum in beiden Ästen?",
+        "Plane Anschlüsse von zwei Haltestellen."
+      ]
+    },
+    "robust": {
+      "type": "choice",
+      "strategy": "cases",
+      "en": [
+        "Choose a plan that reaches at least {target} points under both responses. The paired outcomes are {outcomes}.",
+        "Check both outcomes of each plan.",
+        "Compare the smaller outcome with the target.",
+        "A robust plan works even under its less favourable outcome.",
+        "The best possible outcome alone gives no guarantee.",
+        "Cross out each plan with any outcome below the target.",
+        "Would the same plan still work if the target rose by one?",
+        "Choose a route with two possible connection times."
+      ],
+      "ru": [
+        "Выбери план, дающий не менее {target} очков при обоих ответах. Пары результатов: {outcomes}.",
+        "Проверь оба результата каждого плана.",
+        "Сравни меньший результат с целью.",
+        "Надёжный план работает даже при менее удачном исходе.",
+        "Один лучший исход не даёт гарантии.",
+        "Вычеркни каждый план, у которого есть результат ниже цели.",
+        "Сработает ли план при увеличении цели на единицу?",
+        "Выбери маршрут с двумя возможными временами пересадки."
+      ],
+      "de": [
+        "Wähle einen Plan, der bei beiden Reaktionen mindestens {target} Punkte erreicht. Die Ergebnispaarungen sind {outcomes}.",
+        "Prüfe beide Ergebnisse jedes Plans.",
+        "Vergleiche das kleinere Ergebnis mit dem Ziel.",
+        "Ein robuster Plan funktioniert auch im ungünstigeren Fall.",
+        "Das bestmögliche Ergebnis allein garantiert nichts.",
+        "Streiche jeden Plan mit einem Ergebnis unter dem Ziel.",
+        "Erreicht derselbe Plan ein um eins höheres Ziel?",
+        "Wähle eine Route mit zwei möglichen Anschlusszeiten."
+      ]
+    },
+    "cover": {
+      "type": "integer",
+      "strategy": "cases",
+      "en": [
+        "On an empty {size} × {size} board, cover {marks}. Each rook covers its entire row and column, including its own square. Lines do not stop at other rooks. What is the smallest number of rooks?",
+        "Look for rows or columns containing several marks.",
+        "Choose rows and columns, then pair them to place rooks.",
+        "Each rook gives one row and one column. Cover every marked square.",
+        "Counting only horizontal lines can overestimate the minimum.",
+        "Try every choice of rows and count the columns that remain necessary.",
+        "How could you rule out a solution with one fewer rook?",
+        "Plan coverage with one horizontal and one vertical line per station."
+      ],
+      "ru": [
+        "На пустой доске {size} × {size} покрой клетки {marks}. Каждая ладья покрывает весь свой ряд и столбец, включая свою клетку. Другие ладьи не перекрывают линии. Сколько ладей нужно как минимум?",
+        "Найди ряды и столбцы с несколькими отметками.",
+        "Выбери ряды и столбцы, затем попарно совмести их для размещения ладей.",
+        "Ладья даёт один ряд и один столбец. Покрой каждую отмеченную клетку.",
+        "Если считать только ряды, минимум можно завысить.",
+        "Перебери наборы рядов и считай необходимые оставшиеся столбцы.",
+        "Как доказать, что одной ладьи меньше не хватит?",
+        "Спланируй покрытие сетью из горизонтали и вертикали для каждой станции."
+      ],
+      "de": [
+        "Decke auf einem leeren Brett mit {size} × {size} Feldern die Felder {marks} ab. Jeder Turm deckt seine ganze Zeile und Spalte samt eigenem Feld ab. Andere Türme blockieren die Linien nicht. Wie viele Türme brauchst du mindestens?",
+        "Suche Zeilen und Spalten mit mehreren Marken.",
+        "Wähle Zeilen und Spalten und paare sie für die Turmpositionen.",
+        "Jeder Turm liefert eine Zeile und eine Spalte. Decke jedes markierte Feld ab.",
+        "Nur Zeilen zu zählen kann das Minimum überschätzen.",
+        "Teste die Zeilenauswahlen und zähle jeweils die noch nötigen Spalten.",
+        "Wie schließt du eine Lösung mit einem Turm weniger aus?",
+        "Plane Abdeckung mit je einer horizontalen und vertikalen Linie pro Station."
+      ]
+    },
+    "tile": {
+      "type": "choice",
+      "strategy": "cases",
+      "en": [
+        "You have {count} tiles of size 1 × {a}. Which rectangle can you fill with all tiles without gaps, cuts or overlaps?",
+        "Find the total area of the tiles.",
+        "Check the rectangle area and try placing parallel strips along the divisible side.",
+        "A tiling covers every square exactly once.",
+        "Equal area is necessary. A construction confirms that the pieces fit.",
+        "Draw a rectangle with groups of equal rows.",
+        "Can two rectangles with equal area differ in how easily they tile?",
+        "Plan a layout for identical floor tiles."
+      ],
+      "ru": [
+        "Есть {count} плиток размера 1 × {a}. Какой прямоугольник можно заполнить всеми плитками без зазоров, разрезов и наложений?",
+        "Найди общую площадь плиток.",
+        "Проверь площадь прямоугольника и уложи параллельные полосы вдоль стороны, которая делится на длину плитки.",
+        "При укладке каждая клетка покрывается ровно один раз.",
+        "Равенство площадей необходимо, а раскладка подтверждает возможность укладки.",
+        "Нарисуй прямоугольник из одинаковых рядов.",
+        "Могут ли прямоугольники одинаковой площади укладываться по-разному?",
+        "Спланируй раскладку одинаковых напольных плиток."
+      ],
+      "de": [
+        "Du hast {count} Plättchen der Größe 1 × {a}. Welches Rechteck lässt sich mit allen Plättchen lückenlos und ohne Schneiden oder Überlappen füllen?",
+        "Bestimme die Gesamtfläche der Plättchen.",
+        "Prüfe die Fläche und lege parallele Streifen entlang der teilbaren Seite.",
+        "Eine Pflasterung bedeckt jedes Feld genau einmal.",
+        "Gleiche Flächen sind nötig. Eine Anordnung zeigt, dass die Teile passen.",
+        "Zeichne das Rechteck in Gruppen gleicher Reihen.",
+        "Können flächengleiche Rechtecke unterschiedlich zu pflastern sein?",
+        "Plane die Verlegung gleicher Bodenfliesen."
+      ]
+    },
+    "net": {
+      "type": "choice",
+      "strategy": "visualize",
+      "en": [
+        "The strip is {strip}. Tabs {top} and {bottom} attach on opposite sides of {tab}. Which face is opposite {face} when folded into a cube?",
+        "Imagine the strip wrapping around the four sides.",
+        "The tabs form the two caps. In the strip, opposite faces are two positions apart.",
+        "Folding preserves shared edges and puts parallel faces across from one another.",
+        "Adjacent squares on the net cannot become opposite faces.",
+        "Label a small paper strip and fold it around a cube.",
+        "Why is the first face in the strip adjacent to the last after folding?",
+        "Check the labels on a folding box."
+      ],
+      "ru": [
+        "Полоса граней: {strip}. К грани {tab} с двух противоположных сторон примыкают {top} и {bottom}. Какая грань окажется напротив {face} при складывании куба?",
+        "Представь, как полоса образует четыре боковые грани.",
+        "Две выступающие грани закрывают верх и низ. В полосе противоположные грани разделены одной клеткой.",
+        "При складывании общие рёбра сохраняются, а противоположные грани параллельны.",
+        "Соседние клетки развёртки не могут стать противоположными гранями.",
+        "Подпиши бумажную полоску и оберни ею кубик.",
+        "Почему первая и последняя грани полосы становятся соседними?",
+        "Проверь расположение надписей на складной коробке."
+      ],
+      "de": [
+        "Der Streifen lautet {strip}. Die Laschen {top} und {bottom} sitzen gegenüber an {tab}. Welche Fläche liegt nach dem Falten gegenüber von {face}?",
+        "Stell dir den Streifen um vier Seiten herum vor.",
+        "Die Laschen bilden Deckel und Boden. Gegenflächen im Streifen liegen zwei Positionen auseinander.",
+        "Beim Falten bleiben gemeinsame Kanten erhalten. Gegenflächen sind parallel.",
+        "Benachbarte Felder des Netzes können nicht gegenüberliegen.",
+        "Beschrifte einen Papierstreifen und falte ihn um einen Würfel.",
+        "Warum sind erste und letzte Fläche nach dem Falten benachbart?",
+        "Prüfe die Beschriftung einer Faltschachtel."
+      ]
+    },
+    "explain": {
+      "type": "choice",
+      "strategy": "deduce",
+      "en": [
+        "Pack {items} objects into boxes that hold at most {capacity} each. Choose the correct number of boxes with its reason about the remainder.",
+        "Find the quotient and the remainder.",
+        "If a positive remainder remains, it needs one more box.",
+        "A justification links the calculation to the question. A positive remainder means another box is needed.",
+        "The quotient alone counts full boxes and may leave items unpacked.",
+        "Multiply candidate box counts by the capacity to check which is the smallest that fits.",
+        "What would change if the remainder were zero?",
+        "Explain the number of vehicles needed for a group."
+      ],
+      "ru": [
+        "Разложи {items} предметов в коробки вместимостью не больше {capacity}. Выбери число коробок с верным условием про остаток.",
+        "Найди частное и остаток.",
+        "Положительный остаток требует ещё одну коробку.",
+        "Объяснение связывает вычисление с вопросом. При положительном остатке нужна дополнительная коробка.",
+        "Частное считает полные коробки и может оставить часть предметов.",
+        "Умножь каждый вариант числа коробок на вместимость и найди минимальный подходящий.",
+        "Что изменится при нулевом остатке?",
+        "Объясни, сколько машин нужно для группы."
+      ],
+      "de": [
+        "Packe {items} Gegenstände in Kisten mit höchstens {capacity} Stück. Wähle die richtige Kistenanzahl mit der passenden Aussage zum Rest.",
+        "Bestimme Quotient und Rest.",
+        "Ein positiver Rest benötigt eine weitere Kiste.",
+        "Eine Begründung verbindet die Rechnung mit der Frage. Ein positiver Rest braucht eine weitere Kiste.",
+        "Der Quotient zählt volle Kisten und kann Gegenstände übrig lassen.",
+        "Prüfe die Kapazität der vorgeschlagenen Kistenzahlen und suche die kleinste passende.",
+        "Was ändert sich bei Rest null?",
+        "Begründe die Zahl der nötigen Fahrzeuge für eine Gruppe."
+      ]
+    }
+  },
+  "existing": {
+    "brackets": {
+      "type": "integer",
+      "strategy": "diagram",
+      "en": [
+        "Brackets group a calculation.",
+        "Work inside the brackets first.",
+        "Replace the bracket with its value before continuing.",
+        "Brackets make an expression act as one quantity.",
+        "Removing brackets can change which operation happens first.",
+        "Draw a box around the quantity being multiplied.",
+        "How could moving brackets change the result?",
+        "Calculate bundles with combined prices."
+      ],
+      "ru": [
+        "Скобки объединяют действия.",
+        "Начни внутри скобок.",
+        "Подставь значение выражения в скобках.",
+        "Скобки позволяют считать выражение одной величиной.",
+        "Удаление скобок может изменить порядок действий.",
+        "Обведи величину, которую нужно умножить целиком.",
+        "Как перенос скобок изменит результат?",
+        "Посчитай стоимость наборов из нескольких товаров."
+      ],
+      "de": [
+        "Klammern fassen eine Rechnung zusammen.",
+        "Rechne zuerst in der Klammer.",
+        "Setze den Klammerwert ein.",
+        "Eine Klammer macht einen Ausdruck zu einer Größe.",
+        "Weglassen der Klammer kann die Reihenfolge ändern.",
+        "Umrahme die Größe, die als Ganzes multipliziert wird.",
+        "Wie ändert das Verschieben der Klammern das Ergebnis?",
+        "Berechne den Preis mehrerer Warenpakete."
+      ]
+    },
+    "decsum": {
+      "type": "integer",
+      "strategy": "diagram",
+      "en": [
+        "Add decimals by place value.",
+        "Align the decimal separators.",
+        "Regroup ten hundredths as one tenth.",
+        "Decimals add by matching units, tenths and hundredths.",
+        "Aligning the final digits can mix place values.",
+        "Convert both terms to hundredths before adding.",
+        "Why does a trailing zero help alignment without changing value?",
+        "Add measured lengths."
+      ],
+      "ru": [
+        "Складывай десятичные дроби по разрядам.",
+        "Совмести запятые.",
+        "Обмени десять сотых на одну десятую.",
+        "Складывай единицы с единицами, десятые с десятыми и сотые с сотыми.",
+        "Выравнивание по последней цифре может смешать разряды.",
+        "Представь оба числа в сотых перед сложением.",
+        "Почему конечный ноль облегчает запись и не меняет число?",
+        "Сложи измеренные длины."
+      ],
+      "de": [
+        "Addiere Dezimalzahlen nach Stellenwert.",
+        "Richte die Kommas aus.",
+        "Tausche zehn Hundertstel in ein Zehntel.",
+        "Addiere Einer, Zehntel und Hundertstel getrennt.",
+        "Rechtsbündiges Schreiben kann Stellenwerte vermischen.",
+        "Wandle beide Zahlen vor dem Addieren in Hundertstel um.",
+        "Warum hilft eine Endnull, ohne den Wert zu ändern?",
+        "Addiere gemessene Längen."
+      ]
+    },
+    "motion": {
+      "type": "integer",
+      "strategy": "diagram",
+      "en": [
+        "Distance equals rate times time.",
+        "Identify speed and elapsed time.",
+        "Multiply when the units of time match.",
+        "At constant speed, each equal time interval adds the same distance.",
+        "Adding speed to time mixes different units.",
+        "Make a time-distance table with one equal step per interval.",
+        "How would doubling time affect the distance at the same speed?",
+        "Estimate travel distance."
+      ],
+      "ru": [
+        "Путь равен произведению скорости и времени.",
+        "Найди скорость и длительность движения.",
+        "Умножь, если единицы времени согласованы.",
+        "При постоянной скорости за равные интервалы проходят равные расстояния.",
+        "Сложение скорости и времени смешивает разные единицы.",
+        "Составь таблицу времени и пройденного пути.",
+        "Как удвоение времени изменит путь при той же скорости?",
+        "Оцени длину поездки."
+      ],
+      "de": [
+        "Weg ist Geschwindigkeit mal Zeit.",
+        "Finde Geschwindigkeit und Dauer.",
+        "Multipliziere bei passenden Zeiteinheiten.",
+        "Bei konstantem Tempo kommt in gleichen Zeiten gleich viel Weg hinzu.",
+        "Geschwindigkeit plus Zeit vermischt Einheiten.",
+        "Erstelle eine Zeit-Weg-Tabelle mit gleichen Schritten.",
+        "Was bewirkt doppelte Zeit bei gleichem Tempo?",
+        "Schätze eine Fahrstrecke."
+      ]
+    },
+    "priority": {
+      "type": "integer",
+      "strategy": "diagram",
+      "en": [
+        "Operations have a defined order.",
+        "Identify any multiplication or division.",
+        "Finish those operations before adding or subtracting.",
+        "Multiplication and division precede addition and subtraction outside parentheses.",
+        "Working strictly left to right can give the wrong result.",
+        "Underline each product or quotient as a group.",
+        "What brackets would force a different calculation?",
+        "Calculate the cost of several identical items plus a fee."
+      ],
+      "ru": [
+        "Действия выполняют в определённом порядке.",
+        "Найди умножение и деление.",
+        "Выполни их до сложения и вычитания.",
+        "Вне скобок умножение и деление выполняются раньше сложения и вычитания.",
+        "Строгий счёт слева направо иногда даёт неверный результат.",
+        "Подчеркни каждое произведение или частное как отдельную группу.",
+        "Какие скобки заставят выполнить другую последовательность действий?",
+        "Посчитай цену одинаковых товаров с дополнительным сбором."
+      ],
+      "de": [
+        "Rechenoperationen haben eine feste Reihenfolge.",
+        "Suche Multiplikation und Division.",
+        "Führe sie vor Addition und Subtraktion aus.",
+        "Ohne Klammern gilt Punktrechnung vor Strichrechnung.",
+        "Stures Rechnen von links nach rechts kann zum falschen Ergebnis führen.",
+        "Unterstreiche Produkte und Quotienten als Gruppen.",
+        "Welche Klammern erzwingen eine andere Rechnung?",
+        "Berechne den Preis gleicher Artikel plus Gebühr."
+      ]
+    },
+    "proportion": {
+      "type": "integer",
+      "strategy": "diagram",
+      "en": [
+        "A fixed rate gives proportional quantities.",
+        "Identify corresponding quantities.",
+        "Scale both sides by the same factor.",
+        "Proportional pairs share a constant quotient.",
+        "Adding the same amount to both quantities usually changes the ratio.",
+        "Find the value for one unit before scaling.",
+        "How can you check whether a fixed fee breaks proportionality?",
+        "Resize a recipe."
+      ],
+      "ru": [
+        "Постоянное отношение задаёт пропорциональные величины.",
+        "Сопоставь соответствующие величины.",
+        "Измени обе величины в одинаковое число раз.",
+        "У пропорциональных пар частное постоянно.",
+        "Прибавление одного числа к обеим величинам обычно меняет отношение.",
+        "Сначала найди значение для одной единицы.",
+        "Как проверить, нарушит ли фиксированный сбор пропорциональность?",
+        "Измени число порций в рецепте."
+      ],
+      "de": [
+        "Ein festes Verhältnis verbindet proportionale Größen.",
+        "Ordne zusammengehörige Größen zu.",
+        "Skaliere beide mit demselben Faktor.",
+        "Proportionale Paare haben einen konstanten Quotienten.",
+        "Dieselbe Addition verändert gewöhnlich das Verhältnis.",
+        "Berechne zuerst den Wert für eine Einheit.",
+        "Wie erkennst du, ob eine Grundgebühr Proportionalität verhindert?",
+        "Passe ein Rezept an."
+      ]
+    },
+    "ratioform": {
+      "type": "integer",
+      "strategy": "diagram",
+      "en": [
+        "A ratio compares two quantities in order.",
+        "Keep the order of the quantities.",
+        "Divide both by their greatest common divisor.",
+        "Simplifying a ratio preserves relative amounts.",
+        "Reversing the entries reverses the comparison.",
+        "Cancel shared prime factors one at a time.",
+        "How does doubling both quantities affect their ratio?",
+        "Describe a mixture of two colours."
+      ],
+      "ru": [
+        "Отношение сравнивает две величины в заданном порядке.",
+        "Сохрани порядок величин.",
+        "Раздели обе на их наибольший общий делитель.",
+        "Сокращение отношения сохраняет относительные количества.",
+        "Перестановка членов меняет направление сравнения.",
+        "Сокращай общие простые множители по одному.",
+        "Как удвоение обеих величин влияет на отношение?",
+        "Опиши смесь двух цветов."
+      ],
+      "de": [
+        "Ein Verhältnis vergleicht zwei Größen in der gegebenen Reihenfolge.",
+        "Behalte die Reihenfolge bei.",
+        "Teile beide Größen durch ihren größten gemeinsamen Teiler.",
+        "Kürzen erhält die relativen Mengen.",
+        "Vertauschen kehrt das Verhältnis um.",
+        "Kürze gemeinsame Primfaktoren einzeln.",
+        "Wie ändert sich das Verhältnis beim Verdoppeln beider Größen?",
+        "Beschreibe eine Mischung aus zwei Farben."
+      ]
+    },
+    "share": {
+      "type": "integer",
+      "strategy": "diagram",
+      "en": [
+        "A percentage is a fraction of a hundred.",
+        "Identify the whole.",
+        "Multiply the whole by the percentage divided by one hundred.",
+        "A percentage names the same relative share of different wholes.",
+        "The percentage number alone is not the size of the part.",
+        "Find one percent, then multiply by the requested number.",
+        "Can a lower percentage give a larger part of a larger whole?",
+        "Calculate the amount saved in a sale."
+      ],
+      "ru": [
+        "Процент — сотая доля целого.",
+        "Определи целое.",
+        "Умножь целое на число процентов, делённое на сто.",
+        "Один и тот же процент задаёт одинаковую относительную долю разных целых.",
+        "Само число процентов не равно размеру части.",
+        "Найди один процент и умножь на нужное число.",
+        "Может ли меньший процент от большего целого дать большую часть?",
+        "Посчитай экономию при скидке."
+      ],
+      "de": [
+        "Ein Prozent ist ein Hundertstel.",
+        "Bestimme das Ganze.",
+        "Multipliziere das Ganze mit dem Prozentsatz geteilt durch hundert.",
+        "Ein Prozentsatz bezeichnet denselben relativen Anteil verschiedener Ganzer.",
+        "Die Prozentzahl allein ist nicht die Größe des Anteils.",
+        "Bestimme ein Prozent und vervielfache es.",
+        "Kann ein kleinerer Prozentsatz eines größeren Ganzen mehr ergeben?",
+        "Berechne die Ersparnis beim Rabatt."
+      ]
+    },
+    "variable": {
+      "type": "integer",
+      "strategy": "diagram",
+      "en": [
+        "A variable represents a number.",
+        "Identify terms with the same variable part.",
+        "Add their coefficients and substitute the given value.",
+        "Like terms combine by adding their coefficients.",
+        "Adding terms does not multiply the variables.",
+        "Substitute first and then add the numerical terms.",
+        "Why do both routes agree for every value of the variable?",
+        "Calculate a total cost from several per-unit charges."
+      ],
+      "ru": [
+        "Переменная обозначает число.",
+        "Найди слагаемые с одинаковой буквенной частью.",
+        "Сложи коэффициенты и подставь данное значение.",
+        "Подобные слагаемые объединяются сложением коэффициентов.",
+        "При сложении слагаемых переменные не перемножаются.",
+        "Сначала подставь значение, потом сложи числовые слагаемые.",
+        "Почему оба способа совпадают при любом значении переменной?",
+        "Посчитай стоимость из нескольких платежей за единицу."
+      ],
+      "de": [
+        "Eine Variable steht für eine Zahl.",
+        "Finde Terme mit gleichem Variablenteil.",
+        "Addiere ihre Koeffizienten und setze den Wert ein.",
+        "Gleichartige Terme werden über ihre Koeffizienten zusammengefasst.",
+        "Beim Addieren werden Variablen nicht multipliziert.",
+        "Setze zuerst ein und addiere dann die Zahlenwerte.",
+        "Warum stimmen beide Wege bei jedem Variablenwert überein?",
+        "Berechne Gesamtkosten aus mehreren Stückpreisen."
+      ]
+    }
+  }
+}

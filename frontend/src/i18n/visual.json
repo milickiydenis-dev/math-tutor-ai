@@ -1,0 +1,278 @@
+{
+  "en": {
+    "alternate": {
+      "number_line": "Imagine an elevator. Positive changes take you up and negative changes take you down.",
+      "fraction": "Double the number of pieces and the number selected. The share stays the same.",
+      "array": "Swap rows and columns. The total stays the same.",
+      "place": "Trade ten hundredths for a tenth.",
+      "balance": "Substitute your result for x and compare the sides.",
+      "geometry": "Trace the outside for perimeter. Count squares inside for area.",
+      "coordinate": "Move one unit right. The height changes by the coefficient of x.",
+      "pattern": "Compare the change in bar height at each step.",
+      "rotation": "A clock hand moves three hour marks in a quarter turn.",
+      "paths": "Try going from finish to start and compare costs."
+    },
+    "title": "Visual Lab",
+    "open": "Explore a model",
+    "next": "Next step",
+    "reset": "Reset",
+    "switch": "Another view",
+    "predict": "Predict the result before the next step.",
+    "manipulate": "Change a value and see what happens.",
+    "ask": "Predict",
+    "try": "Try it",
+    "all": "All models",
+    "back": "Back to model",
+    "result": "Check",
+    "grid": "Grid",
+    "route": "Route",
+    "undo": "Undo",
+    "moves": "Moves",
+    "minimum": "Minimum",
+    "equivalent": "Equal shares",
+    "number_line": [
+      "Number line",
+      "Start|Move",
+      "Find your starting point.",
+      "Move right to add and left to subtract."
+    ],
+    "fraction": [
+      "Fraction lab",
+      "Parts A|Total A|Parts B|Total B",
+      "Compare parts of equal wholes.",
+      "Find a common denominator."
+    ],
+    "array": [
+      "Rows and groups",
+      "Rows|Columns",
+      "Focus on one row.",
+      "Each row contains the same number of items."
+    ],
+    "place": [
+      "Place value",
+      "Hundredths A|Hundredths B",
+      "Add matching places.",
+      "Trade ten units for one unit to the left."
+    ],
+    "balance": [
+      "Algebra balance",
+      "Factor|Addend|Right side",
+      "Keep both sides balanced.",
+      "Subtract the addend from both sides, then divide by the factor."
+    ],
+    "geometry": [
+      "Area and perimeter",
+      "Base|Height|Triangle",
+      "Compare the outline and inside.",
+      "The diagonal divides a rectangle into triangles of equal area."
+    ],
+    "coordinate": [
+      "Coordinates",
+      "Slope|Intercept|Input x",
+      "Find the point on the y-axis.",
+      "Substitute x into the equation of the line."
+    ],
+    "pattern": [
+      "Patterns",
+      "Start|Difference",
+      "Compare neighboring values.",
+      "Repeat the same step again."
+    ],
+    "rotation": [
+      "Rotation",
+      "Coordinate x|Coordinate y|Clockwise",
+      "Follow the point around the origin.",
+      "Swap coordinates and change one sign."
+    ],
+    "paths": [
+      "Routes",
+      "Across|Down",
+      "Choose a least-cost route.",
+      "Sum the costs along each route. Each grid move costs one unit."
+    ]
+  },
+  "ru": {
+    "alternate": {
+      "number_line": "Представь лифт. Положительный сдвиг ведёт вверх, отрицательный — вниз.",
+      "fraction": "Сравни круг и полосу. Удвоение числа частей и числа выбранных частей сохраняет долю.",
+      "array": "Поменяй ряды и столбцы местами. Общее число элементов сохранится.",
+      "place": "Представь, что десять сотых можно обменять на одну десятую.",
+      "balance": "Проверь равновесие подстановкой найденного значения вместо x.",
+      "geometry": "Обведи фигуру по краю для периметра. Для площади посчитай клетки внутри.",
+      "coordinate": "При сдвиге на единицу вправо высота меняется на коэффициент при x.",
+      "pattern": "Посмотри, на сколько меняется высота столбцов от шага к шагу.",
+      "rotation": "Представь стрелку часов. За четверть оборота она проходит три часовых деления.",
+      "paths": "Попробуй идти от цели к старту. Сравни стоимость с исходным путём."
+    },
+    "title": "Визуальная лаборатория",
+    "open": "Исследовать на модели",
+    "next": "Следующий шаг",
+    "reset": "Сначала",
+    "switch": "Другой ракурс",
+    "predict": "Предскажи результат до следующего шага.",
+    "manipulate": "Измени значение и проверь, что изменилось.",
+    "ask": "Предсказать",
+    "try": "Попробовать",
+    "all": "Все модели",
+    "back": "К модели",
+    "result": "Проверка",
+    "grid": "Сетка",
+    "route": "Маршрут",
+    "undo": "Назад",
+    "moves": "Шагов",
+    "minimum": "Минимум",
+    "equivalent": "Равные доли",
+    "number_line": [
+      "Числовая прямая",
+      "Старт|Сдвиг",
+      "Найди начальную точку.",
+      "Вправо прибавляем, влево вычитаем."
+    ],
+    "fraction": [
+      "Доли и дроби",
+      "Части A|Всего A|Части B|Всего B",
+      "Сравни доли одинакового целого.",
+      "Приведи обе дроби к общему знаменателю."
+    ],
+    "array": [
+      "Ряды и группы",
+      "Ряды|Столбцы",
+      "Выдели один ряд.",
+      "Все ряды содержат одинаковое число элементов."
+    ],
+    "place": [
+      "Разряды",
+      "Сотые A|Сотые B",
+      "Сложи одинаковые разряды.",
+      "Каждые десять единиц разряда обменяй на одну соседнего слева."
+    ],
+    "balance": [
+      "Весы равенства",
+      "Множитель|Слагаемое|Справа",
+      "Сохраняй равенство на обеих чашах.",
+      "Вычти слагаемое из обеих частей. Затем раздели на множитель."
+    ],
+    "geometry": [
+      "Площадь и периметр",
+      "Основание|Высота|Треугольник",
+      "Сравни границу и внутреннюю область.",
+      "Диагональ делит прямоугольник на равные по площади треугольники."
+    ],
+    "coordinate": [
+      "Координаты",
+      "Наклон|Сдвиг|Аргумент x",
+      "Найди точку пересечения с осью y.",
+      "Подставь x в уравнение прямой."
+    ],
+    "pattern": [
+      "Закономерности",
+      "Начало|Разность",
+      "Сравни соседние значения.",
+      "Повтори тот же шаг ещё раз."
+    ],
+    "rotation": [
+      "Поворот",
+      "Координата x|Координата y|По часовой стрелке",
+      "Проследи за точкой вокруг начала координат.",
+      "Поменяй координаты местами и измени один знак."
+    ],
+    "paths": [
+      "Маршруты",
+      "По горизонтали|По вертикали",
+      "Выбери путь с наименьшими затратами.",
+      "Сложи затраты каждого пути. На сетке один ход стоит единицу."
+    ]
+  },
+  "de": {
+    "alternate": {
+      "number_line": "Im Aufzug geht es bei positiver Änderung nach oben, bei negativer nach unten.",
+      "fraction": "Verdopple die Anzahl der Teile und der gewählten Teile. Der Anteil bleibt gleich.",
+      "array": "Vertausche Reihen und Spalten. Die Gesamtzahl bleibt gleich.",
+      "place": "Tausche zehn Hundertstel gegen ein Zehntel.",
+      "balance": "Setze dein Ergebnis für x ein und vergleiche die Seiten.",
+      "geometry": "Folge dem Rand für den Umfang und zähle die Kästchen für die Fläche.",
+      "coordinate": "Ein Schritt nach rechts ändert die Höhe um den Koeffizienten von x.",
+      "pattern": "Vergleiche die Änderung der Säulenhöhe bei jedem Schritt.",
+      "rotation": "Ein Uhrzeiger bewegt sich bei einer Vierteldrehung um drei Stundenmarken.",
+      "paths": "Gehe vom Ziel zum Start zurück und vergleiche die Kosten."
+    },
+    "title": "Mathe-Labor",
+    "open": "Modell erkunden",
+    "next": "Nächster Schritt",
+    "reset": "Zurücksetzen",
+    "switch": "Andere Ansicht",
+    "predict": "Sage das Ergebnis vor dem nächsten Schritt voraus.",
+    "manipulate": "Ändere einen Wert und beobachte die Wirkung.",
+    "ask": "Vorhersagen",
+    "try": "Ausprobieren",
+    "all": "Alle Modelle",
+    "back": "Zum Modell",
+    "result": "Kontrolle",
+    "grid": "Gitter",
+    "route": "Weg",
+    "undo": "Zurück",
+    "moves": "Schritte",
+    "minimum": "Minimum",
+    "equivalent": "Gleiche Anteile",
+    "number_line": [
+      "Zahlengerade",
+      "Start|Verschiebung",
+      "Finde den Startpunkt.",
+      "Nach rechts addieren, nach links subtrahieren."
+    ],
+    "fraction": [
+      "Brüche und Anteile",
+      "Teile A|Gesamt A|Teile B|Gesamt B",
+      "Vergleiche Teile gleich großer Ganzer.",
+      "Bringe beide Brüche auf einen gemeinsamen Nenner."
+    ],
+    "array": [
+      "Reihen und Gruppen",
+      "Reihen|Spalten",
+      "Betrachte eine Reihe.",
+      "Jede Reihe hat gleich viele Elemente."
+    ],
+    "place": [
+      "Stellenwerte",
+      "Hundertstel A|Hundertstel B",
+      "Addiere gleiche Stellen.",
+      "Tausche je zehn Einheiten gegen eine der nächsthöheren Stelle."
+    ],
+    "balance": [
+      "Gleichungswaage",
+      "Faktor|Summand|Rechts",
+      "Halte beide Seiten im Gleichgewicht.",
+      "Subtrahiere den Summanden auf beiden Seiten. Teile dann durch den Faktor."
+    ],
+    "geometry": [
+      "Fläche und Umfang",
+      "Grundseite|Höhe|Dreieck",
+      "Vergleiche Rand und Innenfläche.",
+      "Die Diagonale halbiert die Rechtecksfläche."
+    ],
+    "coordinate": [
+      "Koordinaten",
+      "Steigung|Verschiebung|Argument x",
+      "Finde den Schnittpunkt mit der y-Achse.",
+      "Setze x in die Geradengleichung ein."
+    ],
+    "pattern": [
+      "Zahlenmuster",
+      "Anfang|Differenz",
+      "Vergleiche benachbarte Werte.",
+      "Wiederhole denselben Schritt."
+    ],
+    "rotation": [
+      "Drehung",
+      "Koordinate x|Koordinate y|Im Uhrzeigersinn",
+      "Verfolge den Punkt um den Ursprung.",
+      "Vertausche die Koordinaten und ändere ein Vorzeichen."
+    ],
+    "paths": [
+      "Wege",
+      "Waagerecht|Senkrecht",
+      "Finde einen möglichst günstigen Weg.",
+      "Addiere die Kosten pro Weg. Im Gitter kostet ein Schritt eine Einheit."
+    ]
+  }
+}

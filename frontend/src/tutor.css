@@ -1,0 +1,26 @@
+.tutor,.manager,.manager fieldset,.manager form,.tutor form {display:grid;min-width:0;gap:12px}
+.tutor {border:1px solid var(--edge);background:#f7f7ff;padding:18px;border-radius:20px}
+.tutor strong,.tutor button {display:flex;align-items:center;gap:8px}
+.tutor [role=status],.manager small,.tutor summary {color:var(--sub);font-size:.84rem}
+.tutor [role=status]:empty {display:none}
+.tutor .asked,.tutor .reply {margin:0;padding:12px 14px;border-radius:14px;white-space:pre-wrap}
+.tutor .asked {background:var(--fog);color:#40318a;justify-self:end}
+.tutor .reply {background:white;border:1px solid var(--edge);color:var(--ink)}
+.suggestions,.manager fieldset>div {display:flex;flex-wrap:wrap;gap:7px}
+.diag .suggestions button,.manager fieldset button {min-height:38px;font-size:.84rem;padding:8px 11px}
+.tutor textarea,.manager input,.manager select {border:1px solid #ccd2e6;border-radius:12px;background:white;padding:11px;width:100%;min-width:0;color:var(--ink);font:inherit;resize:vertical}
+.tutor form button {justify-self:end}
+.manager label {display:grid;gap:6px;grid-template-columns:1fr;font-size:.9rem}
+.manager fieldset>label {grid-template-columns:1fr 106px}
+.manager summary,.tutor summary {cursor:pointer;font-weight:700}
+.manager details {padding:10px 12px;border-radius:12px;background:var(--wash);font-size:.88rem;overflow-wrap:anywhere}
+.manager form button {justify-self:stretch}
+.workspace:has(.tutor .visual){grid-template-columns:minmax(0,1fr) minmax(0,1.3fr)}
+@media(max-width:1120px){.workspace:has(.tutor .visual),.support:has(.tutor){grid-template-columns:1fr}}
+
+.guided-tutor{margin-block:12px}
+.guided-controls{display:flex;flex-wrap:wrap;gap:9px;align-items:center}
+.guided-controls label{display:flex;gap:7px;align-items:center}
+.guided-tutor .guided-log{max-height:17rem;overflow:auto;overscroll-behavior:contain}
+.guided-tutor .guided-log p{margin:8px 0}
+.guided-tutor .start-guided{color:var(--violet);border-color:#d6cef9}
